@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-08T03:11:29.039Z",
-  "revision": "70d1a543156bb590",
+  "generatedAt": "2026-12-08T14:22:51.594Z",
+  "revision": "423ed2f220c306b8",
   "gameId": 8694,
   "categoryRoots": [
     28367,
@@ -17,36 +17,14 @@
       "label": "Best of Today",
       "mods": [
         {
-          "id": 582726,
-          "title": "Another FNF Engine Made In Godot v1.7.3",
-          "description": "Another FNF Engine Made in Godot is a new FNF engine powered by Godot Engine, designed to be as modder-friendly as possible :)Feel free to check the source code to get full access to the game's code.",
-          "author": "The Big Boss 050",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a31ceca091c8.jpg",
-          "likes": 113,
-          "downloads": 22733,
-          "views": 33472,
-          "publishedAt": 1742496031,
-          "updatedAt": 1796620860,
-          "url": "https://gamebanana.com/mods/582726",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
-          }
-        },
-        {
           "id": 615291,
           "title": "[BATCH 7] The Average OC Mod 2.5",
           "description": "Less than a month since 2.0, Fah Mix arrives! Fah Mix will be a near yearly campaign of additions--with (likely)\u0026nbsp;a song every two weeks! So buckle down, because a lot of drawing paper is gonna be used.The Average OC Mod is designed to be a parody of common tropes, gimmicks, and cliché's within the FNF modding community.This mod includes:\u0026gt;Six full (?) original songs, featuring vastly different ideas and characters.\u0026gt;A constantly expanding catalogue of a base-game character mix, completely reimagined with new remixes, visuals, and mechanics.\u0026gt;A loosely driven, solely shown in pause menu story spanning every song.\u0026gt;Custom menus, featuring brand new music work and hand-drawn visuals.\u0026gt;100+ Achievements and unlockables\u0026gt; A whole shop, featuring 500+ lines of dialogue and many, many things to buy.\u0026gt; Fully playable purchasable minigames\u0026gt; 2D Subworld, featuring minigames and 100s of lines of dialogue\u0026gt;OCs, duh.",
           "author": "cravethyrave",
           "image": "https://images.gamebanana.com/img/ss/mods/6b0b590356fa3.jpg",
           "likes": 80,
-          "downloads": 4767,
-          "views": 21891,
+          "downloads": 4789,
+          "views": 22016,
           "publishedAt": 1755844445,
           "updatedAt": 1796685841,
           "url": "https://gamebanana.com/mods/615291",
@@ -63,12 +41,12 @@
         {
           "id": 737045,
           "title": "Swan Song",
-          "description": "\"I hope this letter finds you well.\"An Original FNF mod inspired by World of Horror, works of Junji Ito and various different visual novels.With music inspired by Arcaea, Porter Robinson, Tracy Hyde and Akira Yamaoka.This mod also has color palette customization.Use Codename Engine 1.0.1. This mod will probably break on earlier or later versions.CONTENT WARNINGFlashing LightsGraphic ImageryLoud NoisesDepression \u0026 AnxietyDeathSuicideViewer's discretion is advised, You have been warned.",
+          "description": "The Winner of Codename Engine's Bait \u0026amp; Switch Mod Jam\"I hope this letter finds you well.\"An Original FNF mod inspired by World of Horror, works of Junji Ito and various different visual novels.With music inspired by Arcaea, Porter Robinson, Tracy Hyde and Akira Yamaoka.This mod also has color palette customization.Use Codename Engine 1.0.1. This mod will probably break on earlier or later versions.CONTENT WARNINGFlashing LightsGraphic ImageryLoud NoisesDepression \u0026amp; AnxietyDeathSuicideViewer's discretion is advised, You have been warned.",
           "author": "FearmongerWade",
           "image": "https://images.gamebanana.com/img/ss/mods/6aedfbbfc77b6.jpg",
-          "likes": 32,
-          "downloads": 1128,
-          "views": 2497,
+          "likes": 33,
+          "downloads": 1161,
+          "views": 2546,
           "publishedAt": 1793982342,
           "updatedAt": 1796684241,
           "url": "https://gamebanana.com/mods/737045",
@@ -89,8 +67,8 @@
           "author": "LuisDavidFNF",
           "image": "https://images.gamebanana.com/img/ss/mods/6ac21a7a32ecb.jpg",
           "likes": 16,
-          "downloads": 6136,
-          "views": 6583,
+          "downloads": 6194,
+          "views": 6668,
           "publishedAt": 1753486651,
           "updatedAt": 1796694022,
           "url": "https://gamebanana.com/mods/609365",
@@ -111,11 +89,33 @@
           "author": "AndrixtheGba2007",
           "image": "https://images.gamebanana.com/img/ss/mods/6b14498089e06.jpg",
           "likes": 9,
-          "downloads": 303,
-          "views": 457,
+          "downloads": 314,
+          "views": 486,
           "publishedAt": 1796491917,
           "updatedAt": 1796699303,
           "url": "https://gamebanana.com/mods/751416",
+          "engine": {
+            "id": "psych",
+            "name": "Psych Engine",
+            "icon": "psych.png"
+          },
+          "category": {
+            "id": 28367,
+            "name": "Psych Engine Mod Folders"
+          }
+        },
+        {
+          "id": 687248,
+          "title": "NOVALIGHT FUNKIN [Parody Pack Update]",
+          "description": "OH NOES!! BF got teleported to Novalight by just simply putting on his very expensive but cool vr headset! Will he survive this weird game, or will he die as soon as he gets in?CREDITS TO XDEE1 FOR THE ORIGINAL GAME, NOVALIGHT!(PLEASE PLAY ON PSYCH 1.0.4!!!)",
+          "author": "FunkinBoy123",
+          "image": "https://images.gamebanana.com/img/ss/mods/6a8dd6e95ff68.jpg",
+          "likes": 7,
+          "downloads": 335,
+          "views": 1807,
+          "publishedAt": 1781887493,
+          "updatedAt": 1796692532,
+          "url": "https://gamebanana.com/mods/687248",
           "engine": {
             "id": "psych",
             "name": "Psych Engine",
@@ -138,12 +138,34 @@
           "description": "Welcome to My (Mr \"Ant\" Tenna) FEACHER Presentation! A GRAND show by YOURS TRULY!!So, buckle your belts, ladies and germs! This'll be HECK OF A SHOW!FeaturingME!!FUN!!!!TV!!!!!!!!!AND ONE GRAND PRIZE FOR OUR WINNERS!!!!...What?? MIKE! Don't tell then about our surprise!!! CUT!!!",
           "author": "vladosikos17",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1309d2c2239.jpg",
-          "likes": 133,
-          "downloads": 14071,
-          "views": 11648,
+          "likes": 137,
+          "downloads": 14895,
+          "views": 12139,
           "publishedAt": 1796410774,
           "updatedAt": 1796529894,
           "url": "https://gamebanana.com/mods/750864",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
+          "id": 582726,
+          "title": "Another FNF Engine Made In Godot v1.7.3",
+          "description": "Another FNF Engine Made in Godot is a new FNF engine powered by Godot Engine, designed to be as modder-friendly as possible :)Feel free to check the source code to get full access to the game's code.",
+          "author": "The Big Boss 050",
+          "image": "https://images.gamebanana.com/img/ss/mods/6a31ceca091c8.jpg",
+          "likes": 113,
+          "downloads": 22947,
+          "views": 33543,
+          "publishedAt": 1742496031,
+          "updatedAt": 1796620860,
+          "url": "https://gamebanana.com/mods/582726",
           "engine": {
             "id": "executable",
             "name": "Executable",
@@ -161,8 +183,8 @@
           "author": "Key97",
           "image": "https://images.gamebanana.com/img/ss/mods/68dc67ab65e1a.jpg",
           "likes": 74,
-          "downloads": 19515,
-          "views": 41407,
+          "downloads": 19563,
+          "views": 41412,
           "publishedAt": 1737928649,
           "updatedAt": 1796511039,
           "url": "https://gamebanana.com/mods/571604",
@@ -183,8 +205,8 @@
           "author": "Mkv8",
           "image": "https://images.gamebanana.com/img/ss/mods/6b12f48b1f372.jpg",
           "likes": 70,
-          "downloads": 1299,
-          "views": 12510,
+          "downloads": 1337,
+          "views": 12616,
           "publishedAt": 1737737404,
           "updatedAt": 1796405665,
           "url": "https://gamebanana.com/mods/570948",
@@ -205,8 +227,8 @@
           "author": "ivyanimations",
           "image": "https://images.gamebanana.com/img/ss/mods/6b133f7695ab1.jpg",
           "likes": 61,
-          "downloads": 3309,
-          "views": 10612,
+          "downloads": 3322,
+          "views": 10645,
           "publishedAt": 1764900007,
           "updatedAt": 1796425729,
           "url": "https://gamebanana.com/mods/637622",
@@ -218,28 +240,6 @@
           "category": {
             "id": 34764,
             "name": "Codename Engine Mod Folders"
-          }
-        },
-        {
-          "id": 749192,
-          "title": "Mod36",
-          "description": "hola soy, me llamo javier, espero que disfrutes de mis canciones",
-          "author": "javier javier 36",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b0f178eaa434.jpg",
-          "likes": 48,
-          "downloads": 3517,
-          "views": 4578,
-          "publishedAt": 1796151388,
-          "updatedAt": 1796527332,
-          "url": "https://gamebanana.com/mods/749192",
-          "engine": {
-            "id": "psych",
-            "name": "Psych Engine",
-            "icon": "psych.png"
-          },
-          "category": {
-            "id": 28367,
-            "name": "Psych Engine Mod Folders"
           }
         }
       ]
@@ -255,8 +255,8 @@
           "author": "baconanimates2",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6af6714d00672.jpg",
           "likes": 134,
-          "downloads": 11754,
-          "views": 9523,
+          "downloads": 11834,
+          "views": 9592,
           "publishedAt": 1794537199,
           "updatedAt": 1795144895,
           "url": "https://gamebanana.com/mods/739836",
@@ -271,25 +271,25 @@
           }
         },
         {
-          "id": 720136,
-          "title": "BACKROOMS MOD (DEMO)",
-          "description": "Backrooms ModBackrooms Mod is a Friday Night Funkin' Modification based on the found-footage horror series Kane Pixels Backrooms created by Kane Parsons. This mod is directed by Rey131230 and Juno. Currently, Backrooms Mod is in demo form, and more content from the Kane Pixels Backrooms series will be included in future updates.The Demo?The demo for the Backrooms mod consists of fully implemented menus, four demo songs, cutscenes, and other stuff I don't know what to name!SocialsDiscord ServerTwitter",
-          "author": "DeathWishFNF",
-          "image": "https://images.gamebanana.com/img/ss/mods/800-90_6aed440b68b6d.jpg",
-          "likes": 74,
-          "downloads": 9617,
-          "views": 9111,
-          "publishedAt": 1794078260,
-          "updatedAt": 1795133211,
-          "url": "https://gamebanana.com/mods/720136",
+          "id": 722299,
+          "title": "[ALPHA] FNF - Sonic Adventure Blast",
+          "description": "SONIC ADVENTURE BLASTWE BLAST THROUGH WITH SONIC SPEED The ultimate adventure is here! Do you have what it takes to match Sonic's speed in our playable game? DOWNLOAD NOW!! ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ Thank you very much for the support ♥️! We are happy to know the project has been well received We will try to upload more content soon, stay tuned! New Updates Coming in the Future! ━━━━━━━━━━━━━━━━",
+          "author": "Luisuke Destroyer",
+          "image": "https://images.gamebanana.com/img/ss/mods/800-90_6afb84c0b4cf8.jpg",
+          "likes": 54,
+          "downloads": 3340,
+          "views": 4899,
+          "publishedAt": 1794870001,
+          "updatedAt": 1795116372,
+          "url": "https://gamebanana.com/mods/722299",
           "engine": {
-            "id": "codename",
-            "name": "Codename Engine",
-            "icon": "codename.png"
+            "id": "psych",
+            "name": "Psych Engine",
+            "icon": "psych.png"
           },
           "category": {
-            "id": 34764,
-            "name": "Codename Engine Mod Folders"
+            "id": 28367,
+            "name": "Psych Engine Mod Folders"
           }
         },
         {
@@ -299,8 +299,8 @@
           "author": "Sakuroll",
           "image": "https://images.gamebanana.com/img/ss/mods/6af8f6a0f2557.jpg",
           "likes": 82,
-          "downloads": 891,
-          "views": 21620,
+          "downloads": 892,
+          "views": 21630,
           "publishedAt": 1733719015,
           "updatedAt": 1795793049,
           "url": "https://gamebanana.com/mods/551713",
@@ -315,17 +315,17 @@
           }
         },
         {
-          "id": 732685,
-          "title": "FNF vs jason the gamer",
-          "description": "friday night funky vs jason and carlos modMake sure to check out Jason's Goodie Jar after you've fully played the mod!",
-          "author": "cj_crew",
-          "image": "https://images.gamebanana.com/img/ss/mods/6ae92357d2832.jpg",
-          "likes": 72,
-          "downloads": 5799,
-          "views": 9601,
-          "publishedAt": 1793949544,
-          "updatedAt": 1795831671,
-          "url": "https://gamebanana.com/mods/732685",
+          "id": 720136,
+          "title": "BACKROOMS MOD (DEMO)",
+          "description": "Backrooms ModBackrooms Mod is a Friday Night Funkin' Modification based on the found-footage horror series Kane Pixels Backrooms created by Kane Parsons. This mod is directed by Rey131230 and Juno. Currently, Backrooms Mod is in demo form, and more content from the Kane Pixels Backrooms series will be included in future updates.The Demo?The demo for the Backrooms mod consists of fully implemented menus, four demo songs, cutscenes, and other stuff I don't know what to name!SocialsDiscord ServerTwitter",
+          "author": "DeathWishFNF",
+          "image": "https://images.gamebanana.com/img/ss/mods/6aed440b68b6d.jpg",
+          "likes": 74,
+          "downloads": 9666,
+          "views": 9175,
+          "publishedAt": 1794078260,
+          "updatedAt": 1795133211,
+          "url": "https://gamebanana.com/mods/720136",
           "engine": {
             "id": "codename",
             "name": "Codename Engine",
@@ -337,25 +337,25 @@
           }
         },
         {
-          "id": 636619,
-          "title": "SONIC IS ALONE.",
-          "description": "(OLD TITLE: Sꬽnic 1 in Psych Engine)Okay this has been long enough, people are already assuming that it's Sonic.exe when it's not, people don't know how to make it less obvious. When I've (Herox) heard that Selbi hates Sonic.exe in his explanation why he made \"Sonic is alone.\", I was like \"fuck it\". And then I did it as a \"Sonic is alone.\" bait and switch. So, for a while, I've been meaning for myself (Herox) to make a \"Sonic is alone.\" FNF mod, even Selbi didn't mind about their work being made into a FNF song. So then I've decided for myself to make a reality.IF YOU SEE \"PRESS YOUR KEYBINDS TO NOT DIE\", MAKE SURE TO PRESS \"Z\"!SUPPORT SELBI'S WORK HERE:YouTube ChannelSONIC IS ALONE.TAILS IS ALONE.SONIC ERAZOR WEBSITEInspirations behind this mod:SONIC PARTY HARD (Inspiration)Spin Dαsh in Sonic 2 SMS (Main Inspiration before reveal)--OLD DESCRIPTION:This is Sonic 1 made in Psych Engine, I've wanted to do it myself to see how Sonic Engine works for a FNF engine. Basically, anyone else has tried for themselves to see how capable you can do with LUA back then. But with the power of today's standards, we can do it now! So basically this is a demonstration so expect any bugs coming!So with that, enjoy for what we have at the moment! This will be consistently worked on when it progresses! This only have Green Hill and Final Zone in this.You move Sonic with arrow keys and Z as a jump button btw, I forgot to say that.Made in Psych Engine v0.7.3 and works best! v1.0.4 also works well.See also:THE FUNKIN' HILL 8",
-          "author": "Herox_",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b0b92569ab5c.jpg",
-          "likes": 69,
-          "downloads": 7632,
-          "views": 13112,
-          "publishedAt": 1764450918,
-          "updatedAt": 1795921206,
-          "url": "https://gamebanana.com/mods/636619",
+          "id": 732685,
+          "title": "FNF vs jason the gamer",
+          "description": "friday night funky vs jason and carlos modMake sure to check out Jason's Goodie Jar after you've fully played the mod!",
+          "author": "cj_crew",
+          "image": "https://images.gamebanana.com/img/ss/mods/6ae92357d2832.jpg",
+          "likes": 72,
+          "downloads": 5834,
+          "views": 9671,
+          "publishedAt": 1793949544,
+          "updatedAt": 1795831671,
+          "url": "https://gamebanana.com/mods/732685",
           "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
+            "id": "codename",
+            "name": "Codename Engine",
+            "icon": "codename.png"
           },
           "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
+            "id": 34764,
+            "name": "Codename Engine Mod Folders"
           }
         }
       ]
@@ -371,8 +371,8 @@
           "author": "Antonyny",
           "image": "https://images.gamebanana.com/img/ss/mods/69ce0f9e22597.jpg",
           "likes": 107,
-          "downloads": 10248,
-          "views": 15797,
+          "downloads": 10269,
+          "views": 15800,
           "publishedAt": 1754528161,
           "updatedAt": 1790127593,
           "url": "https://gamebanana.com/mods/611878",
@@ -387,14 +387,36 @@
           }
         },
         {
+          "id": 636619,
+          "title": "SONIC IS ALONE.",
+          "description": "(OLD TITLE: Sꬽnic 1 in Psych Engine)Okay this has been long enough, people are already assuming that it's Sonic.exe when it's not, people don't know how to make it less obvious. When I've (Herox) heard that Selbi hates Sonic.exe in his explanation why he made \"Sonic is alone.\", I was like \"fuck it\". And then I did it as a \"Sonic is alone.\" bait and switch. So, for a while, I've been meaning for myself (Herox) to make a \"Sonic is alone.\" FNF mod, even Selbi didn't mind about their work being made into a FNF song. So then I've decided for myself to make a reality.IF YOU SEE \"PRESS YOUR KEYBINDS TO NOT DIE\", MAKE SURE TO PRESS \"Z\"!SUPPORT SELBI'S WORK HERE:YouTube ChannelSONIC IS ALONE.TAILS IS ALONE.SONIC ERAZOR WEBSITEInspirations behind this mod:SONIC PARTY HARD (Inspiration)Spin Dαsh in Sonic 2 SMS (Main Inspiration before reveal)--OLD DESCRIPTION:This is Sonic 1 made in Psych Engine, I've wanted to do it myself to see how Sonic Engine works for a FNF engine. Basically, anyone else has tried for themselves to see how capable you can do with LUA back then. But with the power of today's standards, we can do it now! So basically this is a demonstration so expect any bugs coming!So with that, enjoy for what we have at the moment! This will be consistently worked on when it progresses! This only have Green Hill and Final Zone in this.You move Sonic with arrow keys and Z as a jump button btw, I forgot to say that.Made in Psych Engine v0.7.3 and works best! v1.0.4 also works well.See also:THE FUNKIN' HILL 8",
+          "author": "Herox_",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b0b92569ab5c.jpg",
+          "likes": 69,
+          "downloads": 7663,
+          "views": 13115,
+          "publishedAt": 1764450918,
+          "updatedAt": 1795921206,
+          "url": "https://gamebanana.com/mods/636619",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
           "id": 686054,
           "title": "Muse Knockdown [Just as Planned]",
           "description": "Muse Knockdown [Just as Planned] is a Unofficial MuseDash x Friday Night Funkin Collab ProjectThis is the long awaited \"Just as Planned\" Rework/V2 of the original mod with not only more content, but also a complete overhaul of it's first version.This mod as a whole has been in development for 3ish Years and i hope you guys enjoyed what we have========================================[This mod includes]:-16 Original Songs (both brand new and reworked classics)-New Mechanics, Visuals and Events!-3 Difficulty Options (Easy, Hard and MASTER)-A Gallery-Funny Menu Interactions-And Potentially More?========================================The mod also has an option for Codename Engine modpacks!However it only works on Codename Engine 1.0.1 If you use Experimental Versions it'll most likely break========================================Make sure to follow us on Twitter for news on our Team's future projects!",
           "author": "Jozin191",
           "image": "https://images.gamebanana.com/img/ss/mods/6a2ef31305810.jpg",
           "likes": 58,
-          "downloads": 1925,
-          "views": 8113,
+          "downloads": 1935,
+          "views": 8114,
           "publishedAt": 1781470802,
           "updatedAt": 1795625297,
           "url": "https://gamebanana.com/mods/686054",
@@ -415,8 +437,8 @@
           "author": "Blochy",
           "image": "https://images.gamebanana.com/img/ss/mods/6af2a07498b6b.jpg",
           "likes": 52,
-          "downloads": 5569,
-          "views": 5749,
+          "downloads": 5655,
+          "views": 5784,
           "publishedAt": 1795788620,
           "updatedAt": 1795841570,
           "url": "https://gamebanana.com/mods/738669",
@@ -437,11 +459,61 @@
           "author": "Critterpedia",
           "image": "https://images.gamebanana.com/img/ss/mods/6a110aafa8d94.jpg",
           "likes": 51,
-          "downloads": 2786,
-          "views": 6803,
+          "downloads": 2797,
+          "views": 6808,
           "publishedAt": 1779485757,
           "updatedAt": 1795889723,
           "url": "https://gamebanana.com/mods/679320",
+          "engine": {
+            "id": "psych",
+            "name": "Psych Engine",
+            "icon": "psych.png"
+          },
+          "category": {
+            "id": 28367,
+            "name": "Psych Engine Mod Folders"
+          }
+        }
+      ]
+    },
+    {
+      "id": "six-months",
+      "label": "Best of 6 Months",
+      "mods": [
+        {
+          "id": 665295,
+          "title": "Friday Night Funkin': [RESCRIPT]",
+          "description": "Friday Night Funkin’: [RESCRIPT] is an FNF mod loosely based on Pibby Corrupted’s “Blueballed”. We hope you enjoy this little project! -Team CribThere are optimizations for flashing lights, quality, and shaders. We've tried our best to make this as accessible as possible. This mod uses P-Slice engine",
+          "author": "PickleNuts",
+          "image": "https://images.gamebanana.com/img/ss/mods/69cc5b438fd79.jpg",
+          "likes": 280,
+          "downloads": 122581,
+          "views": 50273,
+          "publishedAt": 1779474976,
+          "updatedAt": 1784228187,
+          "url": "https://gamebanana.com/mods/665295",
+          "engine": {
+            "id": "pslice",
+            "name": "P-Slice",
+            "icon": "pslice.png"
+          },
+          "category": {
+            "id": 43798,
+            "name": "P-Slice Mod Folders"
+          }
+        },
+        {
+          "id": 749192,
+          "title": "Mod36",
+          "description": "hola soy, me llamo javier, espero que disfrutes de mis canciones",
+          "author": "javier javier 36",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b0f178eaa434.jpg",
+          "likes": 48,
+          "downloads": 3612,
+          "views": 4771,
+          "publishedAt": 1796151388,
+          "updatedAt": 1796527332,
+          "url": "https://gamebanana.com/mods/749192",
           "engine": {
             "id": "psych",
             "name": "Psych Engine",
@@ -459,8 +531,8 @@
           "author": "Nexus Team",
           "image": "https://images.gamebanana.com/img/ss/mods/6a9866ba335c1.jpg",
           "likes": 47,
-          "downloads": 34197,
-          "views": 30747,
+          "downloads": 34216,
+          "views": 30783,
           "publishedAt": 1775338865,
           "updatedAt": 1796468644,
           "url": "https://gamebanana.com/mods/666603",
@@ -473,34 +545,6 @@
             "id": 3827,
             "name": "Executable Mod Folders"
           }
-        }
-      ]
-    },
-    {
-      "id": "six-months",
-      "label": "Best of 6 Months",
-      "mods": [
-        {
-          "id": 665295,
-          "title": "Friday Night Funkin': [RESCRIPT]",
-          "description": "Friday Night Funkin’: [RESCRIPT] is an FNF mod loosely based on Pibby Corrupted’s “Blueballed”. We hope you enjoy this little project! -Team CribThere are optimizations for flashing lights, quality, and shaders. We've tried our best to make this as accessible as possible. This mod uses P-Slice engine",
-          "author": "PickleNuts",
-          "image": "https://images.gamebanana.com/img/ss/mods/69cc5b438fd79.jpg",
-          "likes": 280,
-          "downloads": 122523,
-          "views": 50219,
-          "publishedAt": 1779474976,
-          "updatedAt": 1784228187,
-          "url": "https://gamebanana.com/mods/665295",
-          "engine": {
-            "id": "pslice",
-            "name": "P-Slice",
-            "icon": "pslice.png"
-          },
-          "category": {
-            "id": 43798,
-            "name": "P-Slice Mod Folders"
-          }
         },
         {
           "id": 685238,
@@ -509,8 +553,8 @@
           "author": "jaydenlol07",
           "image": "https://images.gamebanana.com/img/ss/mods/6ae67eae6e68b.jpg",
           "likes": 47,
-          "downloads": 1980,
-          "views": 5714,
+          "downloads": 1989,
+          "views": 5716,
           "publishedAt": 1781233884,
           "updatedAt": 1793489363,
           "url": "https://gamebanana.com/mods/685238",
@@ -531,8 +575,8 @@
           "author": "SollaxxScape",
           "image": "https://images.gamebanana.com/img/ss/mods/6a651c2dc0ecf.jpg",
           "likes": 44,
-          "downloads": 16792,
-          "views": 24829,
+          "downloads": 16807,
+          "views": 24840,
           "publishedAt": 1730671567,
           "updatedAt": 1795082517,
           "url": "https://gamebanana.com/mods/553388",
@@ -545,6 +589,34 @@
             "id": 3827,
             "name": "Executable Mod Folders"
           }
+        }
+      ]
+    },
+    {
+      "id": "year",
+      "label": "Best of This Year",
+      "mods": [
+        {
+          "id": 622952,
+          "title": "FNF: Skyverse Plus",
+          "description": "Attention, fans of Sky and the Skyverse!We are pleased to present an Unofficial (Fan-made) mod, created with a lot of love. This is not just a simple tribute; it's set in a completely new Alternate Universe.This mod introduces Heve, the new \"ModSky\" of our manifestation, and tells a unique story! Throughout your game, you'll be able to find and face both familiar faces from the original Skyverse and entirely new ones!What Does this VERSION Include?2 Week with Story: Enjoy a new week with two main songs that will introduce you to Heve's story.9 Extra Songs: After completing Story Mode, you will be able to access a new secret menu in FreePlay: Breakup!3 New Playable Characters: The fun doesn't stop there! Freeplay mode will also allow you to take control of three new characters.Various Hidden Secrets! We've hidden details, easter eggs, and surprises within the mod. Explore every corner, keep your eyes peeled, and see if you can find them all!This is just the beginning of our new story ;3WARNING! The mod contains content such as flashing lights.",
+          "author": "ReridotMusic",
+          "image": "https://images.gamebanana.com/img/ss/mods/6a00dc8e67dc7.jpg",
+          "likes": 43,
+          "downloads": 196,
+          "views": 9157,
+          "publishedAt": 1758927330,
+          "updatedAt": 1778443101,
+          "url": "https://gamebanana.com/mods/622952",
+          "engine": {
+            "id": "pslice",
+            "name": "P-Slice",
+            "icon": "pslice.png"
+          },
+          "category": {
+            "id": 43798,
+            "name": "P-Slice Mod Folders"
+          }
         },
         {
           "id": 741089,
@@ -553,8 +625,8 @@
           "author": "ItzRanbins",
           "image": "https://images.gamebanana.com/img/ss/mods/6af9c7ab9e9aa.jpg",
           "likes": 43,
-          "downloads": 18563,
-          "views": 7534,
+          "downloads": 18680,
+          "views": 7643,
           "publishedAt": 1795005149,
           "updatedAt": 1796459719,
           "url": "https://gamebanana.com/mods/741089",
@@ -575,8 +647,8 @@
           "author": "rapparep lol",
           "image": "https://images.gamebanana.com/img/ss/mods/6aed1b1c06a3f.jpg",
           "likes": 42,
-          "downloads": 1244,
-          "views": 3666,
+          "downloads": 1248,
+          "views": 3669,
           "publishedAt": 1793923951,
           "updatedAt": 1793923951,
           "url": "https://gamebanana.com/mods/736830",
@@ -589,34 +661,6 @@
             "id": 34764,
             "name": "Codename Engine Mod Folders"
           }
-        }
-      ]
-    },
-    {
-      "id": "year",
-      "label": "Best of This Year",
-      "mods": [
-        {
-          "id": 622952,
-          "title": "FNF: Skyverse Plus",
-          "description": "Attention, fans of Sky and the Skyverse!We are pleased to present an Unofficial (Fan-made) mod, created with a lot of love. This is not just a simple tribute; it's set in a completely new Alternate Universe.This mod introduces Heve, the new \"ModSky\" of our manifestation, and tells a unique story! Throughout your game, you'll be able to find and face both familiar faces from the original Skyverse and entirely new ones!What Does this VERSION Include?2 Week with Story: Enjoy a new week with two main songs that will introduce you to Heve's story.9 Extra Songs: After completing Story Mode, you will be able to access a new secret menu in FreePlay: Breakup!3 New Playable Characters: The fun doesn't stop there! Freeplay mode will also allow you to take control of three new characters.Various Hidden Secrets! We've hidden details, easter eggs, and surprises within the mod. Explore every corner, keep your eyes peeled, and see if you can find them all!This is just the beginning of our new story ;3WARNING! The mod contains content such as flashing lights.",
-          "author": "ReridotMusic",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a00dc8e67dc7.jpg",
-          "likes": 43,
-          "downloads": 196,
-          "views": 9152,
-          "publishedAt": 1758927330,
-          "updatedAt": 1778443101,
-          "url": "https://gamebanana.com/mods/622952",
-          "engine": {
-            "id": "pslice",
-            "name": "P-Slice",
-            "icon": "pslice.png"
-          },
-          "category": {
-            "id": 43798,
-            "name": "P-Slice Mod Folders"
-          }
         },
         {
           "id": 739191,
@@ -625,8 +669,8 @@
           "author": "oddestial",
           "image": "https://images.gamebanana.com/img/ss/mods/6af494c88b348.jpg",
           "likes": 41,
-          "downloads": 3762,
-          "views": 3785,
+          "downloads": 3779,
+          "views": 3809,
           "publishedAt": 1794419198,
           "updatedAt": 1794422930,
           "url": "https://gamebanana.com/mods/739191",
@@ -647,8 +691,8 @@
           "author": "Heckat",
           "image": "https://images.gamebanana.com/img/ss/mods/6aed125d8fb4b.jpg",
           "likes": 38,
-          "downloads": 6833,
-          "views": 4993,
+          "downloads": 6878,
+          "views": 5031,
           "publishedAt": 1793913624,
           "updatedAt": 1793984728,
           "url": "https://gamebanana.com/mods/736770",
@@ -660,50 +704,6 @@
           "category": {
             "id": 34764,
             "name": "Codename Engine Mod Folders"
-          }
-        },
-        {
-          "id": 743397,
-          "title": "Funkin Shorts Party",
-          "description": "Sing against some familiar faces in Funkin’ Shorts Party, a mod about the YouTube channel Horror Shorts Party! This 4-song demo features 4 iconic Horror Shorts Party videos, animated cutscenes, and TERRANCE NICHOLSON. Special thanks to Terrance for doing some voice work for the mod! We greatly appreciate it! and to the Horror Shorts Party Team for creating these amazing videos.",
-          "author": "Bluey3214",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b00c6f45f20c.jpg",
-          "likes": 32,
-          "downloads": 1946,
-          "views": 3872,
-          "publishedAt": 1795214996,
-          "updatedAt": 1795289673,
-          "url": "https://gamebanana.com/mods/743397",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
-          }
-        },
-        {
-          "id": 745085,
-          "title": "YO MRBEAST CALM DOWN",
-          "description": "miss 1 note and mrbeast will be PISSED AS FUCKPLEASE DO EXTRACT ON A PSYCH MOD FOLDER. I MADE A SHORT VID ON ITBTW I USED PSLICE ON THIS (make sure its the latest version)",
-          "author": "vividlumi",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b058124bc9bd.jpg",
-          "likes": 32,
-          "downloads": 1765,
-          "views": 2437,
-          "publishedAt": 1795523192,
-          "updatedAt": 1795595628,
-          "url": "https://gamebanana.com/mods/745085",
-          "engine": {
-            "id": "psych",
-            "name": "Psych Engine",
-            "icon": "psych.png"
-          },
-          "category": {
-            "id": 28367,
-            "name": "Psych Engine Mod Folders"
           }
         }
       ]
@@ -719,8 +719,8 @@
           "author": "Banbuds",
           "image": "https://images.gamebanana.com/img/ss/mods/60b7d8741ac99.jpg",
           "likes": 3204,
-          "downloads": 4681732,
-          "views": 9524712,
+          "downloads": 4682022,
+          "views": 9524823,
           "publishedAt": 1615930285,
           "updatedAt": 1622678310,
           "url": "https://gamebanana.com/mods/44334",
@@ -741,8 +741,8 @@
           "author": "atsuover",
           "image": "https://images.gamebanana.com/img/ss/mods/608f014c1c991.jpg",
           "likes": 2642,
-          "downloads": 2037233,
-          "views": 4449173,
+          "downloads": 2037468,
+          "views": 4449284,
           "publishedAt": 1620061183,
           "updatedAt": 1748771994,
           "url": "https://gamebanana.com/mods/166531",
@@ -763,8 +763,8 @@
           "author": "Clowfoe",
           "image": "https://images.gamebanana.com/img/ss/mods/69ecfeb268eec.jpg",
           "likes": 2376,
-          "downloads": 1945302,
-          "views": 3369356,
+          "downloads": 1945968,
+          "views": 3369480,
           "publishedAt": 1619342831,
           "updatedAt": 1794196848,
           "url": "https://gamebanana.com/mods/55652",
@@ -785,8 +785,8 @@
           "author": "Nate Anim8",
           "image": "https://images.gamebanana.com/img/ss/mods/602ad2dd9c20e.jpg",
           "likes": 2200,
-          "downloads": 3780767,
-          "views": 8881941,
+          "downloads": 3781059,
+          "views": 8882084,
           "publishedAt": 1612158409,
           "updatedAt": 1623015492,
           "url": "https://gamebanana.com/mods/44214",
@@ -806,9 +806,9 @@
           "description": "After a year's worth of work, the final update to Friday Night Funkin' Doki Doki Takeover is here! Presenting, Doki Doki Takeover Plus!The FNF and DDLC worlds have entangled, causing unusual things to occur when Monika finds herself in the Hating Sim and when Boyfriend and Girlfriend wind up in the Literature Club. How shall things fare for these three and the rest of the club?This mod includes:\u003e30+ Songs featuring all your favorite Literature Club members!\u003eA full fledged story spanning across several weeks!\u003e40+ Costumes for each character!\u003eLots of secret content to discover!",
           "author": "DusterBuster",
           "image": "https://images.gamebanana.com/img/ss/mods/640df83edbfb5.jpg",
-          "likes": 2096,
-          "downloads": 848941,
-          "views": 2940856,
+          "likes": 2097,
+          "downloads": 849015,
+          "views": 2940937,
           "publishedAt": 1612684315,
           "updatedAt": 1703549459,
           "url": "https://gamebanana.com/mods/47364",
