@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-08T14:23:00.713Z",
-  "revision": "6b5f501655370b7a",
+  "generatedAt": "2026-12-09T00:59:00.630Z",
+  "revision": "0af027994d15ab9d",
   "gameId": 8694,
   "categoryRoots": [
     29202
@@ -12,14 +12,152 @@
       "label": "Best of Today",
       "mods": [
         {
+          "id": 612997,
+          "title": "Friday Night Funkin' Corruption V-Slice Port",
+          "description": "Corruption V-Slice Port – New Update!Finally, it's here! After a long development period, a new update for the Corruption Port is ready.This version includes plenty of fixes, new content, visual improvements, and some changes regarding previously planned content.FIXES- Fixed all errors on the title screen.- Fixed Pico D2 and D3 stages.- Fixed Spooky's Dark stages.- Fixed Spooky's Dark BF and GF.- Completely remade Senpai's Week.- Fixed Neuroses, Tormentor and Discharge.- Fixed GF's Week.- Fixed Senpai's dialogues.NEW CONTENT- Cutscenes for Pico's Weeks (both normal Pico and Corrupted Pico).- New Erect songs.- Blood Moon and Yandere Attack.- Animated Zombie Tankman for Brainstorm.- Added a Tankman Week (The Last Stand Mod).- Added Schizophrenzy's Animated Henchmen.- New stages for Dusk and Lament Erect.- Changed Lament Erect's remix.- New pixel icons for BF.- New menus, including Null Menu and Senpai Demo Menu.- Around 11 menu variations in total.- 3 Title Screen variations.- Changed Dead Pixel Pico Mix's stage.- Changed BF Pixel's Game Over screen.- New and improved stickers.- Deathmatch Pico Mix and Dusk Pico Mix updated.REMOVED CONTENTThe following content has been removed from this update:- Memory Leak.- BF Corruption Freeplay.- B3 Spooky Mix, GF Mix and Remnants expansions.Regarding B3:B3 will have its own complete build instead of being just another expansion.Regarding Remnants and the other expansions:WHY WAS THIS CONTENT REMOVEDSince development was taking far too long, I decided to postpone some of this content for future updates.However, these ideas haven't been completely scrapped!WHAT'S NEXTOriginally, I planned to retire once this port was released. In fact, this was supposed to be its final update.BUT I've decided not to abandon the project.I still have many other ports to finish, and this project itself still has plenty of unfinished content.The future of this port will focus on adding the missing weeks and songs (Null Week, for example).From now on, new content will arrive through smaller updates instead of one massive update that takes forever to release.BUG REPORTSIf you encounter any bugs or issues while playing, please report them on my Discord server.LINK HERE\u0026nbsp;(CLICK \"HERE\")Your reports will help me identify and fix problems in future updates!That's pretty much everything!Enjoy the update, and I'm sorry for keeping you waiting for so long!Peekonene out",
+          "author": "Peekonene",
+          "image": "https://images.gamebanana.com/img/ss/mods/68991f2b3a8c7.jpg",
+          "likes": 42,
+          "downloads": 231865,
+          "views": 80075,
+          "publishedAt": 1754865793,
+          "updatedAt": 1796695309,
+          "url": "https://gamebanana.com/mods/612997",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 619695,
+          "title": "FNF': VS RYTMIK STAR UPDATE 3",
+          "description": "Uhhh, yeah, you’ve got a rap battle against an alien who’s not exactly handsome if we’re honest, but he’s awesome,,,,,,,, I swear, he told me himself and I believe him.STAR UPDATE 3: PLAYABLE RYTMIK it's the best thing we've made, everything works better now and there's way more content for this hideous alien, well, he's not that ugly anymore, right?Changes in V334 New songs.New playable character: RytmikSUPER BETTER OPTIMIZED.A lot of new content, just for u.Rytmik new design.",
+          "author": "OMARWOR",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b186eac01ede.jpg",
+          "likes": 33,
+          "downloads": 5353,
+          "views": 10299,
+          "publishedAt": 1757734195,
+          "updatedAt": 1796763858,
+          "url": "https://gamebanana.com/mods/619695",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 452619,
+          "title": "Speed Me Up Funkin' (Legacy)",
+          "description": "This mod is based on the Sonic The Hedgehog Movie!BF and his sister Kaity are having a picnic until they met a cool blue hedgehog running around at the speed of sound.",
+          "author": "RAY0ZMAY0",
+          "image": "https://images.gamebanana.com/img/ss/mods/649b00c700ca0.jpg",
+          "likes": 26,
+          "downloads": 2302,
+          "views": 7748,
+          "publishedAt": 1687880106,
+          "updatedAt": 1796711464,
+          "url": "https://gamebanana.com/mods/452619",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 708784,
+          "title": "UI Animania! (V-slice-Móvile)",
+          "description": "adapta la interfaz de Animania! a fnf v-slice y móvile 0.8.6/7se que no es perfecto pero tiene su encanto.... supongoenjoy!! ;)",
+          "author": "Lentrift16",
+          "image": "https://images.gamebanana.com/img/ss/mods/6ade2f3e5d4a2.jpg",
+          "likes": 23,
+          "downloads": 10031,
+          "views": 12229,
+          "publishedAt": 1787516817,
+          "updatedAt": 1796749362,
+          "url": "https://gamebanana.com/mods/708784",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 741520,
+          "title": "ModHub (REMADE)",
+          "description": "ModHub adds the ability to search for and install mods directly in Friday Night Funkin' Vslice. ModHub queries the GameBanana API in real time to search for mods within the Vslice Category of FNF. Mods homepageSearch boxAutomatic installationMod saving systemSupports 3 languagesPreview of mod musicSearch for mod by id",
+          "author": "Tw Gusta",
+          "image": "https://images.gamebanana.com/img/ss/mods/6afb08a486eda.jpg",
+          "likes": 21,
+          "downloads": 3741,
+          "views": 3814,
+          "publishedAt": 1794880323,
+          "updatedAt": 1796752134,
+          "url": "https://gamebanana.com/mods/741520",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        }
+      ]
+    },
+    {
+      "id": "week",
+      "label": "Best of This Week",
+      "mods": [
+        {
+          "id": 750402,
+          "title": "HydiePack",
+          "description": "MOD IS NOT AVAILABLE FOR PREVIEW #4 AND WONT BE, I WILL UPDATE IT WHEN 0.9.0 COMES OUTHydiePack is a mod that puts my previous OC mods into one mod, on the current engine, with updated visuals (and maybe songs too), including Vs Beat, Vs Lefty, and Vs Lowercase, all in one download.The mod comes with Leftymod.zip and vsBeat.zip, both are mod folders you can just drag into /mods, however i figured most people just want Beat only anyways,",
+          "author": "Hydietri",
+          "image": "https://images.gamebanana.com/img/ss/mods/800-90_6b11e92ee002e.jpg",
+          "likes": 22,
+          "downloads": 863,
+          "views": 1352,
+          "publishedAt": 1796336085,
+          "updatedAt": 1796336828,
+          "url": "https://gamebanana.com/mods/750402",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
           "id": 643431,
           "title": "[FNF2 MIX] BF2 Playable Character",
           "description": "Mod based on \"joke character\" BF2 from the hit indie game FNF2 (real)Actually based on song FNF 2 - bodacious by RelgaohSo in this song there was a cooler version of bf (BF2) voiced by fl0pd00dleAnd his voice was just so cool we made a full playable character mod around himAnd bodacious song itself based on \"Boyfriend Voice Acting\" by fl0pd00dle (which is based on \"Kirby Voice Acting\" by LotsaSpaghettiMan)Also to clarify, IceboundCat6 isn't actually the one who came up with fnf2, it was just a fan-chart of Relgaoh's song that was made before he even posted it on youtube (he uploaded it at twitter first) and fan-chart got so popular, some people started to think they worked together on the mod (false)(i just clarified so people don't get confused, don't harass IceboundCat6 or anything please)",
           "author": "VeryyTD",
           "image": "https://images.gamebanana.com/img/ss/mods/69c580c033ae4.jpg",
-          "likes": 103,
-          "downloads": 26641,
-          "views": 35745,
+          "likes": 106,
+          "downloads": 26710,
+          "views": 35868,
           "publishedAt": 1767299623,
           "updatedAt": 1796671569,
           "url": "https://gamebanana.com/mods/643431",
@@ -40,105 +178,11 @@
           "author": "Fan De FNF (V Slice Porter)",
           "image": "https://images.gamebanana.com/img/ss/mods/6ae5f91a291c3.jpg",
           "likes": 57,
-          "downloads": 21274,
-          "views": 16269,
+          "downloads": 21462,
+          "views": 16479,
           "publishedAt": 1786218482,
           "updatedAt": 1796686574,
           "url": "https://gamebanana.com/mods/701850",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 612997,
-          "title": "Friday Night Funkin' Corruption V-Slice Port",
-          "description": "Corruption V-Slice Port – New Update!Finally, it's here! After a long development period, a new update for the Corruption Port is ready.This version includes plenty of fixes, new content, visual improvements, and some changes regarding previously planned content.FIXES- Fixed all errors on the title screen.- Fixed Pico D2 and D3 stages.- Fixed Spooky's Dark stages.- Fixed Spooky's Dark BF and GF.- Completely remade Senpai's Week.- Fixed Neuroses, Tormentor and Discharge.- Fixed GF's Week.- Fixed Senpai's dialogues.NEW CONTENT- Cutscenes for Pico's Weeks (both normal Pico and Corrupted Pico).- New Erect songs.- Blood Moon and Yandere Attack.- Animated Zombie Tankman for Brainstorm.- Added a Tankman Week (The Last Stand Mod).- Added Schizophrenzy's Animated Henchmen.- New stages for Dusk and Lament Erect.- Changed Lament Erect's remix.- New pixel icons for BF.- New menus, including Null Menu and Senpai Demo Menu.- Around 11 menu variations in total.- 3 Title Screen variations.- Changed Dead Pixel Pico Mix's stage.- Changed BF Pixel's Game Over screen.- New and improved stickers.- Deathmatch Pico Mix and Dusk Pico Mix updated.REMOVED CONTENTThe following content has been removed from this update:- Memory Leak.- BF Corruption Freeplay.- B3 Spooky Mix, GF Mix and Remnants expansions.Regarding B3:B3 will have its own complete build instead of being just another expansion.Regarding Remnants and the other expansions:WHY WAS THIS CONTENT REMOVEDSince development was taking far too long, I decided to postpone some of this content for future updates.However, these ideas haven't been completely scrapped!WHAT'S NEXTOriginally, I planned to retire once this port was released. In fact, this was supposed to be its final update.BUT I've decided not to abandon the project.I still have many other ports to finish, and this project itself still has plenty of unfinished content.The future of this port will focus on adding the missing weeks and songs (Null Week, for example).From now on, new content will arrive through smaller updates instead of one massive update that takes forever to release.BUG REPORTSIf you encounter any bugs or issues while playing, please report them on my Discord server.LINK HERE\u0026nbsp;(CLICK \"HERE\")Your reports will help me identify and fix problems in future updates!That's pretty much everything!Enjoy the update, and I'm sorry for keeping you waiting for so long!Peekonene out",
-          "author": "Peekonene",
-          "image": "https://images.gamebanana.com/img/ss/mods/68991f2b3a8c7.jpg",
-          "likes": 41,
-          "downloads": 231391,
-          "views": 79955,
-          "publishedAt": 1754865793,
-          "updatedAt": 1796695309,
-          "url": "https://gamebanana.com/mods/612997",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 452619,
-          "title": "Speed Me Up Funkin' (Legacy)",
-          "description": "This mod is based on the Sonic The Hedgehog Movie!BF and his sister Kaity are having a picnic until they met a cool blue hedgehog running around at the speed of sound.",
-          "author": "RAY0ZMAY0",
-          "image": "https://images.gamebanana.com/img/ss/mods/649b00c700ca0.jpg",
-          "likes": 25,
-          "downloads": 2195,
-          "views": 7561,
-          "publishedAt": 1687880106,
-          "updatedAt": 1796711464,
-          "url": "https://gamebanana.com/mods/452619",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 741520,
-          "title": "ModHub (REMADE)",
-          "description": "ModHub adds the ability to search for and install mods directly in Friday Night Funkin' Vslice. ModHub queries the GameBanana API in real time to search for mods within the Vslice Category of FNF. Mods homepageSearch boxAutomatic installationMod saving systemSupports 3 languagesPreview of mod musicSearch for mod by id",
-          "author": "Tw Gusta",
-          "image": "https://images.gamebanana.com/img/ss/mods/6afb08a486eda.jpg",
-          "likes": 19,
-          "downloads": 3145,
-          "views": 3318,
-          "publishedAt": 1794880323,
-          "updatedAt": 1796700901,
-          "url": "https://gamebanana.com/mods/741520",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        }
-      ]
-    },
-    {
-      "id": "week",
-      "label": "Best of This Week",
-      "mods": [
-        {
-          "id": 616515,
-          "title": "FNF: POLISHED (Mobile/V-Slice Port)",
-          "description": "THIS MOD IS NOT RECOMMENDED TO BE PLAYED WITH OTHER MODS INSTALLEDThe latest versions of the mod work in fnf 0.8.6 - 0.8.8This Mod replaces\u0026nbsp;a bunch of characters with the\u0026nbsp;FNF: Polished Characters alongside\u0026nbsp;the CHILL DIFFICULTY mod with the Polished Sprites. It comes alongside 9 Tracks and Alt-Animations for Chill Boyfriend!Q\u0026amp;AIs it official??No, its a fan-made PortDoes it have Mobile Support?Yes, fully! It has a mobile version with compressed files too!Are you the owner for the sprites?Nope.\u0026nbsp;The Owners are Anoshyton and\u0026nbsp;\u0026nbsp;Mykarm\u0026nbsp;so dont ask me for sum fla thingy",
-          "author": "Fmale3k",
-          "image": "https://images.gamebanana.com/img/ss/mods/69db94977b7ca.jpg",
-          "likes": 123,
-          "downloads": 147801,
-          "views": 85085,
-          "publishedAt": 1756320119,
-          "updatedAt": 1796145295,
-          "url": "https://gamebanana.com/mods/616515",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -156,8 +200,8 @@
           "author": "GhostLight465",
           "image": "https://images.gamebanana.com/img/ss/mods/6ab015956aa5a.jpg",
           "likes": 56,
-          "downloads": 61401,
-          "views": 58862,
+          "downloads": 61606,
+          "views": 58981,
           "publishedAt": 1763737768,
           "updatedAt": 1796517352,
           "url": "https://gamebanana.com/mods/634960",
@@ -178,55 +222,11 @@
           "author": "ImSnax",
           "image": "https://images.gamebanana.com/img/ss/mods/690a241d4278b.jpg",
           "likes": 55,
-          "downloads": 30867,
-          "views": 40342,
+          "downloads": 30906,
+          "views": 40393,
           "publishedAt": 1685585468,
           "updatedAt": 1796432914,
           "url": "https://gamebanana.com/mods/447217",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 748562,
-          "title": "Tankman's Night Missions [DEMO]",
-          "description": "Tankman and Sportsman meet in Mission 1! But that’s not all, because this demo also includes Boyfriend and Pico mixes of the songs from the level, as well as two Tankman mixes of Fresh and Ugh!yeah, this demo is a little rough around the edges. some sprites are missing or temporarily borrowed from other mods, but we’re working on fixing that in future updates. still, there’s plenty of new music, events and other stuff to check out!Features:• Mission 1, featuring Tankman and Sportsman• Boyfriend mixes of Mission 1 songs• Pico mixes of Mission 1 songs• Tankman mixes of Fresh and UghIMPORTANT: this build works on both PC and mobile! please play on FNF 0.8.6 on PC, or a version above 0.8.6 on mobile. public 0.9.0 prototypes aren’t supported, so don’t use them!a Week 8 Polished Update is planned for the future, with missing sprites, updated visuals and replacements for borrowed assets.",
-          "author": "TexRat",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b1307ba28917.jpg",
-          "likes": 50,
-          "downloads": 3534,
-          "views": 4345,
-          "publishedAt": 1796079367,
-          "updatedAt": 1796409413,
-          "url": "https://gamebanana.com/mods/748562",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 700887,
-          "title": "Supa HUD!",
-          "description": "A very simple yet customizable HUD!Features:A miss counterColored health bar Time barBreak barRank and accuracy displayMobile and other engines compatibility Everything said here can be customized or turned off!Recommended to play with:Mobile like PC: https://gamebanana.com/mods/609272If you have any feedback, bug reports, compatibility errors, or something I should add, feel free to post them in the comments!",
-          "author": "Laurajjj",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a73bdae53d09.jpg",
-          "likes": 36,
-          "downloads": 3922,
-          "views": 10245,
-          "publishedAt": 1785970730,
-          "updatedAt": 1796254789,
-          "url": "https://gamebanana.com/mods/700887",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -244,14 +244,80 @@
       "label": "Best of This Month",
       "mods": [
         {
+          "id": 616515,
+          "title": "FNF: POLISHED (Mobile/V-Slice Port)",
+          "description": "THIS MOD IS NOT RECOMMENDED TO BE PLAYED WITH OTHER MODS INSTALLEDThe latest versions of the mod work in fnf 0.8.6 - 0.8.8This Mod replaces\u0026nbsp;a bunch of characters with the\u0026nbsp;FNF: Polished Characters alongside\u0026nbsp;the CHILL DIFFICULTY mod with the Polished Sprites. It comes alongside 9 Tracks and Alt-Animations for Chill Boyfriend!Q\u0026amp;AIs it official??No, its a fan-made PortDoes it have Mobile Support?Yes, fully! It has a mobile version with compressed files too!Are you the owner for the sprites?Nope.\u0026nbsp;The Owners are Anoshyton and\u0026nbsp;\u0026nbsp;Mykarm\u0026nbsp;so dont ask me for sum fla thingy",
+          "author": "Fmale3k",
+          "image": "https://images.gamebanana.com/img/ss/mods/69db94977b7ca.jpg",
+          "likes": 123,
+          "downloads": 147896,
+          "views": 85155,
+          "publishedAt": 1756320119,
+          "updatedAt": 1796145295,
+          "url": "https://gamebanana.com/mods/616515",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 626911,
+          "title": "SUPERBOTPLAY [V-SLICE]",
+          "description": "This botplay can hit sick everytime! this mod is only created for people who cant play rythm game properly. btw this can overrides scores so dont flex your scores to your friends or they will know you used botplay.PLS JOIN OUR DISCORD FOR ANY ISSUES OF THIS MODhttps://discord.gg/ZhSKNj9KfFtiktok: @vumplbee",
+          "author": "JayJoice",
+          "image": "https://images.gamebanana.com/img/ss/mods/68ee0c821ef4e.jpg",
+          "likes": 74,
+          "downloads": 221379,
+          "views": 76331,
+          "publishedAt": 1760431317,
+          "updatedAt": 1796027692,
+          "url": "https://gamebanana.com/mods/626911",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 748562,
+          "title": "Tankman's Night Missions [DEMO]",
+          "description": "Tankman and Sportsman meet in Mission 1! But that’s not all, because this demo also includes Boyfriend and Pico mixes of the songs from the level, as well as two Tankman mixes of Fresh and Ugh!yeah, this demo is a little rough around the edges. some sprites are missing or temporarily borrowed from other mods, but we’re working on fixing that in future updates. still, there’s plenty of new music, events and other stuff to check out!Features:• Mission 1, featuring Tankman and Sportsman• Boyfriend mixes of Mission 1 songs• Pico mixes of Mission 1 songs• Tankman mixes of Fresh and UghIMPORTANT: this build works on both PC and mobile! please play on FNF 0.8.6 on PC, or a version above 0.8.6 on mobile. public 0.9.0 prototypes aren’t supported, so don’t use them!a Week 8 Polished Update is planned for the future, with missing sprites, updated visuals and replacements for borrowed assets.",
+          "author": "TexRat",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b1307ba28917.jpg",
+          "likes": 50,
+          "downloads": 3591,
+          "views": 4421,
+          "publishedAt": 1796079367,
+          "updatedAt": 1796409413,
+          "url": "https://gamebanana.com/mods/748562",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
           "id": 748620,
           "title": "FNF Mobile Vertical Mode (Remake)",
           "description": "NOW MADE WITH 100% HUMAN CODE AND 0% AI SLOP!Play Friday Night Funkin' Mobile the way God intended in vertical mode!FNF Mobile Vertical Mode is a mod that turns the game 90 degrees so it can be played in vertical/portrait mode. Every screen, scene and song in the base game has been modified and reframed to fit the screen in this orientation.Features:Play FNF in vertical modeGhost tapping (like in Psych Engine)Note Holding (While holding a note, slide to another to hold 2 long notes at the same time)Adjust notes (Change the position of the note lane)Pause on focus loss (stops the game from pausing if you accidentally open the notification bar)Pro tip:Lock screen orientation to stop the game from flipping when playingDev NoteThe Developer does not want to be associated with all the drama and controversy regarding this mod, which is why they wish to remain anonymous. To prove an actual programmer worked on this mod, here is the payment, a snipped of the code and progression pictures.",
           "author": "StanleyMOV",
           "image": "https://images.gamebanana.com/img/ss/mods/6b0db30cc7cc4.jpg",
           "likes": 42,
-          "downloads": 2146,
-          "views": 2950,
+          "downloads": 2177,
+          "views": 2997,
           "publishedAt": 1796060095,
           "updatedAt": 1796060095,
           "url": "https://gamebanana.com/mods/748620",
@@ -266,83 +332,17 @@
           }
         },
         {
-          "id": 735705,
-          "title": "[NEWS MENU UPDATE!] FNF: Animania! V-Slice Port",
-          "description": "Friday Night Funkin': Animania! V-Slice Port Is HereNOW COMPATIBLE WITH FNF PREVIEW #4!!!All Credits to Animania!Crew (already written in the credits section of the port)This is a port that replicates the FNF: Animania! mod 100% (or nearly so). I am not posting this to make a profit or to claim credit for myself; all credits are already listed.What's insideSongs and weeks: Week 1 (Bopeebo, Fresh, Dad Battle), Week 5 (Cocoa, Eggnog, Winter Horrorland) and the Komi \"Phone Call\" level, each with its own stages, characters and note styles.Recreated menus: title screen with its intro, main menu (with the OST button that opens Animania Crew's music links), Freeplay, Story Menu, loading screen with an audio visualizer, and pause menu. All were visually recreated and then manually coded. The rest of the menus are still being worked on.Pause menu with built-in options: change your keybinds, miss/hit sound volume, framerate, judgements, note splashes, camera shake, hints, flashing lights, auto pause and vsync without leaving the song.Winter Horrorland mechanic: fully working, with its own dodge/attack system, cinematic camera and a special game over.Animania HUD: curved health bar, time bar, score, rating/combo popups, Full Combo animation and custom icons with death animations.Story Mode continuity: your health and camera position carry over between songs of the same week, so transitions feel seamless.Solo Time: the special notes and splash included.Discord Rich Presence (PC) showing the menu or the song you're playing.Mobile and performance(Mobile only) A location selector for the Winter Horrorland mechanic button: left, center or right. You can find it in Options \u003e Preferences.Performance options in Options \u003e Preferences: turn off the custom shaders or enable \"low quality\" mode if your phone or tablet isn't very powerful.Compatible with the \"Mobile Like PC\" mod, so many of its options and settings will work (though you should avoid using \"middlescroll\" during songs that move the notes, unless that doesn't bother you).If you encounter any errors, you can reach out to me on TikTok or report the bug or issue here.",
-          "author": "FNF Fan (@full.fnf tiktok)",
-          "image": "https://images.gamebanana.com/img/ss/mods/6ae8fdb95a8d3.jpg",
-          "likes": 31,
-          "downloads": 28153,
-          "views": 10678,
-          "publishedAt": 1793663996,
-          "updatedAt": 1795939618,
-          "url": "https://gamebanana.com/mods/735705",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 641651,
-          "title": "BOYFRIEND REMASTER SKIN [V-SLICE/MOBILE PORT]",
-          "description": "REGULAR BF AND CHRISTMAS BF SPRITES ARE NOT MADE BY MEOriginal Mod: https://gamebanana.com/mods/566093I made the dark variant, the icons, and the mod menu sprites.All scripts were taken from the base game and modified by me.",
-          "author": "diskdrive_",
-          "image": "https://images.gamebanana.com/img/ss/mods/69d872dd19ba8.jpg",
-          "likes": 30,
-          "downloads": 41627,
-          "views": 36938,
-          "publishedAt": 1766617241,
-          "updatedAt": 1796266959,
-          "url": "https://gamebanana.com/mods/641651",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 726831,
-          "title": "QT Rewired - Hazard's Dodge Overhaul",
-          "description": "A mod for QT Rewired that overhauls all the code related to dodging.Key changes include:Late dodgesSupport for audio offsetsTriple and Quadruple Sawblades, including their long variationsVariable Sawblade TimingsDifferent Sawblade penalty styles (with the default being the cripple logic from the original QT mod which reduced your Max Health)Saw hit limit (can only take so many hits before the next one will instakill you)New SFXRandom Sawblades option (dear god)And more customisability in the options menu.Oh, and it also includes Raze-Blade which was originally a part of Inhuman, so have fun with that I guess.By default, this mod will not replace the default Rewired behaviour. If you wish to replace the default behaviour, enable the setting in the options menu.",
-          "author": "Hazardous24",
-          "image": "https://images.gamebanana.com/img/ss/mods/6acc281abe636.jpg",
-          "likes": 29,
-          "downloads": 4120,
-          "views": 5292,
-          "publishedAt": 1792015281,
-          "updatedAt": 1796248271,
-          "url": "https://gamebanana.com/mods/726831",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 747977,
-          "title": "THICC Skyblue On Speaker [V-Slice Support]",
-          "description": "Skyblue—but now she’s your girlfriend!!This skin also features other animations (left, right, up, down), so enjoy it—it works for the base game on both PC and mobile.",
-          "author": "Sundeyy",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b0c66f2013ef.jpg",
-          "likes": 26,
-          "downloads": 3243,
-          "views": 3255,
-          "publishedAt": 1795977202,
-          "updatedAt": 1795980964,
-          "url": "https://gamebanana.com/mods/747977",
+          "id": 700887,
+          "title": "Supa HUD!",
+          "description": "A very simple yet customizable HUD!Features:A miss counterColored health bar Time barBreak barRank and accuracy displayMobile and other engines compatibility Everything said here can be customized or turned off!Recommended to play with:Mobile like PC: https://gamebanana.com/mods/609272If you have any feedback, bug reports, compatibility errors, or something I should add, feel free to post them in the comments!",
+          "author": "Laurajjj",
+          "image": "https://images.gamebanana.com/img/ss/mods/6a73bdae53d09.jpg",
+          "likes": 36,
+          "downloads": 3933,
+          "views": 10307,
+          "publishedAt": 1785970730,
+          "updatedAt": 1796254789,
+          "url": "https://gamebanana.com/mods/700887",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -366,8 +366,8 @@
           "author": "Marc Cea",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6a9c598136c9d.jpg",
           "likes": 403,
-          "downloads": 251898,
-          "views": 54379,
+          "downloads": 252590,
+          "views": 54536,
           "publishedAt": 1790064071,
           "updatedAt": 1790066010,
           "url": "https://gamebanana.com/mods/714051",
@@ -388,8 +388,8 @@
           "author": "st4rcannon",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6ae5c56741590.jpg",
           "likes": 220,
-          "downloads": 42474,
-          "views": 19433,
+          "downloads": 42839,
+          "views": 19566,
           "publishedAt": 1793431756,
           "updatedAt": 1794613558,
           "url": "https://gamebanana.com/mods/734431",
@@ -404,17 +404,17 @@
           }
         },
         {
-          "id": 655349,
-          "title": "Subtitles Galore!",
-          "description": "(NOTE: I've been REAL busy with a new mod and I want to focus on that since this is mostly just a little side thing. Alongside that, I've lost a bit of passion towards this little project and I feel as though there isn't much of a point in updating the mod, at least until Week 8 drops. So consider this mod to be on INDEFINITE HOLD.)Ever thought that the recently added subtitles in the base game were lacking? No? Well I wasn't making this with you in mind so you're getting this anyway.This mod adds subtitles to several of the songs in Funkin'! That's essentially it.This mod also has compatibility with other V-Slice mods, also adding different fonts to differentiate characters! (The fonts currently only apply to SONIC JAM.)Compatible Mods (as of now):QT: RewiredFNF: SONIC JAM!FNF: Gooey MixHeartbreak Havoc [Vs. Sky: REDUX]FNF: SPOOKY MIXSpanish Version:https://gamebanana.com/mods/658269",
-          "author": "lottaAutumn",
-          "image": "https://images.gamebanana.com/img/ss/mods/699bccffcfb00.jpg",
-          "likes": 25,
-          "downloads": 1876,
-          "views": 5467,
-          "publishedAt": 1771818976,
-          "updatedAt": 1796124684,
-          "url": "https://gamebanana.com/mods/655349",
+          "id": 735705,
+          "title": "[NEWS MENU UPDATE!] FNF: Animania! V-Slice Port",
+          "description": "Friday Night Funkin': Animania! V-Slice Port Is HereNOW COMPATIBLE WITH FNF PREVIEW #4!!!All Credits to Animania!Crew (already written in the credits section of the port)This is a port that replicates the FNF: Animania! mod 100% (or nearly so). I am not posting this to make a profit or to claim credit for myself; all credits are already listed.What's insideSongs and weeks: Week 1 (Bopeebo, Fresh, Dad Battle), Week 5 (Cocoa, Eggnog, Winter Horrorland) and the Komi \"Phone Call\" level, each with its own stages, characters and note styles.Recreated menus: title screen with its intro, main menu (with the OST button that opens Animania Crew's music links), Freeplay, Story Menu, loading screen with an audio visualizer, and pause menu. All were visually recreated and then manually coded. The rest of the menus are still being worked on.Pause menu with built-in options: change your keybinds, miss/hit sound volume, framerate, judgements, note splashes, camera shake, hints, flashing lights, auto pause and vsync without leaving the song.Winter Horrorland mechanic: fully working, with its own dodge/attack system, cinematic camera and a special game over.Animania HUD: curved health bar, time bar, score, rating/combo popups, Full Combo animation and custom icons with death animations.Story Mode continuity: your health and camera position carry over between songs of the same week, so transitions feel seamless.Solo Time: the special notes and splash included.Discord Rich Presence (PC) showing the menu or the song you're playing.Mobile and performance(Mobile only) A location selector for the Winter Horrorland mechanic button: left, center or right. You can find it in Options \u003e Preferences.Performance options in Options \u003e Preferences: turn off the custom shaders or enable \"low quality\" mode if your phone or tablet isn't very powerful.Compatible with the \"Mobile Like PC\" mod, so many of its options and settings will work (though you should avoid using \"middlescroll\" during songs that move the notes, unless that doesn't bother you).If you encounter any errors, you can reach out to me on TikTok or report the bug or issue here.",
+          "author": "FNF Fan (@full.fnf tiktok)",
+          "image": "https://images.gamebanana.com/img/ss/mods/6ae8fdb95a8d3.jpg",
+          "likes": 31,
+          "downloads": 28449,
+          "views": 10790,
+          "publishedAt": 1793663996,
+          "updatedAt": 1795939618,
+          "url": "https://gamebanana.com/mods/735705",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -426,17 +426,17 @@
           }
         },
         {
-          "id": 734302,
-          "title": "Adaptive Graphics! V-slice",
-          "description": "Adaptive Graphics is a graphics customization mod that allows players to adjust their visual experience according to their preferences and device capabilities.Features:Low GraphicsMedium GraphicsHigh GraphicsUltra GraphicsCustom graphics configurationFlexible visual settingsWhether you prefer better performance or enhanced visuals, Adaptive Graphics gives you the freedom to customize your experience.Your Device, Your Graphics, Your Choice.Official AREC Studio AccountsYouTube: https://www.youtube.com/@AREC.Studio⁠TikTok: https://www.tiktok.com/@arec.studio⁠Developed by AREC Studio.",
-          "author": "AREC Studio",
-          "image": "https://images.gamebanana.com/img/ss/mods/6ae54a69cf1ee.jpg",
-          "likes": 22,
-          "downloads": 3024,
-          "views": 4266,
-          "publishedAt": 1793409592,
-          "updatedAt": 1796380650,
-          "url": "https://gamebanana.com/mods/734302",
+          "id": 641651,
+          "title": "BOYFRIEND REMASTER SKIN [V-SLICE/MOBILE PORT]",
+          "description": "REGULAR BF AND CHRISTMAS BF SPRITES ARE NOT MADE BY MEOriginal Mod: https://gamebanana.com/mods/566093I made the dark variant, the icons, and the mod menu sprites.All scripts were taken from the base game and modified by me.",
+          "author": "diskdrive_",
+          "image": "https://images.gamebanana.com/img/ss/mods/69d872dd19ba8.jpg",
+          "likes": 30,
+          "downloads": 41732,
+          "views": 37014,
+          "publishedAt": 1766617241,
+          "updatedAt": 1796266959,
+          "url": "https://gamebanana.com/mods/641651",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -448,17 +448,17 @@
           }
         },
         {
-          "id": 750402,
-          "title": "HydiePack",
-          "description": "MOD IS NOT AVAILABLE FOR PREVIEW #4 AND WONT BE, I WILL UPDATE IT WHEN 0.9.0 COMES OUTHydiePack is a mod that puts my previous OC mods into one mod, on the current engine, with updated visuals (and maybe songs too), including Vs Beat, Vs Lefty, and Vs Lowercase, all in one download.The mod comes with Leftymod.zip and vsBeat.zip, both are mod folders you can just drag into /mods, however i figured most people just want Beat only anyways,",
-          "author": "Hydietri",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b11e92ee002e.jpg",
-          "likes": 22,
-          "downloads": 845,
-          "views": 1271,
-          "publishedAt": 1796336085,
-          "updatedAt": 1796336828,
-          "url": "https://gamebanana.com/mods/750402",
+          "id": 726831,
+          "title": "QT Rewired - Hazard's Dodge Overhaul",
+          "description": "A mod for QT Rewired that overhauls all the code related to dodging.Key changes include:Late dodgesSupport for audio offsetsTriple and Quadruple Sawblades, including their long variationsVariable Sawblade TimingsDifferent Sawblade penalty styles (with the default being the cripple logic from the original QT mod which reduced your Max Health)Saw hit limit (can only take so many hits before the next one will instakill you)New SFXRandom Sawblades option (dear god)And more customisability in the options menu.Oh, and it also includes Raze-Blade which was originally a part of Inhuman, so have fun with that I guess.By default, this mod will not replace the default Rewired behaviour. If you wish to replace the default behaviour, enable the setting in the options menu.",
+          "author": "Hazardous24",
+          "image": "https://images.gamebanana.com/img/ss/mods/6acc281abe636.jpg",
+          "likes": 29,
+          "downloads": 4136,
+          "views": 5313,
+          "publishedAt": 1792015281,
+          "updatedAt": 1796248271,
+          "url": "https://gamebanana.com/mods/726831",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -482,11 +482,77 @@
           "author": "-SwayTheDev-",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6a9da4bfdee9f.jpg",
           "likes": 239,
-          "downloads": 39155,
-          "views": 24793,
+          "downloads": 39286,
+          "views": 24890,
           "publishedAt": 1788129483,
           "updatedAt": 1793650516,
           "url": "https://gamebanana.com/mods/711896",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 747977,
+          "title": "THICC Skyblue On Speaker [V-Slice Support]",
+          "description": "Skyblue—but now she’s your girlfriend!!This skin also features other animations (left, right, up, down), so enjoy it—it works for the base game on both PC and mobile.",
+          "author": "Sundeyy",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b0c66f2013ef.jpg",
+          "likes": 28,
+          "downloads": 3261,
+          "views": 3310,
+          "publishedAt": 1795977202,
+          "updatedAt": 1795980964,
+          "url": "https://gamebanana.com/mods/747977",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 655349,
+          "title": "Subtitles Galore!",
+          "description": "(NOTE: I've been REAL busy with a new mod and I want to focus on that since this is mostly just a little side thing. Alongside that, I've lost a bit of passion towards this little project and I feel as though there isn't much of a point in updating the mod, at least until Week 8 drops. So consider this mod to be on INDEFINITE HOLD.)Ever thought that the recently added subtitles in the base game were lacking? No? Well I wasn't making this with you in mind so you're getting this anyway.This mod adds subtitles to several of the songs in Funkin'! That's essentially it.This mod also has compatibility with other V-Slice mods, also adding different fonts to differentiate characters! (The fonts currently only apply to SONIC JAM.)Compatible Mods (as of now):QT: RewiredFNF: SONIC JAM!FNF: Gooey MixHeartbreak Havoc [Vs. Sky: REDUX]FNF: SPOOKY MIXSpanish Version:https://gamebanana.com/mods/658269",
+          "author": "lottaAutumn",
+          "image": "https://images.gamebanana.com/img/ss/mods/699bccffcfb00.jpg",
+          "likes": 25,
+          "downloads": 1878,
+          "views": 5477,
+          "publishedAt": 1771818976,
+          "updatedAt": 1796124684,
+          "url": "https://gamebanana.com/mods/655349",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 734302,
+          "title": "Adaptive Graphics! V-slice",
+          "description": "Adaptive Graphics is a graphics customization mod that allows players to adjust their visual experience according to their preferences and device capabilities.Features:Low GraphicsMedium GraphicsHigh GraphicsUltra GraphicsCustom graphics configurationFlexible visual settingsWhether you prefer better performance or enhanced visuals, Adaptive Graphics gives you the freedom to customize your experience.Your Device, Your Graphics, Your Choice.Official AREC Studio AccountsYouTube: https://www.youtube.com/@AREC.Studio⁠TikTok: https://www.tiktok.com/@arec.studio⁠Developed by AREC Studio.",
+          "author": "AREC Studio",
+          "image": "https://images.gamebanana.com/img/ss/mods/6ae54a69cf1ee.jpg",
+          "likes": 22,
+          "downloads": 3034,
+          "views": 4313,
+          "publishedAt": 1793409592,
+          "updatedAt": 1796380650,
+          "url": "https://gamebanana.com/mods/734302",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -504,77 +570,11 @@
           "author": "pixelbit",
           "image": "https://images.gamebanana.com/img/ss/mods/6a8c83a73c9a6.jpg",
           "likes": 19,
-          "downloads": 7480,
-          "views": 12181,
+          "downloads": 7513,
+          "views": 12231,
           "publishedAt": 1787593950,
           "updatedAt": 1796079092,
           "url": "https://gamebanana.com/mods/709202",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 613527,
-          "title": "vs mickey mouse avi on V-Slice port",
-          "description": "the mod is also work on mobile\u0026nbsp;and no more bugs i hope",
-          "author": "Jona Prime",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b12bbf2ea81d.jpg",
-          "likes": 16,
-          "downloads": 258124,
-          "views": 72115,
-          "publishedAt": 1755096640,
-          "updatedAt": 1796390922,
-          "url": "https://gamebanana.com/mods/613527",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 752229,
-          "title": "Weekend 1 Puddles",
-          "description": "Puddle reflections on Philly Streets from LuaSlice, the characters show upside down in the puddles, with a small water wobble",
-          "author": "Fla-man_OFFICIAL",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b15fe078b013.jpg",
-          "likes": 16,
-          "downloads": 460,
-          "views": 787,
-          "publishedAt": 1796601458,
-          "updatedAt": 1796675304,
-          "url": "https://gamebanana.com/mods/752229",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 636040,
-          "title": "Week 4 Highway Lights",
-          "description": "This mod adds back in the unused Highway lights of week 4! The Highway lights work in both the regular and remixed versions of the stages. This mod also adds back the unused henchmen death mechanic. (NOTE: Some AI was used. However, the only thing AI contributed to the mod was switching the code system from a time based system to a chart based system)Special Thanks:Thank you the Gaby star Studios for fixing the issue with the erect shaders not working!(Note: Based on the FunkCon Interview with PhantomArcade, this unused feature may never be officially implemented into the base game. This mod will continue to be updated unless this sentiment changes.)IMPORTANT NOTE:After downloading the mod and unzipping the zip file, delete the zip file or your game will crash.",
-          "author": "Darkened28461",
-          "image": "https://images.gamebanana.com/img/ss/mods/692746fd9420e.jpg",
-          "likes": 14,
-          "downloads": 5431,
-          "views": 9752,
-          "publishedAt": 1764181927,
-          "updatedAt": 1796546951,
-          "url": "https://gamebanana.com/mods/636040",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -598,8 +598,8 @@
           "author": "DingusCola",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_697e98f2a2968.jpg",
           "likes": 601,
-          "downloads": 234533,
-          "views": 95165,
+          "downloads": 234885,
+          "views": 95264,
           "publishedAt": 1769918333,
           "updatedAt": 1772032782,
           "url": "https://gamebanana.com/mods/650004",
@@ -619,9 +619,9 @@
           "description": "What is Funkin' Remnants? It started out as a gimmick account on Twitter that's dedicated to archiving old content for Friday Night Funkin'!Now we've developed a fully fledged remix mod for the game which features many unused elements that have been covered on Funkin' Remnants Socials before.It also has a pretty nice wireframe style that tries to recapture the simpler vibes of other popular remix mods from back in the day. Neat ain't it?Sing against your wireframe self in a space between dimensions and then play as them through Character Select to experience about 35 bangin' remixed tracks! There's lots to see...THIS MOD WORKS FOR V-SLICE 0.8.6! IF THE MOD STOPS WORKING ON ANY LATER RELEASES WE'LL BE SURE TO UPDATE THE MODPACK AGAIN!Developed by The Funkin' Remnants Crew (2026)",
           "author": "SPG64",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6990ace8782ff.jpg",
-          "likes": 440,
-          "downloads": 159339,
-          "views": 88673,
+          "likes": 441,
+          "downloads": 159675,
+          "views": 88800,
           "publishedAt": 1771103120,
           "updatedAt": 1795750744,
           "url": "https://gamebanana.com/mods/653229",
@@ -636,17 +636,17 @@
           }
         },
         {
-          "id": 690102,
-          "title": "Isn't She Lovely but BF Sing It",
-          "description": "Isn't She Lovely is a song written by Stevie Wonder and has become popular again in recent years due to the launch of TADC Eps 9 which uses the song.This mod tells the story based on week 7 when the GF was about to be shot by Tankman's men and shows a flashback (Reference from Fandom if written by Gooseworx meme)Make sure you have Extra Events installed to play this mod!",
-          "author": "DzakkiPro",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b0d584abfbe2.jpg",
-          "likes": 14,
-          "downloads": 3747,
-          "views": 5565,
-          "publishedAt": 1782738590,
-          "updatedAt": 1796037731,
-          "url": "https://gamebanana.com/mods/690102",
+          "id": 613527,
+          "title": "vs mickey mouse avi on V-Slice port",
+          "description": "the mod is also work on mobile\u0026nbsp;and no more bugs i hope",
+          "author": "Jona Prime",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b12bbf2ea81d.jpg",
+          "likes": 16,
+          "downloads": 258800,
+          "views": 72216,
+          "publishedAt": 1755096640,
+          "updatedAt": 1796390922,
+          "url": "https://gamebanana.com/mods/613527",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -658,17 +658,17 @@
           }
         },
         {
-          "id": 731986,
-          "title": "(online soon)shaders in stage erect",
-          "description": "mega actualizacion el escenario de pico tuvo un mejor rediseño aun tenemos errores pero nimodos ¡pronto actualizacion con 1vs1 online!",
-          "author": "ikerpro11",
-          "image": "https://images.gamebanana.com/img/ss/mods/6add97022c00d.jpg",
-          "likes": 14,
-          "downloads": 1247,
-          "views": 2791,
-          "publishedAt": 1792907151,
-          "updatedAt": 1796166852,
-          "url": "https://gamebanana.com/mods/731986",
+          "id": 752229,
+          "title": "Weekend 1 Puddles",
+          "description": "Puddle reflections on Philly Streets from LuaSlice, the characters show upside down in the puddles, with a small water wobble",
+          "author": "Fla-man_OFFICIAL",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b15fe078b013.jpg",
+          "likes": 16,
+          "downloads": 545,
+          "views": 826,
+          "publishedAt": 1796601458,
+          "updatedAt": 1796675304,
+          "url": "https://gamebanana.com/mods/752229",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -680,17 +680,17 @@
           }
         },
         {
-          "id": 686527,
-          "title": "Ludum Dare Title Screen In V-Slice",
-          "description": "Have You Ever Wanted To Go Back To The Ludum Dare Title Screen Before It Was Changed To The One We Currently Have?Well, Worry Not, Here Is The Mod For You!This Mod Aims To Replace The Current Title Screen With The One From The Ludum Dare Prototype, But With The Current Features, Such As The Girlfriend Song.It Also Has Full Mobile Support, So You Can Go Back In Time With Your Phone Too!You Can Even Customize It By Replacing The Assets Or Adding Them To The State Script, Here Is An Example:Well, With Nothing Else To Say,Hope You Enjoyed The Mod! :D",
-          "author": "GabriGameYT",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a317c41928a9.jpg",
-          "likes": 12,
-          "downloads": 380,
-          "views": 2144,
-          "publishedAt": 1781634291,
-          "updatedAt": 1796558570,
-          "url": "https://gamebanana.com/mods/686527",
+          "id": 627393,
+          "title": "V-Slice Note Colors",
+          "description": "Исправлен мод цветных note, добавлено меню выхода для мобильных устройств.",
+          "author": "Eric Cartmann",
+          "image": "https://images.gamebanana.com/img/ss/mods/6917be3536338.jpg",
+          "likes": 15,
+          "downloads": 10631,
+          "views": 14064,
+          "publishedAt": 1760621404,
+          "updatedAt": 1796765369,
+          "url": "https://gamebanana.com/mods/627393",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -714,8 +714,8 @@
           "author": "YingYang48",
           "image": "https://images.gamebanana.com/img/ss/mods/6ac78879a9175.jpg",
           "likes": 1507,
-          "downloads": 1519577,
-          "views": 3377986,
+          "downloads": 1519962,
+          "views": 3378112,
           "publishedAt": 1613001538,
           "updatedAt": 1794766807,
           "url": "https://gamebanana.com/mods/44225",
@@ -736,8 +736,8 @@
           "author": "JoaDash",
           "image": "https://images.gamebanana.com/img/ss/mods/67775d6828587.jpg",
           "likes": 1109,
-          "downloads": 1954351,
-          "views": 314414,
+          "downloads": 1956154,
+          "views": 314601,
           "publishedAt": 1738810121,
           "updatedAt": 1791706100,
           "url": "https://gamebanana.com/mods/566597",
@@ -758,8 +758,8 @@
           "author": "Denoohay",
           "image": "https://images.gamebanana.com/img/ss/mods/6a7e827a0e607.jpg",
           "likes": 768,
-          "downloads": 1319143,
-          "views": 270850,
+          "downloads": 1319832,
+          "views": 270950,
           "publishedAt": 1730328189,
           "updatedAt": 1786678298,
           "url": "https://gamebanana.com/mods/551727",
@@ -779,9 +779,9 @@
           "description": "You've heard the story before, Sky teleports Boyfriend into her void, GF comes along too I suppose.This is a FAN remake.\u0026nbsp;No we did NOT make this for clout, we just were having fun.Special thanks to Dawn, Alex, \u0026amp; bbpanzu for giving us permission to make this mod!Proof we are allowed to release the mod: QT REWIRED\u0026nbsp;MUST BE INSTALLED FOR BLISSFUL (SKY MIX) TO WORKALLEGRO REQUANTISED MUST BE INSTALLED FOR MODERATO (SKY MIX) TO WORK",
           "author": "st4rcannon",
           "image": "https://images.gamebanana.com/img/ss/mods/6955e8ea4021e.jpg",
-          "likes": 629,
-          "downloads": 1744873,
-          "views": 244828,
+          "likes": 630,
+          "downloads": 1746527,
+          "views": 244973,
           "publishedAt": 1750701603,
           "updatedAt": 1774746521,
           "url": "https://gamebanana.com/mods/602414",
@@ -801,9 +801,9 @@
           "description": "After 4 years, the Sky mod is officially back! This mod includes: -Full Week Including 3 Remade Songs -One Pico mix-V-slice Port of the Classic Mod-Fully Animated Cutscenes-Mid Song Events-Custom Menus-Mobile SupportAnd More Content in Future Updates!OST Playlist:Vs. Sky Redux OST Official Playlist",
           "author": "Dra9on5",
           "image": "https://images.gamebanana.com/img/ss/mods/69128623d3f36.jpg",
-          "likes": 596,
-          "downloads": 564289,
-          "views": 136829,
+          "likes": 597,
+          "downloads": 565334,
+          "views": 136954,
           "publishedAt": 1763770731,
           "updatedAt": 1785891137,
           "url": "https://gamebanana.com/mods/632935",
