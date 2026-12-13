@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-13T07:32:54.884Z",
-  "revision": "0569ac7544831868",
+  "generatedAt": "2026-12-13T23:08:34.031Z",
+  "revision": "c851ed81bb8a5add",
   "gameId": 8694,
   "categoryRoots": [
     28367,
@@ -17,60 +17,16 @@
       "label": "Best of Today",
       "mods": [
         {
-          "id": 44201,
-          "title": "FPS Plus",
-          "description": "This mod aims to improve Friday Night Funkin' in various ways, most notably by increasing the frame rate that the game runs at. Here is a list of changes:Uncapped framerate.Note offsets.More accuracy info.Better Input System.New title screen assets.Many quality of life improvements.Dope-ass video intro.This mod also adds a new system for modding. For resources about FPS Plus modding, check out the Wiki and the examples mods.Get the source code here.",
-          "author": "Rozebud",
-          "image": "https://images.gamebanana.com/img/ss/mods/600534d77b2fd.jpg",
-          "likes": 739,
-          "downloads": 446713,
-          "views": 1111310,
-          "publishedAt": 1610954483,
-          "updatedAt": 1797110460,
-          "url": "https://gamebanana.com/mods/44201",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
-          }
-        },
-        {
-          "id": 331832,
-          "title": "Vs Sonic Exe Redesign",
-          "description": "In this mod,you'll sing against Redesign.exe (The most chopped exe ever) but with 3 weeks and some other songs exclusive for the freeplay",
-          "author": "SSG950 Official",
-          "image": "https://images.gamebanana.com/img/ss/mods/61ed95e9841d6.jpg",
-          "likes": 28,
-          "downloads": 16234,
-          "views": 84686,
-          "publishedAt": 1635528295,
-          "updatedAt": 1797080198,
-          "url": "https://gamebanana.com/mods/331832",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
-          }
-        },
-        {
           "id": 756186,
           "title": "EVIL B01-K1LL3R",
           "description": "Yet another one of Dad's schemes to get BF out of the picture. This time, he's gotten the evil Dr. Jack Einhoff to develop the ultimate rapping machine... EVIL B01-K1LL3R, a robot designed to surpass Boyfriend's rapping ability. If Dad cant beat him, maybe he'll lose to himself...This mod adds a new week with 3 songs + a bonus song in Freeplay.This is a mod pack for FPS Plus and requires at least version 9.1.0 to run.To play the mod extract the zip file into the FPS Plus mods folder. If the folder doesn't exist you can create it yourself or run FPS Plus once to create it.",
           "author": "Rozebud",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1e248105a4f.jpg",
-          "likes": 17,
-          "downloads": 131,
-          "views": 314,
+          "likes": 51,
+          "downloads": 1720,
+          "views": 2670,
           "publishedAt": 1797139028,
-          "updatedAt": 1797142244,
+          "updatedAt": 1797179225,
           "url": "https://gamebanana.com/mods/756186",
           "engine": {
             "id": "fpsplus",
@@ -83,16 +39,38 @@
           }
         },
         {
+          "id": 756401,
+          "title": "SYNTHETICBLU - Hatsune Miku Week",
+          "description": "One full week, three songs, cutscenes and all with the lovely Hatsune Miku!WE RECOMMEND NOT PLAYING FULL WINDOWED------------------------The sun rises, it shines and the mice haven't eaten you in your sleep yet. Oh wait! Check it out, looks like you got some mail... your lovely UNDERGROUND ARTIST of an older sister, Hatsune Miku, is having an upcoming concert... and she invited you! Wait, not just you. Your beautiful voluptuous Girlfriend AS WELL (your words, not hers. SHE WISHES!). Wait, it says the concert's in... JAPAN?! You can't afford to go out of the country.\u0026nbsp;Atleast, not how you used to when you were with your parents and your sister, but you're your own little man now. For many years actually, livin it up in a shack of an office space. So how in the hell are you gonna help her rehearse now? You're gonna have to work odd jobs, sell mixtapes, a lung or tw- Oh wait she's paid for everything, cool.Well damn, I guess we're going to JAPAN, BABY!",
+          "author": "BeefStarchJello",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b1e822654d05.jpg",
+          "likes": 42,
+          "downloads": 997,
+          "views": 1377,
+          "publishedAt": 1797173401,
+          "updatedAt": 1797174219,
+          "url": "https://gamebanana.com/mods/756401",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
           "id": 754892,
           "title": "Week 17",
-          "description": "Rap battle against this skater dude who is trying to steal your girlfriend! He seems kinda chill...WARNING: this mod was made using MOON ENGINE, which is currently in beta and not publicly available yet. So expect bugs, crashes, and missing features!",
+          "description": "This mod features week 17, in which, the main opponent is a guy called \"Derek\".Derek is a demon who loves skateboarding, basically enjoying his youth.Recently, Daddy Dearest met this guy, and decided to ask him to basicallytry and defeat BF, in order to marry GF, since he thinks Derek is better than BF.But during the week, Derek slowly realizes how chill BF is, and they both begin toenjoy their time together.~ Have funWARNING: this mod was made using MOON ENGINE, which is currently in beta and not publicly available yet. So expect bugs, crashes, and missing features!",
           "author": "Toffee.caramel",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1d93f3788dc.jpg",
-          "likes": 10,
-          "downloads": 114,
-          "views": 663,
+          "likes": 15,
+          "downloads": 191,
+          "views": 961,
           "publishedAt": 1797104595,
-          "updatedAt": 1797106607,
+          "updatedAt": 1797192986,
           "url": "https://gamebanana.com/mods/754892",
           "engine": {
             "id": "executable",
@@ -110,9 +88,9 @@
           "description": "Fight against Fancypants! Because... Well.. You seemed bored and wanted somethin' to do!A 3 Song Week with Fun Visuals and Music for you to look at and listen to![Based on the Fancypants Game Series - Made for the Penkaru Funkin' Fanon ModJam]",
           "author": "MadiX3",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1d1e378b2c3.jpg",
-          "likes": 10,
-          "downloads": 141,
-          "views": 468,
+          "likes": 14,
+          "downloads": 219,
+          "views": 714,
           "publishedAt": 1797104351,
           "updatedAt": 1797128418,
           "url": "https://gamebanana.com/mods/755360",
@@ -125,6 +103,28 @@
             "id": 34764,
             "name": "Codename Engine Mod Folders"
           }
+        },
+        {
+          "id": 756306,
+          "title": "Boyfriend vs. CONVICT",
+          "description": "Boyfriend and Girlfriend had very different plans for the night... until a call came in from California. Pico’s locked up behind bars thanks to some \"evil cops\" who refuse to hear him out. The duo sets off on a 40-hour drive from Philadelphia to California. Once there, they trick the police into giving them a tour, leaving GF to keep the officers distracted while BF goes to break Pico out of jail. What could go wrong?This mod features a brand-new week with 3 songs, built exclusively for Psych Engine 1.0.4.",
+          "author": "Triki Troy",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b1e6c2439f9e.jpg",
+          "likes": 14,
+          "downloads": 265,
+          "views": 645,
+          "publishedAt": 1797159127,
+          "updatedAt": 1797191482,
+          "url": "https://gamebanana.com/mods/756306",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
         }
       ]
     },
@@ -133,14 +133,36 @@
       "label": "Best of This Week",
       "mods": [
         {
+          "id": 44201,
+          "title": "FPS Plus",
+          "description": "This mod aims to improve Friday Night Funkin' in various ways, most notably by increasing the frame rate that the game runs at. Here is a list of changes:Uncapped framerate.Note offsets.More accuracy info.Better Input System.New title screen assets.Many quality of life improvements.Dope-ass video intro.This mod also adds a new system for modding. For resources about FPS Plus modding, check out the Wiki and the examples mods.Get the source code here.",
+          "author": "Rozebud",
+          "image": "https://images.gamebanana.com/img/ss/mods/600534d77b2fd.jpg",
+          "likes": 742,
+          "downloads": 447703,
+          "views": 1112347,
+          "publishedAt": 1610954483,
+          "updatedAt": 1797110460,
+          "url": "https://gamebanana.com/mods/44201",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
           "id": 750864,
           "title": "Mr \"Ant\" Tenna's FEACHER Presentation!",
           "description": "Welcome to My (Mr \"Ant\" Tenna) FEACHER Presentation! A GRAND show by YOURS TRULY!!So, buckle your belts, ladies and germs! This'll be HECK OF A SHOW!FeaturingME!!FUN!!!!TV!!!!!!!!!AND ONE GRAND PRIZE FOR OUR WINNERS!!!!...What?? MIKE! Don't tell then about our surprise!!! CUT!!!",
           "author": "vladosikos17",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1309d2c2239.jpg",
-          "likes": 161,
-          "downloads": 25003,
-          "views": 16085,
+          "likes": 163,
+          "downloads": 26070,
+          "views": 16481,
           "publishedAt": 1796410774,
           "updatedAt": 1796776240,
           "url": "https://gamebanana.com/mods/750864",
@@ -161,8 +183,8 @@
           "author": "The Big Boss 050",
           "image": "https://images.gamebanana.com/img/ss/mods/6a31ceca091c8.jpg",
           "likes": 113,
-          "downloads": 24123,
-          "views": 33869,
+          "downloads": 24267,
+          "views": 33915,
           "publishedAt": 1742496031,
           "updatedAt": 1796620860,
           "url": "https://gamebanana.com/mods/582726",
@@ -183,8 +205,8 @@
           "author": "cravethyrave",
           "image": "https://images.gamebanana.com/img/ss/mods/6b0b590356fa3.jpg",
           "likes": 88,
-          "downloads": 4939,
-          "views": 22921,
+          "downloads": 4940,
+          "views": 23034,
           "publishedAt": 1755844445,
           "updatedAt": 1796850985,
           "url": "https://gamebanana.com/mods/615291",
@@ -205,8 +227,8 @@
           "author": "Keith Jark",
           "image": "https://images.gamebanana.com/img/ss/mods/6851d4816fee1.jpg",
           "likes": 50,
-          "downloads": 5088,
-          "views": 15485,
+          "downloads": 5370,
+          "views": 15560,
           "publishedAt": 1750193850,
           "updatedAt": 1796827533,
           "url": "https://gamebanana.com/mods/601183",
@@ -219,28 +241,6 @@
             "id": 28367,
             "name": "Psych Engine Mod Folders"
           }
-        },
-        {
-          "id": 666603,
-          "title": "Doki Doki Takover :: Bad Ending Plus",
-          "description": "Doki Doki Takeover: Bad Ending PlusThe full experience is finally here!Doki Doki Takeover: Bad Ending Plus is now officially complete. The full project has been finished and is fully playable.Although the main development has reached completion, the mod will continue to receive regular updates, improvements, bug fixes, and potentially additional content over time.Supported EnginesThis mod is currently supported on the following engines:- Psych Engine 0.7.3- Psych Engine 0.6.3 (Recommended for the best gameplay experience)- Psych Engine 0.7hFuture CompatibilitySupport for additional engines may be introduced in the V3.0 Update.Content Warning⚠️ Please read before playing. ⚠️This mod contains:- Flashing lights- Blood displayed in the HUD- Blood effects on screen- Disturbing or frightening sprites and visualsThese visual effects may cause discomfort for some players.If you experience dizziness, headaches, eye strain, or any other form of discomfort, please stop playing immediately.Your safety comes first. As DamienoplayzYT once said, \"Roblox be like with updates\" — so please play with caution.Content FilterA version designed for players who are sensitive to these visual effects is currently in production and undergoing beta testing.To access the Content Filter:1. While playing a song, press the 1 key on your keyboard.2. Select Content Filter from the menu.3. Press E to activate or deactivate the filter.Please note that this feature is currently in beta, final version probably come in v3.0.0Supported DevicesThe mod is currently playable on:- PC / Desktop- Laptops / Notebooks- Mobile devicesAdditional NotesAlthough the main project is complete, future updates may still include:- Bug fixes- Optimization improvements- Visual polish- Reworked content- Additional compatibility support- Small additions or bonus content- More surprises in future updatesThank you for playing and supporting Doki Doki Takeover: Bad Ending Plus.The full experience is finally here, but this may not be the end of the journey. Because a bad ending never truly ends.Created with love by Evan.",
-          "author": "Nexus Team",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a9866ba335c1.jpg",
-          "likes": 48,
-          "downloads": 35006,
-          "views": 31785,
-          "publishedAt": 1775338865,
-          "updatedAt": 1796948391,
-          "url": "https://gamebanana.com/mods/666603",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
-          }
         }
       ]
     },
@@ -249,14 +249,36 @@
       "label": "Best of This Month",
       "mods": [
         {
+          "id": 722299,
+          "title": "[ALPHA] FNF - Sonic Adventure Blast",
+          "description": "SONIC ADVENTURE BLASTWE BLAST THROUGH WITH SONIC SPEED The ultimate adventure is here! Do you have what it takes to match Sonic's speed in our playable game? DOWNLOAD NOW!! ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ Thank you very much for the support ♥️! We are happy to know the project has been well received We will try to upload more content soon, stay tuned! New Updates Coming in the Future! ━━━━━━━━━━━━━━━━",
+          "author": "Luisuke Destroyer",
+          "image": "https://images.gamebanana.com/img/ss/mods/800-90_6afb84c0b4cf8.jpg",
+          "likes": 55,
+          "downloads": 3911,
+          "views": 6269,
+          "publishedAt": 1794870001,
+          "updatedAt": 1795116372,
+          "url": "https://gamebanana.com/mods/722299",
+          "engine": {
+            "id": "psych",
+            "name": "Psych Engine",
+            "icon": "psych.png"
+          },
+          "category": {
+            "id": 28367,
+            "name": "Psych Engine Mod Folders"
+          }
+        },
+        {
           "id": 739836,
           "title": "Barnacle Funkin' - Wave 1",
           "description": "After BF and GF take a nice vacation to the ocean blue, an accident drops them in the water and down into an adventure with SpongeBob Squarepants like no other!DEVELOPED BY THE KRUSTY KREW - WAVE 1 OUT NOW!Barnacle Funkin' is a mod for Codename Engine about Spongebob Squarepants and friends.Featuring brand new menus, UI \u0026 mechanics. Take on opponents like the titular character, Patrick, Squidward, Sandy, \u0026 more--with the 6 playable songs in Wave 1.This mod has been in development for close to 4 years, with an on-and-off development cycle. A lot of content shown off on the Barnacle Funkin' social media accounts is not present within the mod as of now.",
           "author": "baconanimates2",
-          "image": "https://images.gamebanana.com/img/ss/mods/800-90_6af6714d00672.jpg",
+          "image": "https://images.gamebanana.com/img/ss/mods/6af6714d00672.jpg",
           "likes": 135,
-          "downloads": 12668,
-          "views": 10639,
+          "downloads": 12735,
+          "views": 10735,
           "publishedAt": 1794537199,
           "updatedAt": 1795144895,
           "url": "https://gamebanana.com/mods/739836",
@@ -278,7 +300,7 @@
           "image": "https://images.gamebanana.com/img/ss/mods/6af8f6a0f2557.jpg",
           "likes": 82,
           "downloads": 894,
-          "views": 21746,
+          "views": 21758,
           "publishedAt": 1733719015,
           "updatedAt": 1795793049,
           "url": "https://gamebanana.com/mods/551713",
@@ -299,8 +321,8 @@
           "author": "Key97",
           "image": "https://images.gamebanana.com/img/ss/mods/68dc67ab65e1a.jpg",
           "likes": 74,
-          "downloads": 20156,
-          "views": 41478,
+          "downloads": 20252,
+          "views": 41483,
           "publishedAt": 1737928649,
           "updatedAt": 1796511039,
           "url": "https://gamebanana.com/mods/571604",
@@ -321,8 +343,8 @@
           "author": "DeathWishFNF",
           "image": "https://images.gamebanana.com/img/ss/mods/6aed440b68b6d.jpg",
           "likes": 74,
-          "downloads": 10303,
-          "views": 10192,
+          "downloads": 10429,
+          "views": 10279,
           "publishedAt": 1794078260,
           "updatedAt": 1795133211,
           "url": "https://gamebanana.com/mods/720136",
@@ -334,28 +356,6 @@
           "category": {
             "id": 34764,
             "name": "Codename Engine Mod Folders"
-          }
-        },
-        {
-          "id": 570948,
-          "title": "FNF: MASCOT MASH! - Volume 2",
-          "description": "FRIDAY NIGHT FUNKIN - MASCOT MASH!Check out the trailer here:Mascot Mash is a mod involving many different mascots and creators! Each song has its own artstyle and vibe, so hopefully, there will always be something for you! Brand new menus, very unique styles, and 10 total songs, . Volume 1 included three mascots: Jaws, Pumkay and Tarro!Volume 2 adds seven (?) new mascots and songs: Jospi, CG, Moa, Kreature, Tailer, Pav and Ace!Please check out the credits sections for everyone who took part. We have one more volume planned out, so keep an eye out!",
-          "author": "Mkv8",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b12f48b1f372.jpg",
-          "likes": 72,
-          "downloads": 1655,
-          "views": 13495,
-          "publishedAt": 1737737404,
-          "updatedAt": 1796405665,
-          "url": "https://gamebanana.com/mods/570948",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
           }
         }
       ]
@@ -371,8 +371,8 @@
           "author": "Antonyny",
           "image": "https://images.gamebanana.com/img/ss/mods/69ce0f9e22597.jpg",
           "likes": 107,
-          "downloads": 10558,
-          "views": 15870,
+          "downloads": 10595,
+          "views": 15886,
           "publishedAt": 1754528161,
           "updatedAt": 1790127593,
           "url": "https://gamebanana.com/mods/611878",
@@ -387,14 +387,36 @@
           }
         },
         {
+          "id": 570948,
+          "title": "FNF: MASCOT MASH! - Volume 2",
+          "description": "FRIDAY NIGHT FUNKIN - MASCOT MASH!Check out the trailer here:Mascot Mash is a mod involving many different mascots and creators! Each song has its own artstyle and vibe, so hopefully, there will always be something for you! Brand new menus, very unique styles, and 10 total songs, . Volume 1 included three mascots: Jaws, Pumkay and Tarro!Volume 2 adds seven (?) new mascots and songs: Jospi, CG, Moa, Kreature, Tailer, Pav and Ace!Please check out the credits sections for everyone who took part. We have one more volume planned out, so keep an eye out!",
+          "author": "Mkv8",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b12f48b1f372.jpg",
+          "likes": 72,
+          "downloads": 1688,
+          "views": 13545,
+          "publishedAt": 1737737404,
+          "updatedAt": 1796405665,
+          "url": "https://gamebanana.com/mods/570948",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
           "id": 732685,
           "title": "FNF vs jason the gamer",
           "description": "friday night funky vs jason and carlos modMake sure to check out Jason's Goodie Jar after you've fully played the mod!",
           "author": "cj_crew",
           "image": "https://images.gamebanana.com/img/ss/mods/6ae92357d2832.jpg",
           "likes": 72,
-          "downloads": 6268,
-          "views": 10376,
+          "downloads": 6308,
+          "views": 10468,
           "publishedAt": 1793949544,
           "updatedAt": 1795831671,
           "url": "https://gamebanana.com/mods/732685",
@@ -415,8 +437,8 @@
           "author": "Herox_",
           "image": "https://images.gamebanana.com/img/ss/mods/6b0b92569ab5c.jpg",
           "likes": 69,
-          "downloads": 8393,
-          "views": 13319,
+          "downloads": 8496,
+          "views": 13379,
           "publishedAt": 1764450918,
           "updatedAt": 1795921206,
           "url": "https://gamebanana.com/mods/636619",
@@ -437,8 +459,8 @@
           "author": "ivyanimations",
           "image": "https://images.gamebanana.com/img/ss/mods/6b133f7695ab1.jpg",
           "likes": 61,
-          "downloads": 3460,
-          "views": 10989,
+          "downloads": 3480,
+          "views": 11011,
           "publishedAt": 1764900007,
           "updatedAt": 1796425729,
           "url": "https://gamebanana.com/mods/637622",
@@ -450,28 +472,6 @@
           "category": {
             "id": 34764,
             "name": "Codename Engine Mod Folders"
-          }
-        },
-        {
-          "id": 686054,
-          "title": "Muse Knockdown [Just as Planned]",
-          "description": "Muse Knockdown [Just as Planned] is a Unofficial MuseDash x Friday Night Funkin Collab ProjectThis is the long awaited \"Just as Planned\" Rework/V2 of the original mod with not only more content, but also a complete overhaul of it's first version.This mod as a whole has been in development for 3ish Years and i hope you guys enjoyed what we have========================================[This mod includes]:-16 Original Songs (both brand new and reworked classics)-New Mechanics, Visuals and Events!-3 Difficulty Options (Easy, Hard and MASTER)-A Gallery-Funny Menu Interactions-And Potentially More?========================================The mod also has an option for Codename Engine modpacks!However it only works on Codename Engine 1.0.1 If you use Experimental Versions it'll most likely break========================================Make sure to follow us on Twitter for news on our Team's future projects!",
-          "author": "Jozin191",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a2ef31305810.jpg",
-          "likes": 58,
-          "downloads": 2134,
-          "views": 8172,
-          "publishedAt": 1781470802,
-          "updatedAt": 1795625297,
-          "url": "https://gamebanana.com/mods/686054",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
           }
         }
       ]
@@ -486,9 +486,9 @@
           "description": "Friday Night Funkin’: [RESCRIPT] is an FNF mod loosely based on Pibby Corrupted’s “Blueballed”. We hope you enjoy this little project! -Team CribThere are optimizations for flashing lights, quality, and shaders. We've tried our best to make this as accessible as possible. This mod uses P-Slice engine",
           "author": "PickleNuts",
           "image": "https://images.gamebanana.com/img/ss/mods/69cc5b438fd79.jpg",
-          "likes": 281,
-          "downloads": 123652,
-          "views": 50933,
+          "likes": 282,
+          "downloads": 123790,
+          "views": 51027,
           "publishedAt": 1779474976,
           "updatedAt": 1784228187,
           "url": "https://gamebanana.com/mods/665295",
@@ -503,14 +503,36 @@
           }
         },
         {
+          "id": 686054,
+          "title": "Muse Knockdown [Just as Planned]",
+          "description": "Muse Knockdown [Just as Planned] is a Unofficial MuseDash x Friday Night Funkin Collab ProjectThis is the long awaited \"Just as Planned\" Rework/V2 of the original mod with not only more content, but also a complete overhaul of it's first version.This mod as a whole has been in development for 3ish Years and i hope you guys enjoyed what we have========================================[This mod includes]:-16 Original Songs (both brand new and reworked classics)-New Mechanics, Visuals and Events!-3 Difficulty Options (Easy, Hard and MASTER)-A Gallery-Funny Menu Interactions-And Potentially More?========================================The mod also has an option for Codename Engine modpacks!However it only works on Codename Engine 1.0.1 If you use Experimental Versions it'll most likely break========================================Make sure to follow us on Twitter for news on our Team's future projects!",
+          "author": "Jozin191",
+          "image": "https://images.gamebanana.com/img/ss/mods/6a2ef31305810.jpg",
+          "likes": 59,
+          "downloads": 2151,
+          "views": 8187,
+          "publishedAt": 1781470802,
+          "updatedAt": 1795625297,
+          "url": "https://gamebanana.com/mods/686054",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
           "id": 738669,
           "title": "Cassette Girl - TAPE REWIND",
           "description": "Cassette Girl has been always an loved character with not so many mods. So, why not REWIND those memories back?We present to you Cassette Girl - Tape Rewind!An mod made as an love letter as for the character and for the game too. We feature to you:2 weeks in total featuring Cassette Girl and Cassette Goon6 songs in totalCustom Menus for MainMenu, Freeplay and PauseMenuSimple Modcharts to make the experience more \"vibrant\"CassettesPLAY THIS IN THE LASTEST GAMEBANANA RELEASE OF CODENAME, IF YOU PLAY THIS IN OTHER VERSION YOU'LL HAVE LOTS OF BUGS! https://gamebanana.com/mods/download/598553",
           "author": "Blochy",
           "image": "https://images.gamebanana.com/img/ss/mods/6af2a07498b6b.jpg",
           "likes": 52,
-          "downloads": 6387,
-          "views": 6334,
+          "downloads": 6476,
+          "views": 6408,
           "publishedAt": 1795788620,
           "updatedAt": 1795841570,
           "url": "https://gamebanana.com/mods/738669",
@@ -525,25 +547,25 @@
           }
         },
         {
-          "id": 679320,
-          "title": "BUMFUZZLE 2026",
-          "description": "Bumfuzzle 2026 is a mod celebrating the anniversary of Vs. Goober! Goober is a character that I made in MS Paint a while back, and I really enjoy his simple design. So I made a fun mod about him! I hope you all enjoy this mod as much as I did making it!This mod includes...- Two songs- A whole remade UI- Cute characters- Fun events- Death sprites :DThis mod should be used with P-slice engine.",
-          "author": "Critterpedia",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a110aafa8d94.jpg",
-          "likes": 51,
-          "downloads": 2908,
-          "views": 6861,
-          "publishedAt": 1779485757,
-          "updatedAt": 1795889723,
-          "url": "https://gamebanana.com/mods/679320",
+          "id": 666603,
+          "title": "Doki Doki Takover :: Bad Ending Plus",
+          "description": "Doki Doki Takeover: Bad Ending PlusThe full experience is finally here!Doki Doki Takeover: Bad Ending Plus is now officially complete. The full project has been finished and is fully playable.Although the main development has reached completion, the mod will continue to receive regular updates, improvements, bug fixes, and potentially additional content over time.Supported EnginesThis mod is currently supported on the following engines:- Psych Engine 0.7.3- Psych Engine 0.6.3 (Recommended for the best gameplay experience)- Psych Engine 0.7hFuture CompatibilitySupport for additional engines may be introduced in the V3.0 Update.Content Warning⚠️ Please read before playing. ⚠️This mod contains:- Flashing lights- Blood displayed in the HUD- Blood effects on screen- Disturbing or frightening sprites and visualsThese visual effects may cause discomfort for some players.If you experience dizziness, headaches, eye strain, or any other form of discomfort, please stop playing immediately.Your safety comes first. As DamienoplayzYT once said, \"Roblox be like with updates\" — so please play with caution.Content FilterA version designed for players who are sensitive to these visual effects is currently in production and undergoing beta testing.To access the Content Filter:1. While playing a song, press the 1 key on your keyboard.2. Select Content Filter from the menu.3. Press E to activate or deactivate the filter.Please note that this feature is currently in beta, final version probably come in v3.0.0Supported DevicesThe mod is currently playable on:- PC / Desktop- Laptops / Notebooks- Mobile devicesAdditional NotesAlthough the main project is complete, future updates may still include:- Bug fixes- Optimization improvements- Visual polish- Reworked content- Additional compatibility support- Small additions or bonus content- More surprises in future updatesThank you for playing and supporting Doki Doki Takeover: Bad Ending Plus.The full experience is finally here, but this may not be the end of the journey. Because a bad ending never truly ends.Created with love by Evan.",
+          "author": "Nexus Team",
+          "image": "https://images.gamebanana.com/img/ss/mods/6a9866ba335c1.jpg",
+          "likes": 48,
+          "downloads": 35051,
+          "views": 31933,
+          "publishedAt": 1775338865,
+          "updatedAt": 1796948391,
+          "url": "https://gamebanana.com/mods/666603",
           "engine": {
-            "id": "psych",
-            "name": "Psych Engine",
-            "icon": "psych.png"
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
           },
           "category": {
-            "id": 28367,
-            "name": "Psych Engine Mod Folders"
+            "id": 3827,
+            "name": "Executable Mod Folders"
           }
         },
         {
@@ -553,8 +575,8 @@
           "author": "javier javier 36",
           "image": "https://images.gamebanana.com/img/ss/mods/6b0f178eaa434.jpg",
           "likes": 48,
-          "downloads": 4575,
-          "views": 6390,
+          "downloads": 4643,
+          "views": 6513,
           "publishedAt": 1796151388,
           "updatedAt": 1796527332,
           "url": "https://gamebanana.com/mods/749192",
@@ -567,7 +589,13 @@
             "id": 28367,
             "name": "Psych Engine Mod Folders"
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "year",
+      "label": "Best of This Year",
+      "mods": [
         {
           "id": 685238,
           "title": "(SONIC.EXE) FNF: Catastrophic Collage",
@@ -575,8 +603,8 @@
           "author": "jaydenlol07",
           "image": "https://images.gamebanana.com/img/ss/mods/6ae67eae6e68b.jpg",
           "likes": 47,
-          "downloads": 2089,
-          "views": 5743,
+          "downloads": 2111,
+          "views": 5745,
           "publishedAt": 1781233884,
           "updatedAt": 1793489363,
           "url": "https://gamebanana.com/mods/685238",
@@ -589,56 +617,6 @@
             "id": 34764,
             "name": "Codename Engine Mod Folders"
           }
-        }
-      ]
-    },
-    {
-      "id": "year",
-      "label": "Best of This Year",
-      "mods": [
-        {
-          "id": 553388,
-          "title": "SollVerse [Release 1.0 Update!] [OUT OF BETA!]",
-          "description": "One day, Boyfriend and Girlfriend woke up in a place they shouldn’t have been. The air was quiet, and the world felt strangely unfamiliar. In the distance, a tall figure stepped forward, staring straight at Boyfriend....SollVerse is a fun project that has been inspired by Mid-Fight Masses and Muzix Medley (apart from what happened....).RELEASE 1.0!\u0026nbsp;This Version features 5 songs.??? By ??? (new song coming soon.)Atomizer By Kyotoxer!Sapphire By SollaxxScape \u0026amp; Kyotoxer!\u0026nbsp;Epistrophy By TheMFM!Amethyst By TheMFM!and one more extra song ;)Main Menu Theme by SollaxxScapeSollaxx Engine v2.2! An engine built for this mod with extra features and gameplay!It is compatible with Psych Engine 0.6.3 and up.Source code: https://github.com/SollaxxScape/Sollaxx-Engineall engine ports are allowed. And I mean ALL.\u0026nbsp;More soon!Disclaimer: The mod has just left the BETA STAGE, but still will have tons of updates in the future.updates will be available over time of mod's development.Stay Tuned!-SollaxxScape",
-          "author": "SollaxxScape",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a651c2dc0ecf.jpg",
-          "likes": 44,
-          "downloads": 16991,
-          "views": 24939,
-          "publishedAt": 1730671567,
-          "updatedAt": 1795082517,
-          "url": "https://gamebanana.com/mods/553388",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
-          }
-        },
-        {
-          "id": 741089,
-          "title": "PIBBY APOCALYPSE | REVAMPED [PART 1]",
-          "description": "WARNING:This mod contains flashing lights, intense visual effects, and loud sounds. Review the visual settings before playing and stop if the effects cause discomfort.“Pibby Apocalypse: Revamped” is an updated version of the original 2023 demo, featuring revamped graphics, stage effects, transitions, and menus. Play through seven main tracks, and immerse yourself in the atmosphere and visual style created by our “ColStorm Crew” team.We made \"PA: Revamped\" out of our love and respect for Pibby Apocalypse and the work of its original creators. This is an unofficial fan-made project created in honor of the original mod. It is in no way affiliated with the original Pibby Apocalypse development team.This is Part 1 of “PA: Revamped” — the first of three planned parts and just the beginning of our journey.We still have so much we want to share with you, and this first release is our first step toward bringing this vision to life. Currently, part 1 includes the following tracks:Child’s PlayMy Amazing WorldRETCONForgotten WorldBlessed By SwordsBrotherly LoveSuffering SiblingsWe thank you from the bottom of our hearts for your support! Whether you’ve been following the development, sharing our work, helping to test the mod, or discovering it for the first time today—we’re so glad you’re with us! We’ve poured a lot of time, care, and love into this project, and the chance to finally share this first part with you means the world to our team. We hope you’ll stay with us until the end of this journey. There’s still a lot ahead, and we look forward to continuing to create it together with you.With love, ColStorm Crew",
-          "author": "ItzRanbins",
-          "image": "https://images.gamebanana.com/img/ss/mods/6af9c7ab9e9aa.jpg",
-          "likes": 44,
-          "downloads": 20678,
-          "views": 8726,
-          "publishedAt": 1795005149,
-          "updatedAt": 1796459719,
-          "url": "https://gamebanana.com/mods/741089",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
-          }
         },
         {
           "id": 622952,
@@ -648,7 +626,7 @@
           "image": "https://images.gamebanana.com/img/ss/mods/6a00dc8e67dc7.jpg",
           "likes": 43,
           "downloads": 198,
-          "views": 9216,
+          "views": 9225,
           "publishedAt": 1758927330,
           "updatedAt": 1778443101,
           "url": "https://gamebanana.com/mods/622952",
@@ -669,8 +647,8 @@
           "author": "rapparep lol",
           "image": "https://images.gamebanana.com/img/ss/mods/6aed1b1c06a3f.jpg",
           "likes": 42,
-          "downloads": 1325,
-          "views": 3769,
+          "downloads": 1336,
+          "views": 3781,
           "publishedAt": 1793923951,
           "updatedAt": 1793923951,
           "url": "https://gamebanana.com/mods/736830",
@@ -691,11 +669,33 @@
           "author": "Heckat",
           "image": "https://images.gamebanana.com/img/ss/mods/6aed125d8fb4b.jpg",
           "likes": 39,
-          "downloads": 7419,
-          "views": 5318,
+          "downloads": 7522,
+          "views": 5360,
           "publishedAt": 1793913624,
           "updatedAt": 1793984728,
           "url": "https://gamebanana.com/mods/736770",
+          "engine": {
+            "id": "codename",
+            "name": "Codename Engine",
+            "icon": "codename.png"
+          },
+          "category": {
+            "id": 34764,
+            "name": "Codename Engine Mod Folders"
+          }
+        },
+        {
+          "id": 737045,
+          "title": "Swan Song",
+          "description": "The Winner of Codename Engine's Bait \u0026amp; Switch Mod Jam\"I hope this letter finds you well.\"An Original FNF mod inspired by World of Horror, works of Junji Ito and various different visual novels.With music inspired by Arcaea, Porter Robinson, Tracy Hyde and Akira Yamaoka.This mod also has color palette customization.Use Codename Engine 1.0.1. This mod will probably break on earlier or later versions.CONTENT WARNINGFlashing LightsGraphic ImageryLoud NoisesDepression \u0026amp; AnxietyDeathSuicideViewer's discretion is advised, You have been warned.",
+          "author": "FearmongerWade",
+          "image": "https://images.gamebanana.com/img/ss/mods/6aedfbbfc77b6.jpg",
+          "likes": 33,
+          "downloads": 1357,
+          "views": 2744,
+          "publishedAt": 1793982342,
+          "updatedAt": 1796684241,
+          "url": "https://gamebanana.com/mods/737045",
           "engine": {
             "id": "codename",
             "name": "Codename Engine",
@@ -719,8 +719,8 @@
           "author": "Banbuds",
           "image": "https://images.gamebanana.com/img/ss/mods/60b7d8741ac99.jpg",
           "likes": 3204,
-          "downloads": 4686289,
-          "views": 9526290,
+          "downloads": 4686881,
+          "views": 9526518,
           "publishedAt": 1615930285,
           "updatedAt": 1622678310,
           "url": "https://gamebanana.com/mods/44334",
@@ -741,8 +741,8 @@
           "author": "atsuover",
           "image": "https://images.gamebanana.com/img/ss/mods/608f014c1c991.jpg",
           "likes": 2645,
-          "downloads": 2040135,
-          "views": 4450457,
+          "downloads": 2040531,
+          "views": 4450610,
           "publishedAt": 1620061183,
           "updatedAt": 1748771994,
           "url": "https://gamebanana.com/mods/166531",
@@ -763,8 +763,8 @@
           "author": "Clowfoe",
           "image": "https://images.gamebanana.com/img/ss/mods/69ecfeb268eec.jpg",
           "likes": 2378,
-          "downloads": 1953947,
-          "views": 3370831,
+          "downloads": 1955065,
+          "views": 3371113,
           "publishedAt": 1619342831,
           "updatedAt": 1794196848,
           "url": "https://gamebanana.com/mods/55652",
@@ -785,8 +785,8 @@
           "author": "Nate Anim8",
           "image": "https://images.gamebanana.com/img/ss/mods/602ad2dd9c20e.jpg",
           "likes": 2202,
-          "downloads": 3784863,
-          "views": 8883369,
+          "downloads": 3785421,
+          "views": 8883513,
           "publishedAt": 1612158409,
           "updatedAt": 1623015492,
           "url": "https://gamebanana.com/mods/44214",
@@ -806,9 +806,9 @@
           "description": "After a year's worth of work, the final update to Friday Night Funkin' Doki Doki Takeover is here! Presenting, Doki Doki Takeover Plus!The FNF and DDLC worlds have entangled, causing unusual things to occur when Monika finds herself in the Hating Sim and when Boyfriend and Girlfriend wind up in the Literature Club. How shall things fare for these three and the rest of the club?This mod includes:\u003e30+ Songs featuring all your favorite Literature Club members!\u003eA full fledged story spanning across several weeks!\u003e40+ Costumes for each character!\u003eLots of secret content to discover!",
           "author": "DusterBuster",
           "image": "https://images.gamebanana.com/img/ss/mods/640df83edbfb5.jpg",
-          "likes": 2100,
-          "downloads": 850153,
-          "views": 2942174,
+          "likes": 2101,
+          "downloads": 850286,
+          "views": 2942336,
           "publishedAt": 1612684315,
           "updatedAt": 1703549459,
           "url": "https://gamebanana.com/mods/47364",
