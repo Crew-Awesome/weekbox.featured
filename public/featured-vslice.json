@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-21T17:54:27.409Z",
-  "revision": "7dce665d0d324b58",
+  "generatedAt": "2026-12-22T00:33:12.706Z",
+  "revision": "7f0333923e10604e",
   "gameId": 8694,
   "categoryRoots": [
     29202
@@ -17,56 +17,12 @@
           "description": "This mod contains Flashing Lights in certain levels, songs and sequences.Face off against Hank J. Wimbleton, the protagonist of the Madness Combat series in 2(?) original songs by Yoshi Dam and mapleladle. Some sources claim The Auditor may have had some involvement in Boyfriend and Girlfriend's trip to Nevada.Nene the knife-obsessed assassin is seeking revenge on Boyfriend and Girlfriend after the events of Due Debts. Face off against Nene in 3 original songs by Asher, NeLeeO \u0026 krimzonred.DOYLIAH Modpack is compatible with Friday Night Funkin' Mobile for Android and iOS.",
           "author": "krimzon",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2891cce08f6.jpg",
-          "likes": 203,
-          "downloads": 56908,
-          "views": 75712,
+          "likes": 206,
+          "downloads": 57219,
+          "views": 76052,
           "publishedAt": 1728074041,
           "updatedAt": 1797837340,
           "url": "https://gamebanana.com/mods/546091",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 701850,
-          "title": "Reimaginated Skins",
-          "description": "Tired of the simple design of the main trio? Well, not anymore! This mod is here to redesign the classic look with better outfits based on Baddies Reloaded and Animania.",
-          "author": "Fan De FNF (V Slice Porter)",
-          "image": "https://images.gamebanana.com/img/ss/mods/6ae5f91a291c3.jpg",
-          "likes": 63,
-          "downloads": 24498,
-          "views": 19076,
-          "publishedAt": 1786218482,
-          "updatedAt": 1797805622,
-          "url": "https://gamebanana.com/mods/701850",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 756411,
-          "title": "R.A.D.A.R RUMBLE",
-          "description": "On a lovely late night walk, BF and GF conveniently bump into a group of policer officers, and in an attempt to get her survey signed, 'Officer' Masayo resorts to rap battling... is a survey REALLY that important though?\"Keeping your city super AND natural\" - Regulatory Administration of Demon Analysis \u0026 Research (R.A.D.A.R)This mod adds a whole BRAND NEW 3 song week to the base version of Friday Night Funkin'HOW TO INSTALL:Download v-slice version 0.8.6 and extract it.Put the mods folder in the same folder as Funkin.exe.Run Funkin.exe and enjoy!",
-          "author": "Merritz",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b1eb78db5645.jpg",
-          "likes": 34,
-          "downloads": 945,
-          "views": 2721,
-          "publishedAt": 1797173744,
-          "updatedAt": 1797806460,
-          "url": "https://gamebanana.com/mods/756411",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -83,9 +39,9 @@
           "description": "Ts a SUPA, MEGA, ULTRA modpack for 17bucks, contains the musics for 17bucks: floor1 and fanmades (which in my opinion, I think are very cool) this songpack includes (in total) more than 50 SONGS! This songpack have fanmades, remixes, fancharts and musics with new sprites, i hope you like it!Honestly, I have more plans for the future, but for now, enjoy this version. I hope you like it because this was the most difficult thing to adapt in my entire life! P.S: And this is the channel that made the video for the page for me, and his channel will be tagged here, subscribe! He's a cool dawg!My tiktok",
           "author": "pixelbit",
           "image": "https://images.gamebanana.com/img/ss/mods/6a8c83a73c9a6.jpg",
-          "likes": 19,
-          "downloads": 8264,
-          "views": 13639,
+          "likes": 20,
+          "downloads": 8330,
+          "views": 13705,
           "publishedAt": 1787593950,
           "updatedAt": 1797853595,
           "url": "https://gamebanana.com/mods/709202",
@@ -100,17 +56,61 @@
           }
         },
         {
-          "id": 700934,
-          "title": "BfTrift'2026 (Retake)",
-          "description": "Este es un proyecto que llevo haciendo hace tiempo, tiene todas las variantes del peliazul con un retoque más moderno como en las promociones del juego base ¡¡y sin huecos!!, es la primera vez que subo un mod así que espero que lo disfruten.... pronto van a ver más cosas que lo complementen. ;)",
-          "author": "Lentrift16",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b27fda9c82ac.jpg",
-          "likes": 13,
-          "downloads": 3375,
-          "views": 6513,
-          "publishedAt": 1785982787,
-          "updatedAt": 1797808598,
-          "url": "https://gamebanana.com/mods/700934",
+          "id": 736800,
+          "title": "Psych Engine Things",
+          "description": "ABOUT THE MOD:Do you remember the old splashes, old arrow behavior, and long notes opacity? So now, you can have it here! This mod is only visual, nothing extraordinary.FEATURES:- Old/Psych Engine Splashes;- Long notes sustain opacity;- Arrow glow remains active while pressed;- Botplay (Psych Engine style, enable or disable it on preferences);- Ghost Tapping (Enable or disable it on preferences);- Psych Engine Crushers;- No Combo Stacking;- Splash Types;- Psych Icon Bops;- Icon Colors.ENGINE THINGS COLLECTION:Check the other Engine Things projects:• Kade Engine Things",
+          "author": "_NoobGuyX",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b294e216d565.jpg",
+          "likes": 12,
+          "downloads": 1937,
+          "views": 3918,
+          "publishedAt": 1793918559,
+          "updatedAt": 1797871003,
+          "url": "https://gamebanana.com/mods/736800",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 760742,
+          "title": "Dani Mix: Lily's DLC",
+          "description": "This mod was created cuz today its Lily's Birthday so if you want to play it go ahead",
+          "author": "DanNav545",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b291815c18e3.jpg",
+          "likes": 10,
+          "downloads": 190,
+          "views": 262,
+          "publishedAt": 1797855424,
+          "updatedAt": 1797855474,
+          "url": "https://gamebanana.com/mods/760742",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 758309,
+          "title": "Mario's Madness V-Slice (PC \u0026 Mobile)",
+          "description": "A unified port of 18 songs from Mario's Madness V2 for Friday Night Funkin' Base Game (0.9 Preview #5), available for PC and Mobile.Requires FNF v0.9 Feature Preview #5 (PC \u0026amp; Mobile) or FNF v0.8.6 / v0.8.8 (Mobile).Included Songs:- It's a Me (Story Mode and Freeplay)- Starman Slaughter (Story Mode and Freeplay)- Golden Land (Freeplay)- Paranoia (Freeplay)- No Party (Freeplay)- Alone (Freeplay)- Apparition (Freeplay)- Dark Forest (Freeplay)- Oh God No (Story Mode and Freeplay)- I Hate You (Story Mode and Freeplay)- Powerdown (Story Mode and Freeplay)- Demise (Story Mode and Freeplay)- Dictator (Freeplay)- Overdue (Freeplay)- All-Stars (Freeplay)- Unbeatable (Freeplay)- Thalassophobia (Freeplay)- Last Course (Freeplay)Features:- Ported using the official Mario's Madness V2 source code and final release assets- Complete 4-act All-Stars, 4-level Unbeatable, and full Overdue chase sequence with cutscenes, mechanics, and events- Coin note and air mechanics in Thalassophobia, and dodge mechanic in Last Course- Custom Mario's Madness combo pop-ups, icons, health bar gimmicks, and note styles (Mario, Virtual, GB, DS)- Psych Engine style hold note animations- Dedicated Options -\u0026gt; Mario's Madness menu with Preferences and Mario Options, including Middlescroll (PC), Hide Pause Button (Mobile), Mario Time Bar, and per-song Mario Shaders- Dedicated PC and Mobile (ASTC) builds with 20:9 widescreen adaptation and native touch support",
+          "author": "Scooby2372",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b23305ca0606.jpg",
+          "likes": 9,
+          "downloads": 6789,
+          "views": 2064,
+          "publishedAt": 1797471424,
+          "updatedAt": 1797828105,
+          "url": "https://gamebanana.com/mods/758309",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -133,9 +133,9 @@
           "description": "V.S. Whitty X-PANSION is a community-made expansion and remaster of the original V.S. Whitty, directed by Sodium2Salty and endorsed by MickMalware (formally NateAnim8) as a homage to 5+ years of V.S. Whitty's history.\u0026nbsp;The demo includes the original Bonus Week optimized for the latest version of Friday Night Funkin', new ERECT remixes, and the Bonus WeekEND, a new level in Story mode featuring Pico-Mixes of the original Whitty songs.\u0026nbsp;Despite support from developers of the original V.S. Whitty Mod,\u0026nbsp;X-PANSION is not directly associated with it.\u0026nbsp;However, the goal is to maintain ongoing support for V.S. Whitty as more Friday Night Funkin' updates are released.\u0026nbsp;Thank you for playing the demo.Socials:Youtube:\u0026nbsp;https://www.youtube.com/@VSWhittyXpansionTwitter/X:\u0026nbsp;https://x.com/WhittyBonusTeamTikTok:\u0026nbsp;https://www.tiktok.com/@v.s..whitty.xpans?_r=1\u0026amp;_t=ZP-9C2MS6GShKfSoundtrack:https://soundcloud.com/whitty-sound-teamTHIS MOD IS MADE FOR 0.8.6-8! IT WILL NOT WORK ON PREVIEW BUILDSA patch update is in the works to fix scenes and add support for the latest Preview #5 / upcoming Week 8.",
           "author": "sodium2salty",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6b2039cc2508c.jpg",
-          "likes": 346,
-          "downloads": 119791,
-          "views": 29290,
+          "likes": 352,
+          "downloads": 124252,
+          "views": 30154,
           "publishedAt": 1797390606,
           "updatedAt": 1797484559,
           "url": "https://gamebanana.com/mods/756858",
@@ -156,8 +156,8 @@
           "author": "st4rcannon",
           "image": "https://images.gamebanana.com/img/ss/mods/6ae5c56741590.jpg",
           "likes": 242,
-          "downloads": 54724,
-          "views": 24966,
+          "downloads": 55176,
+          "views": 25089,
           "publishedAt": 1793431756,
           "updatedAt": 1797732400,
           "url": "https://gamebanana.com/mods/734431",
@@ -178,8 +178,8 @@
           "author": "staxcore",
           "image": "https://images.gamebanana.com/img/ss/mods/6a3d915c0c5d4.jpg",
           "likes": 206,
-          "downloads": 41025,
-          "views": 33691,
+          "downloads": 41115,
+          "views": 33781,
           "publishedAt": 1782698090,
           "updatedAt": 1797528831,
           "url": "https://gamebanana.com/mods/689006",
@@ -200,8 +200,8 @@
           "author": "Ven0msGh0st",
           "image": "https://images.gamebanana.com/img/ss/mods/6b19d9fa1c1ab.jpg",
           "likes": 188,
-          "downloads": 43595,
-          "views": 47636,
+          "downloads": 43700,
+          "views": 47703,
           "publishedAt": 1773527880,
           "updatedAt": 1797550133,
           "url": "https://gamebanana.com/mods/660113",
@@ -222,8 +222,8 @@
           "author": "Mikassette",
           "image": "https://images.gamebanana.com/img/ss/mods/6aadbd86f1abd.jpg",
           "likes": 98,
-          "downloads": 56016,
-          "views": 48133,
+          "downloads": 56076,
+          "views": 48183,
           "publishedAt": 1772483249,
           "updatedAt": 1797529627,
           "url": "https://gamebanana.com/mods/657203",
@@ -250,11 +250,33 @@
           "author": "GabriGameYT",
           "image": "https://images.gamebanana.com/img/ss/mods/69305ba4c8b37.jpg",
           "likes": 93,
-          "downloads": 80295,
-          "views": 52755,
+          "downloads": 80445,
+          "views": 52811,
           "publishedAt": 1764775688,
           "updatedAt": 1797336477,
           "url": "https://gamebanana.com/mods/637333",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 758158,
+          "title": "FNF : GIRLFRIEND MODE REMIXED",
+          "description": "WARNING : THIS MOD ONLY WORKS ON 0.8.6 PREVIEW BUILDS ARE NOT COMPATIBLE CURRENTLY GALFRIEND IS BACK IN A NEW REMIX MOD ! ! ! OUR loveable little icon is BACK with a FRESH, BEAUTIFUL voice ! ! !THINK she has what it takes to sing her way back to the top with her new remixed voice or will she CRACK under the pressure ? ? ? YOU'LL decide that when you play this new mod for FRIDAY NIGHT FUNKIN' . . . let's ignore the whole \"fnf week 8 drops in 2 weeks\" thing, okay ?",
+          "author": "NoLime",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b22c967a58b5.jpg",
+          "likes": 93,
+          "downloads": 5081,
+          "views": 4502,
+          "publishedAt": 1797447590,
+          "updatedAt": 1797529410,
+          "url": "https://gamebanana.com/mods/758158",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -272,8 +294,8 @@
           "author": "SakitheCrab",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1eaf9642bc9.jpg",
           "likes": 91,
-          "downloads": 4427,
-          "views": 5568,
+          "downloads": 4501,
+          "views": 5651,
           "publishedAt": 1797172928,
           "updatedAt": 1797479993,
           "url": "https://gamebanana.com/mods/756393",
@@ -288,17 +310,17 @@
           }
         },
         {
-          "id": 758158,
-          "title": "FNF : GIRLFRIEND MODE REMIXED",
-          "description": "WARNING : THIS MOD ONLY WORKS ON 0.8.6 PREVIEW BUILDS ARE NOT COMPATIBLE CURRENTLY GALFRIEND IS BACK IN A NEW REMIX MOD ! ! ! OUR loveable little icon is BACK with a FRESH, BEAUTIFUL voice ! ! !THINK she has what it takes to sing her way back to the top with her new remixed voice or will she CRACK under the pressure ? ? ? YOU'LL decide that when you play this new mod for FRIDAY NIGHT FUNKIN' . . . let's ignore the whole \"fnf week 8 drops in 2 weeks\" thing, okay ?",
-          "author": "NoLime",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b22c967a58b5.jpg",
-          "likes": 91,
-          "downloads": 4961,
-          "views": 4314,
-          "publishedAt": 1797447590,
-          "updatedAt": 1797529410,
-          "url": "https://gamebanana.com/mods/758158",
+          "id": 701850,
+          "title": "Reimaginated Skins",
+          "description": "Tired of the simple design of the main trio? Well, not anymore! This mod is here to redesign the classic look with better outfits based on Baddies Reloaded and Animania.",
+          "author": "Fan De FNF (V Slice Porter)",
+          "image": "https://images.gamebanana.com/img/ss/mods/6ae5f91a291c3.jpg",
+          "likes": 63,
+          "downloads": 24650,
+          "views": 19206,
+          "publishedAt": 1786218482,
+          "updatedAt": 1797805622,
+          "url": "https://gamebanana.com/mods/701850",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -316,33 +338,11 @@
           "author": "itsYabo",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1df2cfa0ad0.jpg",
           "likes": 51,
-          "downloads": 1322,
-          "views": 3245,
+          "downloads": 1338,
+          "views": 3282,
           "publishedAt": 1797125240,
           "updatedAt": 1797666291,
           "url": "https://gamebanana.com/mods/753725",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 740715,
-          "title": "FNAF World Loading Screen",
-          "description": "Replaces Funkin's new loading screen with the one from FNAF World. Why does this exist? Because it's funny.Yes, this has every possible loading screen from FNAF World. It even has both Phantom Mangle loading screens.This mod is also compatible with mobile.THIS ONLY WORKS WITH THE NEWLY RELEASED PREVIEW 4",
-          "author": "__virtu",
-          "image": "https://images.gamebanana.com/img/ss/mods/6af8e5ae1bccd.jpg",
-          "likes": 38,
-          "downloads": 1095,
-          "views": 2522,
-          "publishedAt": 1794696864,
-          "updatedAt": 1797538167,
-          "url": "https://gamebanana.com/mods/740715",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -366,11 +366,55 @@
           "author": "Marc Cea",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6a9c598136c9d.jpg",
           "likes": 411,
-          "downloads": 271284,
-          "views": 59226,
+          "downloads": 271939,
+          "views": 59372,
           "publishedAt": 1790064071,
           "updatedAt": 1790066010,
           "url": "https://gamebanana.com/mods/714051",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 740715,
+          "title": "FNAF World Loading Screen",
+          "description": "Replaces Funkin's new loading screen with the one from FNAF World. Why does this exist? Because it's funny.Yes, this has every possible loading screen from FNAF World. It even has both Phantom Mangle loading screens.This mod is also compatible with mobile.THIS ONLY WORKS WITH THE NEWLY RELEASED PREVIEW 4",
+          "author": "__virtu",
+          "image": "https://images.gamebanana.com/img/ss/mods/6af8e5ae1bccd.jpg",
+          "likes": 38,
+          "downloads": 1099,
+          "views": 2529,
+          "publishedAt": 1794696864,
+          "updatedAt": 1797538167,
+          "url": "https://gamebanana.com/mods/740715",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 756411,
+          "title": "R.A.D.A.R RUMBLE",
+          "description": "On a lovely late night walk, BF and GF conveniently bump into a group of policer officers, and in an attempt to get her survey signed, 'Officer' Masayo resorts to rap battling... is a survey REALLY that important though?\"Keeping your city super AND natural\" - Regulatory Administration of Demon Analysis \u0026 Research (R.A.D.A.R)This mod adds a whole BRAND NEW 3 song week to the base version of Friday Night Funkin'HOW TO INSTALL:Download v-slice version 0.8.6 and extract it.Put the mods folder in the same folder as Funkin.exe.Run Funkin.exe and enjoy!",
+          "author": "Merritz",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b1eb78db5645.jpg",
+          "likes": 35,
+          "downloads": 993,
+          "views": 2792,
+          "publishedAt": 1797173744,
+          "updatedAt": 1797806460,
+          "url": "https://gamebanana.com/mods/756411",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -388,8 +432,8 @@
           "author": "Monk3yMan",
           "image": "https://images.gamebanana.com/img/ss/mods/6a7fe830b5d30.jpg",
           "likes": 32,
-          "downloads": 146228,
-          "views": 44078,
+          "downloads": 146512,
+          "views": 44145,
           "publishedAt": 1771116883,
           "updatedAt": 1797583237,
           "url": "https://gamebanana.com/mods/653343",
@@ -411,54 +455,10 @@
           "image": "https://images.gamebanana.com/img/ss/mods/68db5108ce380.jpg",
           "likes": 32,
           "downloads": 15626,
-          "views": 22111,
+          "views": 22119,
           "publishedAt": 1759203731,
           "updatedAt": 1797398680,
           "url": "https://gamebanana.com/mods/623710",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 741520,
-          "title": "ModHub (REMADE)",
-          "description": "ModHub adds the ability to search for and install mods directly in Friday Night Funkin' Vslice. ModHub queries the GameBanana API in real time to search for mods within the Vslice Category of FNF. Mods homepageSearch boxAutomatic installationMod saving systemSupports 3 languagesPreview of mod musicSearch for mod by id",
-          "author": "Tw Gusta",
-          "image": "https://images.gamebanana.com/img/ss/mods/6afb08a486eda.jpg",
-          "likes": 30,
-          "downloads": 10156,
-          "views": 7567,
-          "publishedAt": 1794880323,
-          "updatedAt": 1797737905,
-          "url": "https://gamebanana.com/mods/741520",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 358215,
-          "title": "FNF - Fortinait o pabugi?",
-          "description": "This mod was made in 4 days, the song doesn't belong to us, the truth is I don't know who made it but I leave you the link of the video https://youtu.be/udyxxKEs2tshttps://twitter.com/SantiOkuu/status/1454137498947538952Installation Instructions (vanilla)0. Download base game FNF from itch.io.1. Download this mod's ZIP file.2. Place the mod ZIP file into the mods folder in the game data.- NOTE: If the mods folder doesn't exist, start the game first.- NOTE: You do not need to extract or unzip the mod, just plop the zip in. (sometimes this doesn't work :c)",
-          "author": "P4blo 30",
-          "image": "https://images.gamebanana.com/img/ss/mods/620d31ec27bc3.jpg",
-          "likes": 25,
-          "downloads": 1170,
-          "views": 10093,
-          "publishedAt": 1645032083,
-          "updatedAt": 1797724362,
-          "url": "https://gamebanana.com/mods/358215",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -482,11 +482,55 @@
           "author": "-SwayTheDev-",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6a9da4bfdee9f.jpg",
           "likes": 240,
-          "downloads": 43086,
-          "views": 27441,
+          "downloads": 43162,
+          "views": 27496,
           "publishedAt": 1788129483,
           "updatedAt": 1793650516,
           "url": "https://gamebanana.com/mods/711896",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 741520,
+          "title": "ModHub (REMADE)",
+          "description": "ModHub adds the ability to search for and install mods directly in Friday Night Funkin' Vslice. ModHub queries the GameBanana API in real time to search for mods within the Vslice Category of FNF. Mods homepageSearch boxAutomatic installationMod saving systemSupports 3 languagesPreview of mod musicSearch for mod by id",
+          "author": "Tw Gusta",
+          "image": "https://images.gamebanana.com/img/ss/mods/6afb08a486eda.jpg",
+          "likes": 30,
+          "downloads": 10302,
+          "views": 7624,
+          "publishedAt": 1794880323,
+          "updatedAt": 1797737905,
+          "url": "https://gamebanana.com/mods/741520",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 358215,
+          "title": "FNF - Fortinait o pabugi?",
+          "description": "This mod was made in 4 days, the song doesn't belong to us, the truth is I don't know who made it but I leave you the link of the video https://youtu.be/udyxxKEs2tshttps://twitter.com/SantiOkuu/status/1454137498947538952Installation Instructions (vanilla)0. Download base game FNF from itch.io.1. Download this mod's ZIP file.2. Place the mod ZIP file into the mods folder in the game data.- NOTE: If the mods folder doesn't exist, start the game first.- NOTE: You do not need to extract or unzip the mod, just plop the zip in. (sometimes this doesn't work :c)",
+          "author": "P4blo 30",
+          "image": "https://images.gamebanana.com/img/ss/mods/620d31ec27bc3.jpg",
+          "likes": 25,
+          "downloads": 1171,
+          "views": 10099,
+          "publishedAt": 1645032083,
+          "updatedAt": 1797724362,
+          "url": "https://gamebanana.com/mods/358215",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -504,8 +548,8 @@
           "author": "Monstay",
           "image": "https://images.gamebanana.com/img/ss/mods/6ad42fa92f58c.jpg",
           "likes": 25,
-          "downloads": 2718,
-          "views": 5209,
+          "downloads": 2723,
+          "views": 5220,
           "publishedAt": 1786637608,
           "updatedAt": 1797358265,
           "url": "https://gamebanana.com/mods/703712",
@@ -526,55 +570,11 @@
           "author": "Ne1z4n",
           "image": "https://images.gamebanana.com/img/ss/mods/6b0242f2ade6a.jpg",
           "likes": 23,
-          "downloads": 75102,
-          "views": 11449,
+          "downloads": 76309,
+          "views": 11551,
           "publishedAt": 1795309742,
           "updatedAt": 1797360698,
           "url": "https://gamebanana.com/mods/743911",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 666722,
-          "title": "FNF: Fresh B-Sides Deluxe [V-SLICE Port]",
-          "description": "This is my Very First V-slice port of a Song from the FNF: G-Sides Mod which also Includes The B-Sides Deluxe Playable Teaser\u0026nbsp;Play the Original Mod Here (Originally from FPS plus): https://gamebanana.com/mods/504488",
-          "author": "Gaby star Studios",
-          "image": "https://images.gamebanana.com/img/ss/mods/69d2031ac2f8c.jpg",
-          "likes": 23,
-          "downloads": 4025,
-          "views": 10458,
-          "publishedAt": 1775371206,
-          "updatedAt": 1797372593,
-          "url": "https://gamebanana.com/mods/666722",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 741244,
-          "title": "Kirby Star Allies Transition/Loading Screen VSlice",
-          "description": "Bring the cool looking Kirby Star Allies loading screen to your game with this scripted recreation, this transition will play whenever u enter a song through the freeplay with this mod enabled.You must have FNF Preview 5 build to be able to use this. You can find it in the Preview 5 Blog.",
-          "author": "Remagets",
-          "image": "https://images.gamebanana.com/img/ss/mods/6afa1ecee083f.jpg",
-          "likes": 21,
-          "downloads": 462,
-          "views": 939,
-          "publishedAt": 1794776944,
-          "updatedAt": 1797705644,
-          "url": "https://gamebanana.com/mods/741244",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -598,8 +598,8 @@
           "author": "DingusCola",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_697e98f2a2968.jpg",
           "likes": 604,
-          "downloads": 244966,
-          "views": 98315,
+          "downloads": 245414,
+          "views": 98403,
           "publishedAt": 1769918333,
           "updatedAt": 1772032782,
           "url": "https://gamebanana.com/mods/650004",
@@ -620,11 +620,55 @@
           "author": "SPG64",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6990ace8782ff.jpg",
           "likes": 441,
-          "downloads": 167062,
-          "views": 92176,
+          "downloads": 167326,
+          "views": 92252,
           "publishedAt": 1771103120,
           "updatedAt": 1795750744,
           "url": "https://gamebanana.com/mods/653229",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 666722,
+          "title": "FNF: Fresh B-Sides Deluxe [V-SLICE Port]",
+          "description": "This is my Very First V-slice port of a Song from the FNF: G-Sides Mod which also Includes The B-Sides Deluxe Playable Teaser\u0026nbsp;Play the Original Mod Here (Originally from FPS plus): https://gamebanana.com/mods/504488",
+          "author": "Gaby star Studios",
+          "image": "https://images.gamebanana.com/img/ss/mods/69d2031ac2f8c.jpg",
+          "likes": 23,
+          "downloads": 4030,
+          "views": 10472,
+          "publishedAt": 1775371206,
+          "updatedAt": 1797372593,
+          "url": "https://gamebanana.com/mods/666722",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 741244,
+          "title": "Kirby Star Allies Transition/Loading Screen VSlice",
+          "description": "Bring the cool looking Kirby Star Allies loading screen to your game with this scripted recreation, this transition will play whenever u enter a song through the freeplay with this mod enabled.You must have FNF Preview 5 build to be able to use this. You can find it in the Preview 5 Blog.",
+          "author": "Remagets",
+          "image": "https://images.gamebanana.com/img/ss/mods/6afa1ecee083f.jpg",
+          "likes": 21,
+          "downloads": 465,
+          "views": 943,
+          "publishedAt": 1794776944,
+          "updatedAt": 1797705644,
+          "url": "https://gamebanana.com/mods/741244",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -642,55 +686,11 @@
           "author": "SunkyXeno508",
           "image": "https://images.gamebanana.com/img/ss/mods/6a56ae121d1a3.jpg",
           "likes": 19,
-          "downloads": 3923,
-          "views": 9185,
+          "downloads": 3924,
+          "views": 9194,
           "publishedAt": 1784066273,
           "updatedAt": 1797659902,
           "url": "https://gamebanana.com/mods/694341",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 649001,
-          "title": "Vs Oswald Demo complete (V-slice Port)",
-          "description": "Hello, hello! I made a port of the Vs Oswald mod for V slice, i did my best to make it look like the original mod. It took way longer than I expected lol. A mod made by our dear Jakeneutron. Og mod: https://gamebanana.com/mods/330889Important notices!!!-When you place \"Vs Oswald\" in the \"mods\" folder, it is recommended to exit and enter the game again so that everything loads.-Keep in mind that the mod may cause a slight lag due to stage and character switching.-The songs are only available in normal mode!I could simply say that I did the port myself, but I can't help but give credits to the people who wrote the scripts. I'll leave the credits in the comments!",
-          "author": "PedroPedrinOFC",
-          "image": "https://images.gamebanana.com/img/ss/mods/6978e063587ac.jpg",
-          "likes": 18,
-          "downloads": 29865,
-          "views": 22201,
-          "publishedAt": 1769529863,
-          "updatedAt": 1797280986,
-          "url": "https://gamebanana.com/mods/649001",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 759825,
-          "title": "[X-PANSION] Ballistic Erect",
-          "description": "REQUIRES V.S. WHITTY: X-PANSION INSTALLED, AND IF A DEVELOPER OF X-PANSION REQUESTS TO TAKE DOWN THE MOD, I WILL DO THAT. sorry if it seems like i'm shouting lolThis mod adds the official Ballistic Erect into the game since it wasn't included in the demo... yippee.Also, to clarify, the song is official, but the chart itself isn't.",
-          "author": "FNFunk1234",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b26f3dbe4001.jpg",
-          "likes": 18,
-          "downloads": 3652,
-          "views": 1823,
-          "publishedAt": 1797718227,
-          "updatedAt": 1797730653,
-          "url": "https://gamebanana.com/mods/759825",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -714,8 +714,8 @@
           "author": "YingYang48",
           "image": "https://images.gamebanana.com/img/ss/mods/6ac78879a9175.jpg",
           "likes": 1512,
-          "downloads": 1529797,
-          "views": 3382387,
+          "downloads": 1530173,
+          "views": 3382511,
           "publishedAt": 1613001538,
           "updatedAt": 1794766807,
           "url": "https://gamebanana.com/mods/44225",
@@ -735,9 +735,9 @@
           "description": "\"You hear music coming from the alleyway and you go to investigate. You see the cute girl you saw some years ago listening to music. She asks if you want to sing with her and you agree...\"This mod contains Flashing Lights! Player discretion is advised.This mod includes a dedicated Mobile Version, fully compatible with Friday Night Funkin' for mobile devices. Mechanics and performance have been specially adapted to run smoothly, so you can play wherever you are!This is a reimagination of the Original QT mod by Hazard24 and CountNightShade.Despite featuring the characters you know and love, this mod is not associated with the Original QT Mod / Brutality Labs lore.Instead, we're taking a different approach to the storytelling, revealing our own story through little glimpses here and there.Hopefully you'll enjoy what we have in store!",
           "author": "JoaDash",
           "image": "https://images.gamebanana.com/img/ss/mods/67775d6828587.jpg",
-          "likes": 1116,
-          "downloads": 2005845,
-          "views": 319464,
+          "likes": 1117,
+          "downloads": 2007446,
+          "views": 319578,
           "publishedAt": 1738810121,
           "updatedAt": 1791706100,
           "url": "https://gamebanana.com/mods/566597",
@@ -758,8 +758,8 @@
           "author": "Denoohay",
           "image": "https://images.gamebanana.com/img/ss/mods/6a7e827a0e607.jpg",
           "likes": 775,
-          "downloads": 1341578,
-          "views": 274392,
+          "downloads": 1342422,
+          "views": 274513,
           "publishedAt": 1730328189,
           "updatedAt": 1786678298,
           "url": "https://gamebanana.com/mods/551727",
@@ -780,8 +780,8 @@
           "author": "st4rcannon",
           "image": "https://images.gamebanana.com/img/ss/mods/6955e8ea4021e.jpg",
           "likes": 639,
-          "downloads": 1789846,
-          "views": 249675,
+          "downloads": 1791646,
+          "views": 249869,
           "publishedAt": 1750701603,
           "updatedAt": 1774746521,
           "url": "https://gamebanana.com/mods/602414",
@@ -802,8 +802,8 @@
           "author": "Dra9on5",
           "image": "https://images.gamebanana.com/img/ss/mods/69128623d3f36.jpg",
           "likes": 603,
-          "downloads": 587092,
-          "views": 140546,
+          "downloads": 587826,
+          "views": 140646,
           "publishedAt": 1763770731,
           "updatedAt": 1785891137,
           "url": "https://gamebanana.com/mods/632935",
