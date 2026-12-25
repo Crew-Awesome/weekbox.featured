@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-25T01:19:01.590Z",
-  "revision": "1b8c2b3b1a6750d0",
+  "generatedAt": "2026-12-25T08:07:05.394Z",
+  "revision": "37d1f73782a74f40",
   "gameId": 8694,
   "categoryRoots": [
     29202
@@ -18,8 +18,8 @@
           "author": "TPM Studios",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6b2d02eb6a872.jpg",
           "likes": 23,
-          "downloads": 449,
-          "views": 497,
+          "downloads": 611,
+          "views": 619,
           "publishedAt": 1798113301,
           "updatedAt": 1798114710,
           "url": "https://gamebanana.com/mods/762630",
@@ -34,39 +34,17 @@
           }
         },
         {
-          "id": 756858,
-          "title": "V.S. Whitty: X-PANSION (Bonus WeekEND Demo)",
-          "description": "V.S. Whitty X-PANSION is a community-made expansion and remaster of the original V.S. Whitty, directed by Sodium2Salty and endorsed by MickMalware (formally NateAnim8) as a homage to 5+ years of V.S. Whitty's history. The demo includes the original Bonus Week optimized for the latest version of Friday Night Funkin', new ERECT remixes, and the Bonus WeekEND, a new level in Story mode featuring Pico-Mixes of the original Whitty songs. Despite support from developers of the original V.S. Whitty Mod, X-PANSION is not directly associated with it. However, the goal is to maintain ongoing support for V.S. Whitty as more Friday Night Funkin' updates are released. Thank you for playing the demo.Socials:Youtube: https://www.youtube.com/@VSWhittyXpansionTwitter/X: https://x.com/WhittyBonusTeamTikTok: https://www.tiktok.com/@v.s..whitty.xpans?_r=1\u0026_t=ZP-9C2MS6GShKfSoundtrack:https://soundcloud.com/whitty-sound-teamTHIS MOD IS MADE FOR 0.8.6-8! IT WILL NOT WORK ON PREVIEW BUILDSA patch update is in the works to fix scenes and add support for the latest Preview #5 / upcoming Week 8.TO RUN THE SIIVA DEMO YOU MUST ALSO HAVE X-PANSION INSTALLED!",
-          "author": "sodium2salty",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b2039cc2508c.jpg",
-          "likes": 374,
-          "downloads": 162657,
-          "views": 37391,
-          "publishedAt": 1797390606,
-          "updatedAt": 1798095444,
-          "url": "https://gamebanana.com/mods/756858",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 657203,
-          "title": "[\"HIATUS\"] KASSETTE HUD/QOL V-SLICE",
-          "description": "Tired of installing a bunch of mods just to get what you consider essential? Introducing Kassette HUD, a modular HUD for the base game (V-Slice). Compatible with both PC and Mobile, it's designed so you can modify it to your liking with custom modules. It also brings along other features to improve your overall gameplay experience. NEW: The entire mod was built from scratch! It now supports a brand new system for skins, layouts, and much more. I am really very grateful for the support that this project has had, and to commemorate it, I have brought an update with several suggestions and bugfixes that I had been asked for. What's New \u0026 Fixed: Strumline Rewritten: The entire strumline positioning system has been rewritten to support most resolutions and prevent overlap. Mobile Navigation: Many issues with the touch navigation of the options menu have been fixed to make it easier to use on mobile devices. Doppelganger Bugfix: A minor bug has been fixed that caused a player's HealthBar to appear in doppelganger songs (such as Pico Pico Mix). Menu Crash Fix: The menu has been reworked to prevent Character Scripts loads from launching when the options menu is opened, which caused crashes. A UNIQUE DESIGN Kassette HUD stands out by having a layout that doesn't look like any other HUD you know. You can customize it to your liking and add whatever you want, as long as it's for you and your friends. MODULAR, BEYOND LIMITS My HUD is built on modules that depend on a custom API. A brand new \"Skin Folders\" system has been created, which will allow you to easily create your own skins for the mod or customize any skin however you like (it will continue to improve over time). Feel free to create skins or adapt my HUD for your own mod or a third-party mod, you are entirely free to do so (please read the RULES \u0026 DISCLAIMERS). AND KASSETTE HUD LITE: A separate and lighter version with the absolute essentials for those looking for something more lightweight. This hud is compatible with GAMMOD. Play with AWESOME GAMEPLAY MODIFIERS WITHOUT DELETING UR CUSTOM HUD FEATURES: Score Bar (Full and Lite): A score bar with more info, such as your accuracy, Rank, FC tier, etc... COLORED HEALTHBAR: Added dynamic coloring support for the healthbar. Health Bar Positions: You can now choose to place the health bar on the right, the left, or in the center. Clean HUD Layout: A new layout has been added to provide a more compact experience without sacrificing features. Custom Discord RPC [PC ONLY]: A modifier has been added so you can customize how your Discord status appears while playing. Ghost Tapping: A custom module so you can play without getting your Score deducted when pressing keys with no notes. Ghost Sing: Dance to the rhythm of the music without worries. MIDDLESCROLL (Full and Lite): A great module to play with a centered strumline. Play however you like and choose how you want to see the opponent's notes, worry-free. SUBTITLES PLUS: Customize your subtitles in the most visual way you prefer. Forget about events; these are the same classic subtitles as always, just with a little disguise to look cooler, with srt format and cutscenes support. JUDGE COUNTER (Full and Lite): Monitor your playstyle, flex that you're a pro and hit only Sicks. ACCURACY ASCENDING: Gain aura with an accuracy counter that is always increasing as you play better. BREAK BAR: Don't worry about forgetting your part of the song, this little bar will tell you how much time you have to stretch and get ready. PAUSE COUNTDOWN: Prepare yourself with a bit more time before jumping back into the action, don't lose your combo! TimeBar (Full and Lite): I don't know why you’d want to know when the song ends, but hey, here it is! :D There are also mini versions available. FONTS, FONTS, AND MORE FONTS: Now you can choose ANY FONT. Yes, ANY FONT YOU WANT. Just install the .ttf or .otf file into the HUD's fonts folder to make your menu feel more personal. You can even use fonts from other mods you own! Song Name Intro: Just a new module that shows the title and artist in the song intro :D OPTIONS MENU: A menu so you can customize your gameplay intuitively. Categories have now been added to improve navigation! Low Detail Mode: Added to the options menu for users who have trouble running the normal menu. NITE MODE: Getting tired of so many colors? Apply a small dark filter to take care of your eyes, schedule the time you want. HITSOUND: Oh yeah... Hear feedback when you press a note and feel like a super pro. Note Fade: A new option has been added to display a fade when notes are just a few seconds away from playing. Hide Opponent Notes: Now you can hide the opponent strumline without middlescroll. HealthBar for Opponentless songs: Just a bar with 1 icon. Icon Positions: Added a new layout option to position the character icons at the far edges of the health bar (Corners) rather than tracking along the middle. OPPONENT STRUMLINE OPACITY: Options for Opponent Opacity adjust lol. [MOBILE ONLY] FALLING NOTES: Now you can view the opponent notes in mobile :D RULES \u0026 DISCLAIMERS: Kassette HUD allows you to create custom modules to adapt my HUD to your liking or for a mod that uses its own HUD, as well as making it possible to disable itself automatically for your mods. Kassette HUD must strictly be a dependency if you want to create Skins or custom modules for it. The redistribution of the integrated modules and especially the API (which is exclusive to this mod) is NOT allowed. Taking code or assets used in this HUD for other HUDs or mods is not allowed. Recreating this HUD or its aesthetics for another V-Slice mod or another engine is not allowed. If you find any bugs, please let me know in the comments or through any contact method you find on my profile. ENJOY AND HAVE FUN! EXTRA!! COMPATIBILITY MODULE FOR SKY REDUX To showcase the HUD's capabilities with custom module integration, I have created a module that makes my HUD compatible with the Vs. Sky: REDUX Mod aesthetic. You can find it in the \"sky_redux_ksshud\" zip file. Just add it to the following path: \"/scripts/modules/CustomModules\" Note: Remember you must have Vs. Sky: REDUX Mod installed to use it. Thank you very much for the support of this project, soon I will be communicating new projects that I will be working on!",
-          "author": "Mikassette",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b2c864f7af6e.jpg",
-          "likes": 99,
-          "downloads": 57189,
-          "views": 49071,
-          "publishedAt": 1772483249,
-          "updatedAt": 1798080314,
-          "url": "https://gamebanana.com/mods/657203",
+          "id": 512420,
+          "title": "VS Cassette Girl - Base Game [v-slice] Port",
+          "description": "Trying to figure out the newfangled modding stuff for the base game, don't carpet bomb my house please.This port is fairly simple, it includes all songs playable for Easy, Normal, and Hard difficulties. Since there's no time bar in the base game by default there's no rewind effect between Earworm and Machina, so I just added the cassette swap animation at the start of the latter.That's it really.Original Mod Links:GB (Privated)Gamejolt",
+          "author": "vincethestick",
+          "image": "https://images.gamebanana.com/img/ss/mods/6671a44b08a8e.jpg",
+          "likes": 155,
+          "downloads": 100837,
+          "views": 101740,
+          "publishedAt": 1715209034,
+          "updatedAt": 1798183454,
+          "url": "https://gamebanana.com/mods/512420",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -84,8 +62,8 @@
           "author": "stryk!",
           "image": "https://images.gamebanana.com/img/ss/mods/6a95ad5136ad1.jpg",
           "likes": 48,
-          "downloads": 1959,
-          "views": 6111,
+          "downloads": 1991,
+          "views": 6165,
           "publishedAt": 1780062525,
           "updatedAt": 1798112819,
           "url": "https://gamebanana.com/mods/681398",
@@ -100,17 +78,39 @@
           }
         },
         {
-          "id": 719380,
-          "title": "FNF D-Sides V-Slice Port DEMO!",
-          "description": "Ladies and gentleman, I present to you... A V-SLICE PORT OF FNF D-SIDES!!!!This mod features: 1. Almost all songs and weeks (36/43)!!!2. The menu and Freeplay stuff!!! (for an actual menu, go to the dependency)3. Free Robux!!!Warning Does not actually contain free robux (duh)",
-          "author": "chenzz09",
-          "image": "https://images.gamebanana.com/img/ss/mods/6ab0dffe25845.jpg",
+          "id": 697539,
+          "title": "Barrenside Streets",
+          "description": "Boyfriend and Girlfriend find themselves walking home late at night and pass through the seemingly quiet town of Barrenside. Along the way, they are suddenly greeted by the town's resident budding superhero, Threshold!This is a mod based on an old webcomic I made some odd number of years ago, which in retrospect is pretty rough but I think I've gotten a bit better since then, so I forgive me.Anyway, inside this modpack you will find:- A 4-song Story Mode with comic introductions between each song- 2 bonus Freeplay songs (aka an excuse to use characters I couldn't fit in the main story)Something to Mention:-The desktop and mobile modpacks includes a shader I thought was neat which is enabled by default, but in case you don't like it or it causes issues you can go into Options\u003ePreferences and uncheck the box labeled 'NTSC'.I will try to address any issues that crop up, but unfortunately I am busy eating the Big Mama pizza.",
+          "author": "vincethestick",
+          "image": "https://images.gamebanana.com/img/ss/mods/6a658e64ae160.jpg",
+          "likes": 25,
+          "downloads": 6451,
+          "views": 7917,
+          "publishedAt": 1785041182,
+          "updatedAt": 1798184799,
+          "url": "https://gamebanana.com/mods/697539",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 734302,
+          "title": "Adaptive Graphics! V-slice",
+          "description": "Adaptive Graphics is a graphics customization mod that allows players to adjust their visual experience according to their preferences and device capabilities.Features:Low GraphicsMedium GraphicsHigh GraphicsUltra GraphicsCustom graphics configurationFlexible visual settingsWhether you prefer better performance or enhanced visuals, Adaptive Graphics gives you the freedom to customize your experience.Your Device, Your Graphics, Your Choice.Official AREC Studio AccountsYouTube: https://www.youtube.com/@AREC.Studio⁠TikTok: https://www.tiktok.com/@arec.studio⁠Developed by AREC Studio and Los Leveniu.",
+          "author": "AREC Studio",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b194365d103b.jpg",
           "likes": 23,
-          "downloads": 17551,
-          "views": 15585,
-          "publishedAt": 1789976905,
-          "updatedAt": 1798096376,
-          "url": "https://gamebanana.com/mods/719380",
+          "downloads": 4155,
+          "views": 5994,
+          "publishedAt": 1793409592,
+          "updatedAt": 1798167941,
+          "url": "https://gamebanana.com/mods/734302",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -134,11 +134,33 @@
           "author": "LeGooey",
           "image": "https://images.gamebanana.com/img/ss/mods/6a4fea62c6d1e.jpg",
           "likes": 449,
-          "downloads": 222800,
-          "views": 159043,
+          "downloads": 222953,
+          "views": 159174,
           "publishedAt": 1734969593,
           "updatedAt": 1798056077,
           "url": "https://gamebanana.com/mods/564105",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 756858,
+          "title": "V.S. Whitty: X-PANSION (Bonus WeekEND Demo)",
+          "description": "V.S. Whitty X-PANSION is a community-made expansion and remaster of the original V.S. Whitty, directed by Sodium2Salty and endorsed by MickMalware (formally NateAnim8) as a homage to 5+ years of V.S. Whitty's history. The demo includes the original Bonus Week optimized for the latest version of Friday Night Funkin', new ERECT remixes, and the Bonus WeekEND, a new level in Story mode featuring Pico-Mixes of the original Whitty songs. Despite support from developers of the original V.S. Whitty Mod, X-PANSION is not directly associated with it. However, the goal is to maintain ongoing support for V.S. Whitty as more Friday Night Funkin' updates are released. Thank you for playing the demo.Socials:Youtube: https://www.youtube.com/@VSWhittyXpansionTwitter/X: https://x.com/WhittyBonusTeamTikTok: https://www.tiktok.com/@v.s..whitty.xpans?_r=1\u0026_t=ZP-9C2MS6GShKfSoundtrack:https://soundcloud.com/whitty-sound-teamTHIS MOD IS MADE FOR 0.8.6-8! IT WILL NOT WORK ON PREVIEW BUILDSA patch update is in the works to fix scenes and add support for the latest Preview #5 / upcoming Week 8.TO RUN THE SIIVA DEMO YOU MUST ALSO HAVE X-PANSION INSTALLED!",
+          "author": "sodium2salty",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b2039cc2508c.jpg",
+          "likes": 375,
+          "downloads": 166836,
+          "views": 37922,
+          "publishedAt": 1797390606,
+          "updatedAt": 1798095444,
+          "url": "https://gamebanana.com/mods/756858",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -156,8 +178,8 @@
           "author": "st4rcannon",
           "image": "https://images.gamebanana.com/img/ss/mods/6ae5c56741590.jpg",
           "likes": 252,
-          "downloads": 58740,
-          "views": 26371,
+          "downloads": 59129,
+          "views": 26480,
           "publishedAt": 1793431756,
           "updatedAt": 1797732400,
           "url": "https://gamebanana.com/mods/734431",
@@ -178,8 +200,8 @@
           "author": "krimzon",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2891cce08f6.jpg",
           "likes": 208,
-          "downloads": 57883,
-          "views": 76999,
+          "downloads": 57925,
+          "views": 77051,
           "publishedAt": 1728074041,
           "updatedAt": 1797837340,
           "url": "https://gamebanana.com/mods/546091",
@@ -194,14 +216,42 @@
           }
         },
         {
+          "id": 657203,
+          "title": "[\"HIATUS\"] KASSETTE HUD/QOL V-SLICE",
+          "description": "Tired of installing a bunch of mods just to get what you consider essential? Introducing Kassette HUD, a modular HUD for the base game (V-Slice). Compatible with both PC and Mobile, it's designed so you can modify it to your liking with custom modules. It also brings along other features to improve your overall gameplay experience. NEW: The entire mod was built from scratch! It now supports a brand new system for skins, layouts, and much more. I am really very grateful for the support that this project has had, and to commemorate it, I have brought an update with several suggestions and bugfixes that I had been asked for. What's New \u0026 Fixed: Strumline Rewritten: The entire strumline positioning system has been rewritten to support most resolutions and prevent overlap. Mobile Navigation: Many issues with the touch navigation of the options menu have been fixed to make it easier to use on mobile devices. Doppelganger Bugfix: A minor bug has been fixed that caused a player's HealthBar to appear in doppelganger songs (such as Pico Pico Mix). Menu Crash Fix: The menu has been reworked to prevent Character Scripts loads from launching when the options menu is opened, which caused crashes. A UNIQUE DESIGN Kassette HUD stands out by having a layout that doesn't look like any other HUD you know. You can customize it to your liking and add whatever you want, as long as it's for you and your friends. MODULAR, BEYOND LIMITS My HUD is built on modules that depend on a custom API. A brand new \"Skin Folders\" system has been created, which will allow you to easily create your own skins for the mod or customize any skin however you like (it will continue to improve over time). Feel free to create skins or adapt my HUD for your own mod or a third-party mod, you are entirely free to do so (please read the RULES \u0026 DISCLAIMERS). AND KASSETTE HUD LITE: A separate and lighter version with the absolute essentials for those looking for something more lightweight. This hud is compatible with GAMMOD. Play with AWESOME GAMEPLAY MODIFIERS WITHOUT DELETING UR CUSTOM HUD FEATURES: Score Bar (Full and Lite): A score bar with more info, such as your accuracy, Rank, FC tier, etc... COLORED HEALTHBAR: Added dynamic coloring support for the healthbar. Health Bar Positions: You can now choose to place the health bar on the right, the left, or in the center. Clean HUD Layout: A new layout has been added to provide a more compact experience without sacrificing features. Custom Discord RPC [PC ONLY]: A modifier has been added so you can customize how your Discord status appears while playing. Ghost Tapping: A custom module so you can play without getting your Score deducted when pressing keys with no notes. Ghost Sing: Dance to the rhythm of the music without worries. MIDDLESCROLL (Full and Lite): A great module to play with a centered strumline. Play however you like and choose how you want to see the opponent's notes, worry-free. SUBTITLES PLUS: Customize your subtitles in the most visual way you prefer. Forget about events; these are the same classic subtitles as always, just with a little disguise to look cooler, with srt format and cutscenes support. JUDGE COUNTER (Full and Lite): Monitor your playstyle, flex that you're a pro and hit only Sicks. ACCURACY ASCENDING: Gain aura with an accuracy counter that is always increasing as you play better. BREAK BAR: Don't worry about forgetting your part of the song, this little bar will tell you how much time you have to stretch and get ready. PAUSE COUNTDOWN: Prepare yourself with a bit more time before jumping back into the action, don't lose your combo! TimeBar (Full and Lite): I don't know why you’d want to know when the song ends, but hey, here it is! :D There are also mini versions available. FONTS, FONTS, AND MORE FONTS: Now you can choose ANY FONT. Yes, ANY FONT YOU WANT. Just install the .ttf or .otf file into the HUD's fonts folder to make your menu feel more personal. You can even use fonts from other mods you own! Song Name Intro: Just a new module that shows the title and artist in the song intro :D OPTIONS MENU: A menu so you can customize your gameplay intuitively. Categories have now been added to improve navigation! Low Detail Mode: Added to the options menu for users who have trouble running the normal menu. NITE MODE: Getting tired of so many colors? Apply a small dark filter to take care of your eyes, schedule the time you want. HITSOUND: Oh yeah... Hear feedback when you press a note and feel like a super pro. Note Fade: A new option has been added to display a fade when notes are just a few seconds away from playing. Hide Opponent Notes: Now you can hide the opponent strumline without middlescroll. HealthBar for Opponentless songs: Just a bar with 1 icon. Icon Positions: Added a new layout option to position the character icons at the far edges of the health bar (Corners) rather than tracking along the middle. OPPONENT STRUMLINE OPACITY: Options for Opponent Opacity adjust lol. [MOBILE ONLY] FALLING NOTES: Now you can view the opponent notes in mobile :D RULES \u0026 DISCLAIMERS: Kassette HUD allows you to create custom modules to adapt my HUD to your liking or for a mod that uses its own HUD, as well as making it possible to disable itself automatically for your mods. Kassette HUD must strictly be a dependency if you want to create Skins or custom modules for it. The redistribution of the integrated modules and especially the API (which is exclusive to this mod) is NOT allowed. Taking code or assets used in this HUD for other HUDs or mods is not allowed. Recreating this HUD or its aesthetics for another V-Slice mod or another engine is not allowed. If you find any bugs, please let me know in the comments or through any contact method you find on my profile. ENJOY AND HAVE FUN! EXTRA!! COMPATIBILITY MODULE FOR SKY REDUX To showcase the HUD's capabilities with custom module integration, I have created a module that makes my HUD compatible with the Vs. Sky: REDUX Mod aesthetic. You can find it in the \"sky_redux_ksshud\" zip file. Just add it to the following path: \"/scripts/modules/CustomModules\" Note: Remember you must have Vs. Sky: REDUX Mod installed to use it. Thank you very much for the support of this project, soon I will be communicating new projects that I will be working on!",
+          "author": "Mikassette",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b2c864f7af6e.jpg",
+          "likes": 99,
+          "downloads": 57318,
+          "views": 49151,
+          "publishedAt": 1772483249,
+          "updatedAt": 1798080314,
+          "url": "https://gamebanana.com/mods/657203",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        }
+      ]
+    },
+    {
+      "id": "month",
+      "label": "Best of This Month",
+      "mods": [
+        {
           "id": 701850,
           "title": "Reimaginated Skins",
           "description": "Tired of the simple design of the main trio? Well, not anymore! This mod is here to redesign the classic look with better outfits based on Baddies Reloaded and Animania.",
           "author": "Fan De FNF (V Slice Porter)",
           "image": "https://images.gamebanana.com/img/ss/mods/6ae5f91a291c3.jpg",
           "likes": 62,
-          "downloads": 25870,
-          "views": 20166,
+          "downloads": 25895,
+          "views": 20213,
           "publishedAt": 1786218482,
           "updatedAt": 1797972344,
           "url": "https://gamebanana.com/mods/701850",
@@ -222,8 +272,8 @@
           "author": "MarlonPPE",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2b081bbe420.jpg",
           "likes": 57,
-          "downloads": 16457,
-          "views": 23241,
+          "downloads": 16505,
+          "views": 23333,
           "publishedAt": 1768944545,
           "updatedAt": 1797988275,
           "url": "https://gamebanana.com/mods/647479",
@@ -236,13 +286,7 @@
             "id": 29202,
             "name": "Base Game Mod Folders"
           }
-        }
-      ]
-    },
-    {
-      "id": "month",
-      "label": "Best of This Month",
-      "mods": [
+        },
         {
           "id": 756411,
           "title": "R.A.D.A.R RUMBLE",
@@ -250,8 +294,8 @@
           "author": "Merritz",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1eb78db5645.jpg",
           "likes": 37,
-          "downloads": 1129,
-          "views": 3240,
+          "downloads": 1134,
+          "views": 3256,
           "publishedAt": 1797173744,
           "updatedAt": 1797806460,
           "url": "https://gamebanana.com/mods/756411",
@@ -272,8 +316,8 @@
           "author": "KawaiENA",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2a94477a763.jpg",
           "likes": 35,
-          "downloads": 1947,
-          "views": 5118,
+          "downloads": 1969,
+          "views": 5144,
           "publishedAt": 1780833907,
           "updatedAt": 1797984461,
           "url": "https://gamebanana.com/mods/683998",
@@ -294,55 +338,11 @@
           "author": "Tw Gusta",
           "image": "https://images.gamebanana.com/img/ss/mods/6afb08a486eda.jpg",
           "likes": 31,
-          "downloads": 11006,
-          "views": 8118,
+          "downloads": 11055,
+          "views": 8164,
           "publishedAt": 1794880323,
           "updatedAt": 1797737905,
           "url": "https://gamebanana.com/mods/741520",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 358215,
-          "title": "FNF - Fortinait o pabugi?",
-          "description": "This mod was made in 4 days, the song doesn't belong to us, the truth is I don't know who made it but I leave you the link of the video https://youtu.be/udyxxKEs2tshttps://twitter.com/SantiOkuu/status/1454137498947538952Installation Instructions (vanilla)0. Download base game FNF from itch.io.1. Download this mod's ZIP file.2. Place the mod ZIP file into the mods folder in the game data.- NOTE: If the mods folder doesn't exist, start the game first.- NOTE: You do not need to extract or unzip the mod, just plop the zip in. (sometimes this doesn't work :c)",
-          "author": "P4blo 30",
-          "image": "https://images.gamebanana.com/img/ss/mods/620d31ec27bc3.jpg",
-          "likes": 25,
-          "downloads": 1178,
-          "views": 10125,
-          "publishedAt": 1645032083,
-          "updatedAt": 1797724362,
-          "url": "https://gamebanana.com/mods/358215",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 741244,
-          "title": "Kirby Star Allies Transition/Loading Screen VSlice",
-          "description": "Bring the cool looking Kirby Star Allies loading screen to your game with this scripted recreation, this transition will play whenever u enter a song through the freeplay with this mod enabled.You must have FNF Preview 5 build to be able to use this. You can find it in the Preview 5 Blog.",
-          "author": "Remagets",
-          "image": "https://images.gamebanana.com/img/ss/mods/6afa1ecee083f.jpg",
-          "likes": 21,
-          "downloads": 482,
-          "views": 1022,
-          "publishedAt": 1794776944,
-          "updatedAt": 1797705644,
-          "url": "https://gamebanana.com/mods/741244",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -360,14 +360,36 @@
       "label": "Best of 3 Months",
       "mods": [
         {
+          "id": 719380,
+          "title": "FNF D-Sides V-Slice Port DEMO!",
+          "description": "Ladies and gentleman, I present to you... A V-SLICE PORT OF FNF D-SIDES!!!!This mod features: 1. Almost all songs and weeks (36/43)!!!2. The menu and Freeplay stuff!!! (for an actual menu, go to the dependency)3. Free Robux!!!Warning Does not actually contain free robux (duh)",
+          "author": "chenzz09",
+          "image": "https://images.gamebanana.com/img/ss/mods/6ab0dffe25845.jpg",
+          "likes": 23,
+          "downloads": 17564,
+          "views": 15637,
+          "publishedAt": 1789976905,
+          "updatedAt": 1798096376,
+          "url": "https://gamebanana.com/mods/719380",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
           "id": 709202,
           "title": "17bucks songpack (V-SLICE)",
           "description": "Ts a SUPA, MEGA, ULTRA modpack for 17bucks, contains the musics for 17bucks: floor1 and fanmades (which in my opinion, I think are very cool) this songpack includes (in total) more than 50 SONGS! This songpack have fanmades, remixes, fancharts and musics with new sprites, i hope you like it!Honestly, I have more plans for the future, but for now, enjoy this version. I hope you like it because this was the most difficult thing to adapt in my entire life! P.S: And this is the channel that made the video for the page for me, and his channel will be tagged here, subscribe! He's a cool dawg!My tiktok",
           "author": "pixelbit",
           "image": "https://images.gamebanana.com/img/ss/mods/6a8c83a73c9a6.jpg",
           "likes": 20,
-          "downloads": 8625,
-          "views": 14126,
+          "downloads": 8637,
+          "views": 14153,
           "publishedAt": 1787593950,
           "updatedAt": 1797853595,
           "url": "https://gamebanana.com/mods/709202",
@@ -388,8 +410,8 @@
           "author": "Harxeret",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2ae0032e266.jpg",
           "likes": 20,
-          "downloads": 919,
-          "views": 3750,
+          "downloads": 926,
+          "views": 3774,
           "publishedAt": 1793213984,
           "updatedAt": 1797972418,
           "url": "https://gamebanana.com/mods/733294",
@@ -410,8 +432,8 @@
           "author": "FNFunk1234",
           "image": "https://images.gamebanana.com/img/ss/mods/6b26f3dbe4001.jpg",
           "likes": 20,
-          "downloads": 4684,
-          "views": 2673,
+          "downloads": 4744,
+          "views": 2711,
           "publishedAt": 1797718227,
           "updatedAt": 1797730653,
           "url": "https://gamebanana.com/mods/759825",
@@ -432,33 +454,11 @@
           "author": "Gaby star Studios",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2ab4053b9dc.jpg",
           "likes": 18,
-          "downloads": 798,
-          "views": 1698,
+          "downloads": 799,
+          "views": 1707,
           "publishedAt": 1794921929,
           "updatedAt": 1797961096,
           "url": "https://gamebanana.com/mods/741971",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 610714,
-          "title": "Friday Night Funkin': Real Estate Rumble",
-          "description": "Friday Night Funkin': Real Estate Rumble!(This mod is based off an inside joke we started back in March 2025 that we turned into a reality. This mod was very fun to make and we hope you enjoy our work as much as we did!)The story goes like this...Boyfriend and Girlfriend had just visited Surrey, British Columbia, Canada. They think of staying there, so they try to buy a house. Lucky for them, there are local real estate agents. One however, decides to show the duo around. Meet Mike Marfori! RE/MAX'S #1 Real Estate Agent in the Fraser Valley Area! After that. The two decide on which house to purchase, one near the more local areas, with grocery stores an restaurants nearby. It just so happens that Scott Moe is in town! Meet Scott Moe! RE/MAX'S #1 Real Estate Agent in the Surrey/White Rock Area! Boyfriend and Girlfriend finally settle on which the right house to purchase. Now all they need is the agreements to owning the house, they are in luck, Robbie Johal stumbles upon them and helps by selling the house just for them! Meet Robbie Johal! RE/MAX'S #1 Real Estate Agent in the Clayton Area! And that concludes the house purchase problem.This mod contains over 70+ SONGS! We hope you have a fun time Rumblin'...Links:Subscribe to the OFFICIAL YouTube channel:HERE!You can contribute to the OFFICIAL GitHub page:HERE!You can read the official Funkipedia page:HERE!You can rank the Real Estate Rumble songs:HERE!You can view the Samplefocus account for the Real Estate Rumble mod:HERE!You can view the stems of the Real Estate Rumble songs:HERE!NOTICE: If you can not find any of the playable agents in your Character Select Menu, consider downloading this mod, as you may have extra mods that contain playable characters, which push them off of the menu: https://gamebanana.com/mods/595531.NOTICE 2: This mod will unfortunately break when Week 8 releases, as it does not use The Great Sorting asset structure. If you attempt to put Real Estate Rumble in Preview #4 of v0.9.0 for Friday Night Funkin', the mod will break.LEGAL NOTICE: This mod contains real people and real locations. All circumstances in this mod are fictional and all similarities that are based off this mod are purely coincidental.LEGAL NOTICE #2: This mod has no intent to make any agents, corporations, or people look bad/ruin any reputation that these people/corporations hold. This mod is simply based off an inside joke, and is a joke mod. Do NOT take this mod seriously.",
-          "author": "PixelBlade",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b2b4ecd3390e.jpg",
-          "likes": 16,
-          "downloads": 2025,
-          "views": 7035,
-          "publishedAt": 1753989759,
-          "updatedAt": 1797999868,
-          "url": "https://gamebanana.com/mods/610714",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -482,8 +482,8 @@
           "author": "Marc Cea",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6a9c598136c9d.jpg",
           "likes": 418,
-          "downloads": 276927,
-          "views": 60475,
+          "downloads": 277363,
+          "views": 60563,
           "publishedAt": 1790064071,
           "updatedAt": 1790066010,
           "url": "https://gamebanana.com/mods/714051",
@@ -504,11 +504,55 @@
           "author": "-SwayTheDev-",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6a9da4bfdee9f.jpg",
           "likes": 240,
-          "downloads": 43951,
-          "views": 28072,
+          "downloads": 44036,
+          "views": 28124,
           "publishedAt": 1788129483,
           "updatedAt": 1793650516,
           "url": "https://gamebanana.com/mods/711896",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 762991,
+          "title": "Modern BF and GF Skins",
+          "description": "Hey guys, hope you're doing alright as of reading this!Today we've got a nice lil' modpack which implements some cool Boyfriend and Girlfriend Reskins by my good friend Ashley! You may also know her as \"fnfin3d\" or \"emi3_\" too.Whatever the case, I helped her a little bit with these and since the Flash File was public, she gave me the blessing to release a Modpack Version of this!Personally really like these skins, they fit into the game's newer artstyle pretty well.THIS MOD WORKS FOR V-SLICE PREVIEW #5! IF THE MOD STOPS WORKING ON ANY LATER RELEASES WE'LL BE SURE TO UPDATE THE MODPACK AGAIN!Anyways CURRENTLY this Reskin Pack has \"most\" of the main stuff but is currently missing:- Unused Animations (BF Attacks, GF Ducking, etc.)- Week 3 Hair Blowing for Girlfriend- Week 5 Miss Animations for Boyfriend- Week 7 Girlfriend- Boyfriend Holding Girlfriend in StressSo if you exclude those and the UI related assets, everything else is accounted for. Might update this in future to include more stuff. No promises though.I'm also aware that 0.8.6 is the latest official release, I'll probably add a downloadable version for that at a later point. Either way, hope some people get enjoyment out of this. Have a good one!Be sure to show ashley some support too and give them their flowers!",
+          "author": "SPG64",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b2dbdc26f90c.jpg",
+          "likes": 18,
+          "downloads": 920,
+          "views": 623,
+          "publishedAt": 1798160244,
+          "updatedAt": 1798163171,
+          "url": "https://gamebanana.com/mods/762991",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 610714,
+          "title": "Friday Night Funkin': Real Estate Rumble",
+          "description": "Friday Night Funkin': Real Estate Rumble!(This mod is based off an inside joke we started back in March 2025 that we turned into a reality. This mod was very fun to make and we hope you enjoy our work as much as we did!)The story goes like this...Boyfriend and Girlfriend had just visited Surrey, British Columbia, Canada. They think of staying there, so they try to buy a house. Lucky for them, there are local real estate agents. One however, decides to show the duo around. Meet Mike Marfori! RE/MAX'S #1 Real Estate Agent in the Fraser Valley Area! After that. The two decide on which house to purchase, one near the more local areas, with grocery stores an restaurants nearby. It just so happens that Scott Moe is in town! Meet Scott Moe! RE/MAX'S #1 Real Estate Agent in the Surrey/White Rock Area! Boyfriend and Girlfriend finally settle on which the right house to purchase. Now all they need is the agreements to owning the house, they are in luck, Robbie Johal stumbles upon them and helps by selling the house just for them! Meet Robbie Johal! RE/MAX'S #1 Real Estate Agent in the Clayton Area! And that concludes the house purchase problem.This mod contains over 70+ SONGS! We hope you have a fun time Rumblin'...Links:Subscribe to the OFFICIAL YouTube channel:HERE!You can contribute to the OFFICIAL GitHub page:HERE!You can read the official Funkipedia page:HERE!You can rank the Real Estate Rumble songs:HERE!You can view the Samplefocus account for the Real Estate Rumble mod:HERE!You can view the stems of the Real Estate Rumble songs:HERE!NOTICE: If you can not find any of the playable agents in your Character Select Menu, consider downloading this mod, as you may have extra mods that contain playable characters, which push them off of the menu: https://gamebanana.com/mods/595531.NOTICE 2: This mod will unfortunately break when Week 8 releases, as it does not use The Great Sorting asset structure. If you attempt to put Real Estate Rumble in Preview #4 of v0.9.0 for Friday Night Funkin', the mod will break.LEGAL NOTICE: This mod contains real people and real locations. All circumstances in this mod are fictional and all similarities that are based off this mod are purely coincidental.LEGAL NOTICE #2: This mod has no intent to make any agents, corporations, or people look bad/ruin any reputation that these people/corporations hold. This mod is simply based off an inside joke, and is a joke mod. Do NOT take this mod seriously.",
+          "author": "PixelBlade",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b2b4ecd3390e.jpg",
+          "likes": 16,
+          "downloads": 2026,
+          "views": 7037,
+          "publishedAt": 1753989759,
+          "updatedAt": 1797999868,
+          "url": "https://gamebanana.com/mods/610714",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -526,55 +570,11 @@
           "author": "ilovemonstersong",
           "image": "https://images.gamebanana.com/img/ss/mods/69ff18833c65e.jpg",
           "likes": 15,
-          "downloads": 16834,
-          "views": 12542,
+          "downloads": 16915,
+          "views": 12594,
           "publishedAt": 1778325865,
           "updatedAt": 1798126545,
           "url": "https://gamebanana.com/mods/675808",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 731986,
-          "title": "(update now)shaders in stage erect",
-          "description": "mega actualizacion el escenario de pico tuvo un mejor rediseño aun tenemos errores pero nimodos ¡pronto actualizacion con 1vs1 online!",
-          "author": "ikerpro11",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b2c3971272f9.jpg",
-          "likes": 15,
-          "downloads": 1803,
-          "views": 3634,
-          "publishedAt": 1792907151,
-          "updatedAt": 1798060743,
-          "url": "https://gamebanana.com/mods/731986",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 761472,
-          "title": "FNF: Blue VS. (2026)",
-          "description": "(THIS MOD REQUIRES THE MOST RECENT V-SLICE PREVIEW BUILD AND A SPECIALIZED EVENT PACK. SCROLL DOWN TO THE REQUIREMENTS TO DOWNLOAD THEM BOTH)You and your girlfriend are just chilling outside, and you are extremely bored out of your mind and looking for someone to rap against. Luckily, there's a nearby kid walking down the sidewalk completely unaware that you've thrown a microphone directly towards his face! While he's pissed about it at first, eventually he decides that he's got nothing better to do, and he agrees to do a rap battle with ya!A full overhaul of the original VS Blue 2022 Mod!Re-experience the mod in 2026 with:New Visuals and Music!Smoother Gameplay!Mobile Support!14+ new playable remixes!Play the mod today!!!",
-          "author": "BTYT",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b2ab6b414f6a.jpg",
-          "likes": 15,
-          "downloads": 351,
-          "views": 651,
-          "publishedAt": 1798044809,
-          "updatedAt": 1798131907,
-          "url": "https://gamebanana.com/mods/761472",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -598,8 +598,8 @@
           "author": "DingusCola",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_697e98f2a2968.jpg",
           "likes": 606,
-          "downloads": 248386,
-          "views": 99189,
+          "downloads": 248606,
+          "views": 99257,
           "publishedAt": 1769918333,
           "updatedAt": 1772032782,
           "url": "https://gamebanana.com/mods/650004",
@@ -620,11 +620,33 @@
           "author": "SPG64",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6990ace8782ff.jpg",
           "likes": 441,
-          "downloads": 169376,
-          "views": 93043,
+          "downloads": 169537,
+          "views": 93117,
           "publishedAt": 1771103120,
           "updatedAt": 1795750744,
           "url": "https://gamebanana.com/mods/653229",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 731986,
+          "title": "(update now)shaders in stage erect",
+          "description": "mega actualizacion el escenario de pico tuvo un mejor rediseño aun tenemos errores pero nimodos ¡pronto actualizacion con 1vs1 online!",
+          "author": "ikerpro11",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b2c3971272f9.jpg",
+          "likes": 15,
+          "downloads": 1825,
+          "views": 3673,
+          "publishedAt": 1792907151,
+          "updatedAt": 1798060743,
+          "url": "https://gamebanana.com/mods/731986",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -641,9 +663,9 @@
           "description": "(HEROX'S BIRTHDAY MODS 2/2, TIED WITH \"Confronting Yourself (Arie Mix)\")This was made to celebrate on my (Herox) 19th birthday in August 6th (hitting in midnight)!Yep. You heard that right. I (Herox) did this song entirely, in order to celebrate that birthday!The UI and Kris sprite is borrowed from my DEMO mod \"Deltarune: A Prophecy Night\", a solo project where it was not been released yet during the development. So yeah, I don't have any words from this but I'm (Herox) proud of what I've made. I hope you guys enjoy the mod!DUE TO THE NEWEST UPDATE OF FRIDAY NIGHT FUNKIN' BASE GAME THAT INCLUDES MOD MENU:In initial release, You used to be able to see the description left over which no one normally reads before this build.So you'll see something like \"asdsadadsada\" in this mod before it has been fixed in v1.1!",
           "author": "Herox_",
           "image": "https://images.gamebanana.com/img/ss/mods/6a674bb25c9fb.jpg",
-          "likes": 14,
-          "downloads": 1912,
-          "views": 3414,
+          "likes": 15,
+          "downloads": 1926,
+          "views": 3456,
           "publishedAt": 1785985210,
           "updatedAt": 1798113292,
           "url": "https://gamebanana.com/mods/697845",
@@ -658,39 +680,17 @@
           }
         },
         {
-          "id": 760742,
-          "title": "Dani Mix: Lily's DLC",
-          "description": "This mod was created cuz today its Lily's Birthday so if you want to play it go ahead",
-          "author": "DanNav545",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b291815c18e3.jpg",
-          "likes": 14,
-          "downloads": 458,
-          "views": 686,
-          "publishedAt": 1797855424,
-          "updatedAt": 1797944492,
-          "url": "https://gamebanana.com/mods/760742",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 700934,
-          "title": "BfTrift'2026 (Retake)",
-          "description": "Este es un proyecto que llevo haciendo hace tiempo, tiene todas las variantes del peliazul con un retoque más moderno como en las promociones del juego base ¡¡y sin huecos!!, es la primera vez que subo un mod así que espero que lo disfruten.... pronto van a ver más cosas que lo complementen. ;)",
-          "author": "Lentrift16",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b27fda9c82ac.jpg",
-          "likes": 13,
-          "downloads": 3665,
-          "views": 6957,
-          "publishedAt": 1785982787,
-          "updatedAt": 1797808598,
-          "url": "https://gamebanana.com/mods/700934",
+          "id": 761472,
+          "title": "FNF: Blue VS. (2026)",
+          "description": "(THIS MOD REQUIRES THE MOST RECENT V-SLICE PREVIEW BUILD AND A SPECIALIZED EVENT PACK. SCROLL DOWN TO THE REQUIREMENTS TO DOWNLOAD THEM BOTH)You and your girlfriend are just chilling outside, and you are extremely bored out of your mind and looking for someone to rap against. Luckily, there's a nearby kid walking down the sidewalk completely unaware that you've thrown a microphone directly towards his face! While he's pissed about it at first, eventually he decides that he's got nothing better to do, and he agrees to do a rap battle with ya!A full overhaul of the original VS Blue 2022 Mod!Re-experience the mod in 2026 with:New Visuals and Music!Smoother Gameplay!Mobile Support!14+ new playable remixes!Play the mod today!!!",
+          "author": "BTYT",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b2ab6b414f6a.jpg",
+          "likes": 15,
+          "downloads": 356,
+          "views": 690,
+          "publishedAt": 1798044809,
+          "updatedAt": 1798131907,
+          "url": "https://gamebanana.com/mods/761472",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -714,8 +714,8 @@
           "author": "YingYang48",
           "image": "https://images.gamebanana.com/img/ss/mods/6ac78879a9175.jpg",
           "likes": 1515,
-          "downloads": 1533197,
-          "views": 3383670,
+          "downloads": 1533418,
+          "views": 3383776,
           "publishedAt": 1613001538,
           "updatedAt": 1794766807,
           "url": "https://gamebanana.com/mods/44225",
@@ -736,8 +736,8 @@
           "author": "JoaDash",
           "image": "https://images.gamebanana.com/img/ss/mods/67775d6828587.jpg",
           "likes": 1118,
-          "downloads": 2020670,
-          "views": 320808,
+          "downloads": 2022109,
+          "views": 320959,
           "publishedAt": 1738810121,
           "updatedAt": 1791706100,
           "url": "https://gamebanana.com/mods/566597",
@@ -758,8 +758,8 @@
           "author": "Denoohay",
           "image": "https://images.gamebanana.com/img/ss/mods/6a7e827a0e607.jpg",
           "likes": 776,
-          "downloads": 1349364,
-          "views": 275413,
+          "downloads": 1349977,
+          "views": 275496,
           "publishedAt": 1730328189,
           "updatedAt": 1786678298,
           "url": "https://gamebanana.com/mods/551727",
@@ -779,9 +779,9 @@
           "description": "You've heard the story before, Sky teleports Boyfriend into her void, GF comes along too I suppose.This is a FAN remake.\u0026nbsp;No we did NOT make this for clout, we just were having fun.Special thanks to Dawn, Alex, \u0026amp; bbpanzu for giving us permission to make this mod!Proof we are allowed to release the mod: QT REWIRED\u0026nbsp;MUST BE INSTALLED FOR BLISSFUL (SKY MIX) TO WORKALLEGRO REQUANTISED MUST BE INSTALLED FOR MODERATO (SKY MIX) TO WORK",
           "author": "st4rcannon",
           "image": "https://images.gamebanana.com/img/ss/mods/6955e8ea4021e.jpg",
-          "likes": 640,
-          "downloads": 1804455,
-          "views": 251203,
+          "likes": 641,
+          "downloads": 1805457,
+          "views": 251300,
           "publishedAt": 1750701603,
           "updatedAt": 1774746521,
           "url": "https://gamebanana.com/mods/602414",
@@ -802,8 +802,8 @@
           "author": "Dra9on5",
           "image": "https://images.gamebanana.com/img/ss/mods/69128623d3f36.jpg",
           "likes": 603,
-          "downloads": 593966,
-          "views": 141535,
+          "downloads": 594509,
+          "views": 141597,
           "publishedAt": 1763770731,
           "updatedAt": 1785891137,
           "url": "https://gamebanana.com/mods/632935",
