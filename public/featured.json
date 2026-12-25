@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-25T08:06:54.171Z",
-  "revision": "2d27ee7e225cba10",
+  "generatedAt": "2026-12-25T15:43:01.006Z",
+  "revision": "9a8d621ac3854cdb",
   "gameId": 8694,
   "categoryRoots": [
     28367,
@@ -23,8 +23,8 @@
           "author": "cravethyrave",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2d59ec28526.jpg",
           "likes": 88,
-          "downloads": 4996,
-          "views": 24134,
+          "downloads": 5001,
+          "views": 24190,
           "publishedAt": 1755844445,
           "updatedAt": 1798135225,
           "url": "https://gamebanana.com/mods/615291",
@@ -44,9 +44,9 @@
           "description": "“Hey there, little darling~ Let's have a drink together~”BF wanders into a mysterious tavern, where a demon girl awaits.Tonight, a fierce battle with souls on the line is about to unfold.So, raise your glass.The night in Hell has only just begun.Merry Christmas!On this holy night, I've prepared a special Christmas present for you all!Introducing the demo version of Goddess Reflux Funkin', a fan-made FNF mod based on Drunken Goddess Reflux (JP: Pukey Goddess Shot Trick)!Although this is a small mod featuring only one song, designed to give you a taste of its atmosphere, I hope it brings you an enjoyable and memorable experience. Even more exciting content is planned for the full release, so stay tuned!To help make this mod even better and create something that will stay in your memories, please feel free to share your feedback, ideas, and suggestions for improvement in the comments.And with that, here's to a wonderful Christmas 2026 for everyone. Cheers!Important Notice:This mod uses a large number of shaders. If your device struggles to run the mod smoothly, please disable shaders under Options \u003e Appearance \u003e Advanced.",
           "author": "Enoki_1997",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2d52049acb5.jpg",
-          "likes": 60,
-          "downloads": 3485,
-          "views": 1977,
+          "likes": 78,
+          "downloads": 5291,
+          "views": 2689,
           "publishedAt": 1798134016,
           "updatedAt": 1798182999,
           "url": "https://gamebanana.com/mods/762782",
@@ -67,33 +67,11 @@
           "author": "Kwon Evan",
           "image": "https://images.gamebanana.com/img/ss/mods/6a9866ba335c1.jpg",
           "likes": 51,
-          "downloads": 39106,
-          "views": 35655,
+          "downloads": 39224,
+          "views": 35772,
           "publishedAt": 1775338865,
           "updatedAt": 1798164289,
           "url": "https://gamebanana.com/mods/666603",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
-          }
-        },
-        {
-          "id": 693828,
-          "title": "[0.8.8] V SLICE MULTIPLAYER ONLINE[Beta]PC/Android",
-          "description": "Update:Global Slice 1.2 Beta Preview11 is an experimental multiplayer online fork/mod of FNF V-SliceIt adds online match rooms, Arena Mode, spectator mode, Global Active Rooms, global chat, avatars/skins, and PC/Android supportOh I just came across this video, a totally normal multiplayer gameplay, you can take it as a showcase, watching it says more than a thousand words lolThis is still a beta. Some UI elements, offsets, Android behavior and online features may still changeHow to play online with a friend:1. Open The Multiplayer menu - PC: Press b in the main menu - Android / mouse : press multiplayer panel2. One player creates a room -Give it a recognizable name so your friend can find it3. The other player joins the room from the list4. Pick a song, difficulty and variation5. Both players press Ready to Start Spectator Mode:You can spectate a match and its progress; you are just a spectator, To play, you have to join through join. While playing, you might see an eye with a counter showing the spectatorsArena Mode:Arena Mode is enabled by default and is the recommended way to play onlineIt loads matches in a safer online environment Loading the original song directly can be unstable with some heavy or heavily modified mods, especially on AndroidOnly turn off Arena Mode if you know what you are doingMods:To play online with mods, both players need the same song/chart availableIf one player is missing the required mod or chart, the match may fail or the song may not load correctly, This preview keeps some legacy compatibility features from Global Slice 1.1 to help players use compatible mods for online matches (I’ll talk more about this in detail soon, but it’s playable with mods right now)But what if I want to play with a friend using a manual mod? : The game will look in your mods folder to see if the same song and variant exist as your opponent. To play manually placed mods, you should turn off the 'verify both charts' button since that one checks that both of you have exactly the same thing; otherwise, it might cause problems.Global Active Rooms:Global Active Rooms are not 1v1 matchesThey are always-open song rooms where you may see other players in near real-time if they are playing the same song/variation, For real 1v1 gameplay, use Match Rooms and Arena ModeJust to clarify, it's still a beta and any suggestions are welcome",
-          "author": "laik7u7",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a547841816b7.jpg",
-          "likes": 39,
-          "downloads": 23621,
-          "views": 31002,
-          "publishedAt": 1783906665,
-          "updatedAt": 1798124695,
-          "url": "https://gamebanana.com/mods/693828",
           "engine": {
             "id": "executable",
             "name": "Executable",
@@ -111,11 +89,33 @@
           "author": "Pencil_Color",
           "image": "https://images.gamebanana.com/img/ss/mods/6a804c9636980.jpg",
           "likes": 33,
-          "downloads": 6284,
-          "views": 9941,
+          "downloads": 6543,
+          "views": 10002,
           "publishedAt": 1743344360,
           "updatedAt": 1798130291,
           "url": "https://gamebanana.com/mods/584948",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
+          "id": 580139,
+          "title": "Just Another Sonic Horror Mod (V2!)",
+          "description": "Caution: It may not be safe to play this mod if you are photosensitive.This is just a mod for my personal Sonic horror characters.I plan on updating this mod to rework some of the visuals in a future update as I'm not the most satisfied with them unfortunately. Anyways, this mod is meant to basically be a showcase of uh... me ig. (Hence the name \"Just Another Sonic Horror mod. As a play on my username. Just Another Tails Profile.)If you like what you see here, consider following me on tumblr or Bluesky to see my art once in a blue moon. (I just wanna be seen someday man-)",
+          "author": "Just Another Tails Profile",
+          "image": "https://images.gamebanana.com/img/ss/mods/69b8882969361.jpg",
+          "likes": 27,
+          "downloads": 1395,
+          "views": 6876,
+          "publishedAt": 1741453779,
+          "updatedAt": 1798150011,
+          "url": "https://gamebanana.com/mods/580139",
           "engine": {
             "id": "executable",
             "name": "Executable",
@@ -139,8 +139,8 @@
           "author": "DatDavi",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2b1a57c89e1.jpg",
           "likes": 301,
-          "downloads": 34497,
-          "views": 184341,
+          "downloads": 34501,
+          "views": 184381,
           "publishedAt": 1630955754,
           "updatedAt": 1797988815,
           "url": "https://gamebanana.com/mods/320006",
@@ -161,8 +161,8 @@
           "author": "The Big Boss 050",
           "image": "https://images.gamebanana.com/img/ss/mods/6a31ceca091c8.jpg",
           "likes": 115,
-          "downloads": 28124,
-          "views": 35368,
+          "downloads": 28187,
+          "views": 35380,
           "publishedAt": 1742496031,
           "updatedAt": 1797915047,
           "url": "https://gamebanana.com/mods/582726",
@@ -183,8 +183,8 @@
           "author": "owoskitty",
           "image": "https://images.gamebanana.com/img/ss/mods/6b28f393ab23c.jpg",
           "likes": 111,
-          "downloads": 6899,
-          "views": 5031,
+          "downloads": 7172,
+          "views": 5175,
           "publishedAt": 1797865771,
           "updatedAt": 1798086865,
           "url": "https://gamebanana.com/mods/760808",
@@ -205,8 +205,8 @@
           "author": "Key97",
           "image": "https://images.gamebanana.com/img/ss/mods/68dc67ab65e1a.jpg",
           "likes": 75,
-          "downloads": 22518,
-          "views": 41858,
+          "downloads": 22546,
+          "views": 41862,
           "publishedAt": 1737928649,
           "updatedAt": 1797805648,
           "url": "https://gamebanana.com/mods/571604",
@@ -221,25 +221,25 @@
           }
         },
         {
-          "id": 669585,
-          "title": "VS IMPOSTOR: LEGACY CODENAME PORT",
-          "description": "A port of VS IMPOSTOR: LEGACY 1.1.2 by Nightmare Vision / MOTORFROG to Codename Engine. It plays like The Original: the same songs, menus, HUD, Cosmicube and Awards. It runs as a mod folder in CNE, so no separate executable is needed.DLC's ACTUALLY WORKThe Security DLC (5 songs), Fanart of the Week V3 Winners (4 songs) and the Gallery DLC (2 songs) are built in as addons. Their weeks, Cosmicubes and unlocks work out of the box. Impostors Funk! (3 songs) is an optional download: extract it into the mod's addons folder.FULL CONTROLLER SUPPORTPlay every menu, the pause menu and every song with a controller. Xbox, PlayStation and Switch Pro controllers are supported. On-screen button hints switch to your controller's buttons, and Switch controllers use Nintendo's A/B layout automatically. Note and menu buttons can be rebound in Options \u003e Controls.ACCURATE IN-GAME UIThe HUD, menus, freeplay cards, story map, options, Cosmicube and Awards are matched to Legacy's source.OPPONENT MODEPlay as the opponent, or as a specific opponent in songs with more than one. Each one has its own score and rank in freeplay, and you can clear a highscore with Delete or R3.NOTESConfronting Yourself needs the UPDOG CNE PORT by @MrpoloOfficial.You can take files from this mod, but full credit is required.",
-          "author": "PIZZANA15",
-          "image": "https://images.gamebanana.com/img/ss/mods/6acb983b939b0.jpg",
-          "likes": 28,
-          "downloads": 21942,
-          "views": 14239,
-          "publishedAt": 1776206463,
-          "updatedAt": 1797982241,
-          "url": "https://gamebanana.com/mods/669585",
+          "id": 693828,
+          "title": "[0.8.8] V SLICE MULTIPLAYER ONLINE[Beta]PC/Android",
+          "description": "Update:Global Slice 1.2 Beta Preview11 is an experimental multiplayer online fork/mod of FNF V-SliceIt adds online match rooms, Arena Mode, spectator mode, Global Active Rooms, global chat, avatars/skins, and PC/Android supportOh I just came across this video, a totally normal multiplayer gameplay, you can take it as a showcase, watching it says more than a thousand words lolThis is still a beta. Some UI elements, offsets, Android behavior and online features may still changeHow to play online with a friend:1. Open The Multiplayer menu - PC: Press b in the main menu - Android / mouse : press multiplayer panel2. One player creates a room -Give it a recognizable name so your friend can find it3. The other player joins the room from the list4. Pick a song, difficulty and variation5. Both players press Ready to Start Spectator Mode:You can spectate a match and its progress; you are just a spectator, To play, you have to join through join. While playing, you might see an eye with a counter showing the spectatorsArena Mode:Arena Mode is enabled by default and is the recommended way to play onlineIt loads matches in a safer online environment Loading the original song directly can be unstable with some heavy or heavily modified mods, especially on AndroidOnly turn off Arena Mode if you know what you are doingMods:To play online with mods, both players need the same song/chart availableIf one player is missing the required mod or chart, the match may fail or the song may not load correctly, This preview keeps some legacy compatibility features from Global Slice 1.1 to help players use compatible mods for online matches (I’ll talk more about this in detail soon, but it’s playable with mods right now)But what if I want to play with a friend using a manual mod? : The game will look in your mods folder to see if the same song and variant exist as your opponent. To play manually placed mods, you should turn off the 'verify both charts' button since that one checks that both of you have exactly the same thing; otherwise, it might cause problems.Global Active Rooms:Global Active Rooms are not 1v1 matchesThey are always-open song rooms where you may see other players in near real-time if they are playing the same song/variation, For real 1v1 gameplay, use Match Rooms and Arena ModeJust to clarify, it's still a beta and any suggestions are welcome",
+          "author": "laik7u7",
+          "image": "https://images.gamebanana.com/img/ss/mods/6a547841816b7.jpg",
+          "likes": 39,
+          "downloads": 23655,
+          "views": 31066,
+          "publishedAt": 1783906665,
+          "updatedAt": 1798124695,
+          "url": "https://gamebanana.com/mods/693828",
           "engine": {
-            "id": "codename",
-            "name": "Codename Engine",
-            "icon": "codename.png"
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
           },
           "category": {
-            "id": 34764,
-            "name": "Codename Engine Mod Folders"
+            "id": 3827,
+            "name": "Executable Mod Folders"
           }
         }
       ]
@@ -255,8 +255,8 @@
           "author": "Rozebud",
           "image": "https://images.gamebanana.com/img/ss/mods/600534d77b2fd.jpg",
           "likes": 760,
-          "downloads": 464159,
-          "views": 1119231,
+          "downloads": 464398,
+          "views": 1119315,
           "publishedAt": 1610954483,
           "updatedAt": 1797374847,
           "url": "https://gamebanana.com/mods/44201",
@@ -277,8 +277,8 @@
           "author": "Rozebud",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1e248105a4f.jpg",
           "likes": 180,
-          "downloads": 50057,
-          "views": 18059,
+          "downloads": 50781,
+          "views": 18201,
           "publishedAt": 1797139028,
           "updatedAt": 1797375181,
           "url": "https://gamebanana.com/mods/756186",
@@ -299,8 +299,8 @@
           "author": "BeefStarchJello",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1e822654d05.jpg",
           "likes": 143,
-          "downloads": 11499,
-          "views": 9019,
+          "downloads": 11584,
+          "views": 9116,
           "publishedAt": 1797173401,
           "updatedAt": 1797388819,
           "url": "https://gamebanana.com/mods/756401",
@@ -321,8 +321,8 @@
           "author": "Rozebud",
           "image": "https://images.gamebanana.com/img/ss/mods/68963a8219dea.jpg",
           "likes": 75,
-          "downloads": 2738,
-          "views": 12269,
+          "downloads": 2748,
+          "views": 12274,
           "publishedAt": 1755467100,
           "updatedAt": 1797567401,
           "url": "https://gamebanana.com/mods/612490",
@@ -343,8 +343,8 @@
           "author": "ivyanimations",
           "image": "https://images.gamebanana.com/img/ss/mods/6b133f7695ab1.jpg",
           "likes": 60,
-          "downloads": 3798,
-          "views": 11311,
+          "downloads": 3804,
+          "views": 11312,
           "publishedAt": 1764900007,
           "updatedAt": 1796425729,
           "url": "https://gamebanana.com/mods/637622",
@@ -371,33 +371,11 @@
           "author": "baconanimates2",
           "image": "https://images.gamebanana.com/img/ss/mods/6af6714d00672.jpg",
           "likes": 134,
-          "downloads": 13927,
-          "views": 11671,
+          "downloads": 13951,
+          "views": 11707,
           "publishedAt": 1794537199,
           "updatedAt": 1795144895,
           "url": "https://gamebanana.com/mods/739836",
-          "engine": {
-            "id": "codename",
-            "name": "Codename Engine",
-            "icon": "codename.png"
-          },
-          "category": {
-            "id": 34764,
-            "name": "Codename Engine Mod Folders"
-          }
-        },
-        {
-          "id": 720136,
-          "title": "BACKROOMS MOD (DEMO)",
-          "description": "Backrooms ModBackrooms Mod is a Friday Night Funkin' Modification based on the found-footage horror series Kane Pixels Backrooms created by Kane Parsons. This mod is directed by Rey131230 and Juno. Currently, Backrooms Mod is in demo form, and more content from the Kane Pixels Backrooms series will be included in future updates.The Demo?The demo for the Backrooms mod consists of fully implemented menus, four demo songs, cutscenes, and other stuff I don't know what to name!SocialsDiscord ServerTwitter",
-          "author": "DeathWishFNF",
-          "image": "https://images.gamebanana.com/img/ss/mods/6aed440b68b6d.jpg",
-          "likes": 77,
-          "downloads": 12170,
-          "views": 11769,
-          "publishedAt": 1794078260,
-          "updatedAt": 1795133211,
-          "url": "https://gamebanana.com/mods/720136",
           "engine": {
             "id": "codename",
             "name": "Codename Engine",
@@ -415,8 +393,8 @@
           "author": "Blochy",
           "image": "https://images.gamebanana.com/img/ss/mods/6af2a07498b6b.jpg",
           "likes": 53,
-          "downloads": 7837,
-          "views": 7227,
+          "downloads": 7864,
+          "views": 7232,
           "publishedAt": 1795788620,
           "updatedAt": 1795841570,
           "url": "https://gamebanana.com/mods/738669",
@@ -437,8 +415,8 @@
           "author": "Farsy",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1eea8d4dded.jpg",
           "likes": 45,
-          "downloads": 2006,
-          "views": 3131,
+          "downloads": 2013,
+          "views": 3144,
           "publishedAt": 1797172180,
           "updatedAt": 1797291906,
           "url": "https://gamebanana.com/mods/755801",
@@ -459,8 +437,8 @@
           "author": "Rozebud",
           "image": "https://images.gamebanana.com/img/ss/mods/6737cbebf00ef.jpg",
           "likes": 38,
-          "downloads": 3213,
-          "views": 13076,
+          "downloads": 3241,
+          "views": 13110,
           "publishedAt": 1731710235,
           "updatedAt": 1797567448,
           "url": "https://gamebanana.com/mods/555971",
@@ -472,6 +450,28 @@
           "category": {
             "id": 43850,
             "name": "FPS Plus Mod Folders"
+          }
+        },
+        {
+          "id": 737045,
+          "title": "Swan Song",
+          "description": "The Winner of Codename Engine's Bait \u0026amp; Switch Mod Jam\"I hope this letter finds you well.\"An Original FNF mod inspired by World of Horror, works of Junji Ito and various different visual novels.With music inspired by Arcaea, Porter Robinson, Tracy Hyde and Akira Yamaoka.This mod also has color palette customization.Use Codename Engine 1.0.1. This mod will probably break on earlier or later versions.CONTENT WARNINGFlashing LightsGraphic ImageryLoud NoisesDepression \u0026amp; AnxietyDeathSuicideViewer's discretion is advised, You have been warned.",
+          "author": "FearmongerWade",
+          "image": "https://images.gamebanana.com/img/ss/mods/6aedfbbfc77b6.jpg",
+          "likes": 33,
+          "downloads": 1880,
+          "views": 3206,
+          "publishedAt": 1793982342,
+          "updatedAt": 1796684241,
+          "url": "https://gamebanana.com/mods/737045",
+          "engine": {
+            "id": "codename",
+            "name": "Codename Engine",
+            "icon": "codename.png"
+          },
+          "category": {
+            "id": 34764,
+            "name": "Codename Engine Mod Folders"
           }
         }
       ]
@@ -487,8 +487,8 @@
           "author": "PickleNuts",
           "image": "https://images.gamebanana.com/img/ss/mods/69cc5b438fd79.jpg",
           "likes": 281,
-          "downloads": 126688,
-          "views": 52574,
+          "downloads": 126764,
+          "views": 52619,
           "publishedAt": 1779474976,
           "updatedAt": 1784228187,
           "url": "https://gamebanana.com/mods/665295",
@@ -509,8 +509,8 @@
           "author": "Antonyny",
           "image": "https://images.gamebanana.com/img/ss/mods/69ce0f9e22597.jpg",
           "likes": 106,
-          "downloads": 11544,
-          "views": 16044,
+          "downloads": 11568,
+          "views": 16047,
           "publishedAt": 1754528161,
           "updatedAt": 1790127593,
           "url": "https://gamebanana.com/mods/611878",
@@ -525,36 +525,14 @@
           }
         },
         {
-          "id": 737045,
-          "title": "Swan Song",
-          "description": "The Winner of Codename Engine's Bait \u0026amp; Switch Mod Jam\"I hope this letter finds you well.\"An Original FNF mod inspired by World of Horror, works of Junji Ito and various different visual novels.With music inspired by Arcaea, Porter Robinson, Tracy Hyde and Akira Yamaoka.This mod also has color palette customization.Use Codename Engine 1.0.1. This mod will probably break on earlier or later versions.CONTENT WARNINGFlashing LightsGraphic ImageryLoud NoisesDepression \u0026amp; AnxietyDeathSuicideViewer's discretion is advised, You have been warned.",
-          "author": "FearmongerWade",
-          "image": "https://images.gamebanana.com/img/ss/mods/6aedfbbfc77b6.jpg",
-          "likes": 33,
-          "downloads": 1872,
-          "views": 3201,
-          "publishedAt": 1793982342,
-          "updatedAt": 1796684241,
-          "url": "https://gamebanana.com/mods/737045",
-          "engine": {
-            "id": "codename",
-            "name": "Codename Engine",
-            "icon": "codename.png"
-          },
-          "category": {
-            "id": 34764,
-            "name": "Codename Engine Mod Folders"
-          }
-        },
-        {
           "id": 755910,
           "title": "Friday Night Funkin': P-bot's Expansion",
           "description": "For the Funkin' Fanon Mod Jam.P-Bot, now damaged and left to rot for half a decade, returns! Pico and Nene are looking for replacements for A-bots rusted and broken parts immediately following weekend one. This leads them to the dump by the Newgrounds Tower, where P-Bot is found as scrap.This mod features a brand new week(end) with three full songs and an erect variant! which can be found in the freeplay menu.",
           "author": "SparklyYea",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1e2f9de2047.jpg",
           "likes": 31,
-          "downloads": 1417,
-          "views": 1987,
+          "downloads": 1435,
+          "views": 2002,
           "publishedAt": 1797173414,
           "updatedAt": 1797199198,
           "url": "https://gamebanana.com/mods/755910",
@@ -575,39 +553,11 @@
           "author": "GlitchNoob",
           "image": "https://images.gamebanana.com/img/ss/mods/6ae257b793f7c.jpg",
           "likes": 30,
-          "downloads": 61130,
-          "views": 30070,
+          "downloads": 61146,
+          "views": 30077,
           "publishedAt": 1756223623,
           "updatedAt": 1795861186,
           "url": "https://gamebanana.com/mods/616313",
-          "engine": {
-            "id": "pslice",
-            "name": "P-Slice",
-            "icon": "pslice.png"
-          },
-          "category": {
-            "id": 43798,
-            "name": "P-Slice Mod Folders"
-          }
-        }
-      ]
-    },
-    {
-      "id": "year",
-      "label": "Best of This Year",
-      "mods": [
-        {
-          "id": 622952,
-          "title": "FNF: Skyverse Plus",
-          "description": "Attention, fans of Sky and the Skyverse!We are pleased to present an Unofficial (Fan-made) mod, created with a lot of love. This is not just a simple tribute; it's set in a completely new Alternate Universe.This mod introduces Heve, the new \"ModSky\" of our manifestation, and tells a unique story! Throughout your game, you'll be able to find and face both familiar faces from the original Skyverse and entirely new ones!What Does this VERSION Include?2 Week with Story: Enjoy a new week with two main songs that will introduce you to Heve's story.9 Extra Songs: After completing Story Mode, you will be able to access a new secret menu in FreePlay: Breakup!3 New Playable Characters: The fun doesn't stop there! Freeplay mode will also allow you to take control of three new characters.Various Hidden Secrets! We've hidden details, easter eggs, and surprises within the mod. Explore every corner, keep your eyes peeled, and see if you can find them all!This is just the beginning of our new story ;3WARNING! The mod contains content such as flashing lights.",
-          "author": "ReridotMusic",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a00dc8e67dc7.jpg",
-          "likes": 43,
-          "downloads": 204,
-          "views": 9387,
-          "publishedAt": 1758927330,
-          "updatedAt": 1778443101,
-          "url": "https://gamebanana.com/mods/622952",
           "engine": {
             "id": "pslice",
             "name": "P-Slice",
@@ -625,8 +575,8 @@
           "author": "SSG950 Official",
           "image": "https://images.gamebanana.com/img/ss/mods/61ed95e9841d6.jpg",
           "likes": 28,
-          "downloads": 16612,
-          "views": 84974,
+          "downloads": 16627,
+          "views": 84977,
           "publishedAt": 1635528295,
           "updatedAt": 1797080198,
           "url": "https://gamebanana.com/mods/331832",
@@ -639,6 +589,56 @@
             "id": 3827,
             "name": "Executable Mod Folders"
           }
+        }
+      ]
+    },
+    {
+      "id": "year",
+      "label": "Best of This Year",
+      "mods": [
+        {
+          "id": 622952,
+          "title": "FNF: Skyverse Plus",
+          "description": "Attention, fans of Sky and the Skyverse!We are pleased to present an Unofficial (Fan-made) mod, created with a lot of love. This is not just a simple tribute; it's set in a completely new Alternate Universe.This mod introduces Heve, the new \"ModSky\" of our manifestation, and tells a unique story! Throughout your game, you'll be able to find and face both familiar faces from the original Skyverse and entirely new ones!What Does this VERSION Include?2 Week with Story: Enjoy a new week with two main songs that will introduce you to Heve's story.9 Extra Songs: After completing Story Mode, you will be able to access a new secret menu in FreePlay: Breakup!3 New Playable Characters: The fun doesn't stop there! Freeplay mode will also allow you to take control of three new characters.Various Hidden Secrets! We've hidden details, easter eggs, and surprises within the mod. Explore every corner, keep your eyes peeled, and see if you can find them all!This is just the beginning of our new story ;3WARNING! The mod contains content such as flashing lights.",
+          "author": "ReridotMusic",
+          "image": "https://images.gamebanana.com/img/ss/mods/6a00dc8e67dc7.jpg",
+          "likes": 43,
+          "downloads": 204,
+          "views": 9391,
+          "publishedAt": 1758927330,
+          "updatedAt": 1778443101,
+          "url": "https://gamebanana.com/mods/622952",
+          "engine": {
+            "id": "pslice",
+            "name": "P-Slice",
+            "icon": "pslice.png"
+          },
+          "category": {
+            "id": 43798,
+            "name": "P-Slice Mod Folders"
+          }
+        },
+        {
+          "id": 669585,
+          "title": "VS IMPOSTOR: LEGACY CODENAME PORT",
+          "description": "A port of VS IMPOSTOR: LEGACY 1.1.2 by Nightmare Vision / MOTORFROG to Codename Engine. It plays like The Original: the same songs, menus, HUD, Cosmicube and Awards. It runs as a mod folder in CNE, so no separate executable is needed.DLC's ACTUALLY WORKThe Security DLC (5 songs), Fanart of the Week V3 Winners (4 songs) and the Gallery DLC (2 songs) are built in as addons. Their weeks, Cosmicubes and unlocks work out of the box. Impostors Funk! (3 songs) is an optional download: extract it into the mod's addons folder.FULL CONTROLLER SUPPORTPlay every menu, the pause menu and every song with a controller. Xbox, PlayStation and Switch Pro controllers are supported. On-screen button hints switch to your controller's buttons, and Switch controllers use Nintendo's A/B layout automatically. Note and menu buttons can be rebound in Options \u003e Controls.ACCURATE IN-GAME UIThe HUD, menus, freeplay cards, story map, options, Cosmicube and Awards are matched to Legacy's source.OPPONENT MODEPlay as the opponent, or as a specific opponent in songs with more than one. Each one has its own score and rank in freeplay, and you can clear a highscore with Delete or R3.NOTESConfronting Yourself needs the UPDOG CNE PORT by @MrpoloOfficial.You can take files from this mod, but full credit is required.",
+          "author": "PIZZANA15",
+          "image": "https://images.gamebanana.com/img/ss/mods/6acb983b939b0.jpg",
+          "likes": 28,
+          "downloads": 21987,
+          "views": 14261,
+          "publishedAt": 1776206463,
+          "updatedAt": 1797982241,
+          "url": "https://gamebanana.com/mods/669585",
+          "engine": {
+            "id": "codename",
+            "name": "Codename Engine",
+            "icon": "codename.png"
+          },
+          "category": {
+            "id": 34764,
+            "name": "Codename Engine Mod Folders"
+          }
         },
         {
           "id": 706686,
@@ -647,8 +647,8 @@
           "author": "CollinC1317",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2d2e34e5dfd.jpg",
           "likes": 28,
-          "downloads": 1900,
-          "views": 5541,
+          "downloads": 1923,
+          "views": 5568,
           "publishedAt": 1787167340,
           "updatedAt": 1798124002,
           "url": "https://gamebanana.com/mods/706686",
@@ -663,36 +663,14 @@
           }
         },
         {
-          "id": 580139,
-          "title": "Just Another Sonic Horror Mod (V2!)",
-          "description": "Caution: It may not be safe to play this mod if you are photosensitive.This is just a mod for my personal Sonic horror characters.I plan on updating this mod to rework some of the visuals in a future update as I'm not the most satisfied with them unfortunately. Anyways, this mod is meant to basically be a showcase of uh... me ig. (Hence the name \"Just Another Sonic Horror mod. As a play on my username. Just Another Tails Profile.)If you like what you see here, consider following me on tumblr or Bluesky to see my art once in a blue moon. (I just wanna be seen someday man-)",
-          "author": "Just Another Tails Profile",
-          "image": "https://images.gamebanana.com/img/ss/mods/69b8882969361.jpg",
-          "likes": 27,
-          "downloads": 1369,
-          "views": 6862,
-          "publishedAt": 1741453779,
-          "updatedAt": 1798150011,
-          "url": "https://gamebanana.com/mods/580139",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
-          }
-        },
-        {
           "id": 756389,
           "title": "Friday Night Funkin': Cosmic Invader",
           "description": "Fight against the most wonderful alien the universe has ever seen!This mod includes a full week against Taiko, a cosmic alien whose purpose is steal resources from several planets, including Earth! However, after abducting two tents that seemed to be casual objects, had inside our protagonists!THIS MOD IS A CODENAME MODFOLDER FOR V1.0.1 !!!",
           "author": "Mr. Madera",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1eac3ddbf85.jpg",
           "likes": 27,
-          "downloads": 600,
-          "views": 1303,
+          "downloads": 612,
+          "views": 1329,
           "publishedAt": 1797173671,
           "updatedAt": 1797618092,
           "url": "https://gamebanana.com/mods/756389",
@@ -704,6 +682,28 @@
           "category": {
             "id": 34764,
             "name": "Codename Engine Mod Folders"
+          }
+        },
+        {
+          "id": 678109,
+          "title": "FNF: BITTERSWEET MEMORIES V1 OUT NOW!!",
+          "description": "WARNINGThis mod contains FLASHING LIGHTS, rapid flashes, and visual effects that may trigger seizures for people with photosensitive epilepsy. Player discretion is advised.there’s references to blood and deathAdditionally, the story touches upon SENSITIVE TOPICS and emotional distress.Welcome to Gomita's Cafe!Gomita is a kind and friendly girl who will do her best to make sure everyone has a good time, even if she is falling apart inside while singing the sweetest melodies. This mod tells a story centered around her.THE STORY:Bf and Gf were walking down the road, but after taking a few steps, they came across a ruined place that looked like it used to be a cafe. Since they didn't have anything better to do and were bored, Gf suggested time traveling to see what the place looked like before it was in ruins. Gf used her demon powers to teleport them back to 1989, when the cafe was still up and running. After that, they went inside.SONG LIST:1. Sweet Memories2. Joyful3. Tears of the Immortal4. Sugarless5. Dark chocolate6. Once upon a love7. Earl grey tea8. Uncanny king9.- Found you10. Bittersweet Tragedy11. Tutorial BSM mix12. Rolling girl (gomita mix)I don't own any rights or permissions to use the song 'Rolling Girl.' I created my own version for this mod as a tribute/reference to the original song by wowaka.If you like my work you can Follow me on mi instagram, Tiktok, Twitter (X) or Youtube!!I will appreciate it so much :D(my accounts are in my gamebanana profile)Thank you!",
+          "author": "Gomita_Chispeante",
+          "image": "https://images.gamebanana.com/img/ss/mods/6afb55ad1a1e8.jpg",
+          "likes": 26,
+          "downloads": 4091,
+          "views": 8653,
+          "publishedAt": 1779059658,
+          "updatedAt": 1797914902,
+          "url": "https://gamebanana.com/mods/678109",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
           }
         }
       ]
@@ -719,8 +719,8 @@
           "author": "Banbuds",
           "image": "https://images.gamebanana.com/img/ss/mods/60b7d8741ac99.jpg",
           "likes": 3206,
-          "downloads": 4698826,
-          "views": 9530359,
+          "downloads": 4699102,
+          "views": 9530464,
           "publishedAt": 1615930285,
           "updatedAt": 1622678310,
           "url": "https://gamebanana.com/mods/44334",
@@ -741,8 +741,8 @@
           "author": "atsuover",
           "image": "https://images.gamebanana.com/img/ss/mods/608f014c1c991.jpg",
           "likes": 2648,
-          "downloads": 2047443,
-          "views": 4453585,
+          "downloads": 2047630,
+          "views": 4453664,
           "publishedAt": 1620061183,
           "updatedAt": 1748771994,
           "url": "https://gamebanana.com/mods/166531",
@@ -763,8 +763,8 @@
           "author": "Clowfoe",
           "image": "https://images.gamebanana.com/img/ss/mods/69ecfeb268eec.jpg",
           "likes": 2381,
-          "downloads": 1976869,
-          "views": 3374492,
+          "downloads": 1977328,
+          "views": 3374576,
           "publishedAt": 1619342831,
           "updatedAt": 1794196848,
           "url": "https://gamebanana.com/mods/55652",
@@ -785,8 +785,8 @@
           "author": "Nate Anim8",
           "image": "https://images.gamebanana.com/img/ss/mods/602ad2dd9c20e.jpg",
           "likes": 2211,
-          "downloads": 3821027,
-          "views": 8887625,
+          "downloads": 3821837,
+          "views": 8887717,
           "publishedAt": 1612158409,
           "updatedAt": 1623015492,
           "url": "https://gamebanana.com/mods/44214",
@@ -807,8 +807,8 @@
           "author": "DusterBuster",
           "image": "https://images.gamebanana.com/img/ss/mods/640df83edbfb5.jpg",
           "likes": 2105,
-          "downloads": 853042,
-          "views": 2945275,
+          "downloads": 853108,
+          "views": 2945349,
           "publishedAt": 1612684315,
           "updatedAt": 1703549459,
           "url": "https://gamebanana.com/mods/47364",
