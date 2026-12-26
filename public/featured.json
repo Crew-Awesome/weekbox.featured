@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-26T14:13:57.276Z",
-  "revision": "9a057b696b61224c",
+  "generatedAt": "2026-12-26T18:52:35.994Z",
+  "revision": "3ed5104fce2f1ca7",
   "gameId": 8694,
   "categoryRoots": [
     28367,
@@ -17,14 +17,36 @@
       "label": "Best of Today",
       "mods": [
         {
+          "id": 582726,
+          "title": "Another FNF Engine Made In Godot v1.7.6",
+          "description": "Another FNF Engine Made in Godot is a new FNF engine powered by Godot Engine, designed to be as modder-friendly as possible :)Feel free to check the source code to get full access to the game's code.",
+          "author": "The Big Boss 050",
+          "image": "https://images.gamebanana.com/img/ss/mods/6a31ceca091c8.jpg",
+          "likes": 116,
+          "downloads": 28568,
+          "views": 35550,
+          "publishedAt": 1742496031,
+          "updatedAt": 1798294609,
+          "url": "https://gamebanana.com/mods/582726",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
           "id": 378548,
           "title": "mod name here [v2-demo]",
           "description": "WARNING FOR POTENTIALLY TRIGGERING TEXT AND AUDIO, ALSO A LOT OF LOUD = FUNNY MOMENTSnot really much i can say about this, just an oc mod (and a bit of an idea dump) i made for funuhhhh ummmm yeahidkenjoy i guess (dont)",
           "author": "BetopiaGB",
           "image": "https://images.gamebanana.com/img/ss/mods/68d081e12471b.jpg",
           "likes": 55,
-          "downloads": 1234,
-          "views": 15244,
+          "downloads": 1243,
+          "views": 15268,
           "publishedAt": 1653092973,
           "updatedAt": 1798226129,
           "url": "https://gamebanana.com/mods/378548",
@@ -45,11 +67,33 @@
           "author": "Kwon Evan",
           "image": "https://images.gamebanana.com/img/ss/mods/6a9866ba335c1.jpg",
           "likes": 52,
-          "downloads": 39666,
-          "views": 36043,
+          "downloads": 39761,
+          "views": 36103,
           "publishedAt": 1775338865,
           "updatedAt": 1798251340,
           "url": "https://gamebanana.com/mods/666603",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
+          "id": 763560,
+          "title": "Hatsune miku: Funkin' Mega Mix",
+          "description": "After 2 years of work we wanted to give u a glance of what we've been working on.I present to you \" HATSUNE MIKU: FUNKIN'MEGA MIX , a mikuverse mod that introduces you to the most famous versions of the virtual singer Hatsune miku , it's been on development for a while so I'm gonna give you something of what we have in storeOne of our lovely mikus , the Brazilian miku demo oneshot( This demo is a remake of the original Brazilian miku oneshot n is NOT affiliated with Flower.AVI in any way )HAVE FUN!!!!",
+          "author": "Shinidami",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b2ee8f849800.jpg",
+          "likes": 18,
+          "downloads": 658,
+          "views": 744,
+          "publishedAt": 1798239059,
+          "updatedAt": 1798240683,
+          "url": "https://gamebanana.com/mods/763560",
           "engine": {
             "id": "executable",
             "name": "Executable",
@@ -67,8 +111,8 @@
           "author": "GolbeTMB",
           "image": "https://images.gamebanana.com/img/ss/mods/6b27d0f7bf9d6.jpg",
           "likes": 16,
-          "downloads": 1909,
-          "views": 1567,
+          "downloads": 1988,
+          "views": 1610,
           "publishedAt": 1797787692,
           "updatedAt": 1798244471,
           "url": "https://gamebanana.com/mods/760228",
@@ -80,50 +124,6 @@
           "category": {
             "id": 3827,
             "name": "Executable Mod Folders"
-          }
-        },
-        {
-          "id": 763560,
-          "title": "Hatsune miku: Funkin' Mega Mix",
-          "description": "After 2 years of work we wanted to give u a glance of what we've been working on.I present to you \" HATSUNE MIKU: FUNKIN'MEGA MIX , a mikuverse mod that introduces you to the most famous versions of the virtual singer Hatsune miku , it's been on development for a while so I'm gonna give you something of what we have in storeOne of our lovely mikus , the Brazilian miku demo oneshot( This demo is a remake of the original Brazilian miku oneshot n is NOT affiliated with Flower.AVI in any way )HAVE FUN!!!!",
-          "author": "Shinidami",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b2ee8f849800.jpg",
-          "likes": 16,
-          "downloads": 507,
-          "views": 583,
-          "publishedAt": 1798239059,
-          "updatedAt": 1798240683,
-          "url": "https://gamebanana.com/mods/763560",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
-          }
-        },
-        {
-          "id": 758890,
-          "title": "VILLAPENE",
-          "description": "descarguen CODENAME ACTUALIZADOLA 1.0.1 ES CACA PARA ESTE MOD NO USEN ESA NO",
-          "author": "Gameegartxd",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b24a26d42f47.jpg",
-          "likes": 10,
-          "downloads": 348,
-          "views": 711,
-          "publishedAt": 1797563369,
-          "updatedAt": 1798210877,
-          "url": "https://gamebanana.com/mods/758890",
-          "engine": {
-            "id": "codename",
-            "name": "Codename Engine",
-            "icon": "codename.png"
-          },
-          "category": {
-            "id": 34764,
-            "name": "Codename Engine Mod Folders"
           }
         }
       ]
@@ -139,33 +139,11 @@
           "author": "DatDavi",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2b1a57c89e1.jpg",
           "likes": 301,
-          "downloads": 34514,
-          "views": 184516,
+          "downloads": 34516,
+          "views": 184527,
           "publishedAt": 1630955754,
           "updatedAt": 1797988815,
           "url": "https://gamebanana.com/mods/320006",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
-          }
-        },
-        {
-          "id": 582726,
-          "title": "Another FNF Engine Made In Godot v1.7.5",
-          "description": "Another FNF Engine Made in Godot is a new FNF engine powered by Godot Engine, designed to be as modder-friendly as possible :)Feel free to check the source code to get full access to the game's code.",
-          "author": "The Big Boss 050",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a31ceca091c8.jpg",
-          "likes": 115,
-          "downloads": 28425,
-          "views": 35418,
-          "publishedAt": 1742496031,
-          "updatedAt": 1797915047,
-          "url": "https://gamebanana.com/mods/582726",
           "engine": {
             "id": "executable",
             "name": "Executable",
@@ -182,9 +160,9 @@
           "description": "After 6 long months, It's finally here... MEW4MEW!! The mod consist of 5 songs! The 5th is an opponent you would never expect.. probably!!Play as Pink or Maddie in Mew4Mew on 3 awesome mixes! - Standard- Legacy- MeanerYou can play as Kris while you sing off against Pink and Maddie in our remix of Cutie Mew Mew Magic!We would like to thank you guys for waiting on this mod.. even though it took 6 months or so! We really worked hard on it! I think it's one of our best works yet! If you do plan to record a gameplay, You should send them over, I would really like to know what you guys think! (You should click on the Pink poster on the title screen.. and also click Pink on the menu screen, She might say something!)",
           "author": "owoskitty",
           "image": "https://images.gamebanana.com/img/ss/mods/6b28f393ab23c.jpg",
-          "likes": 115,
-          "downloads": 8125,
-          "views": 5628,
+          "likes": 116,
+          "downloads": 8284,
+          "views": 5691,
           "publishedAt": 1797865771,
           "updatedAt": 1798086865,
           "url": "https://gamebanana.com/mods/760808",
@@ -204,9 +182,9 @@
           "description": "“Hey there, little darling~ Let's have a drink together~”BF wanders into a mysterious tavern, where a demon girl awaits.Tonight, a fierce battle with souls on the line is about to unfold.So, raise your glass.The night in Hell has only just begun.Merry Christmas!On this holy night, I've prepared a special Christmas present for you all!Introducing the demo version of Goddess Reflux Funkin', a fan-made FNF mod based on Drunken Goddess Reflux (JP: Pukey Goddess Shot Trick)!Although this is a small mod featuring only one song, designed to give you a taste of its atmosphere, I hope it brings you an enjoyable and memorable experience. Even more exciting content is planned for the full release, so stay tuned!To help make this mod even better and create something that will stay in your memories, please feel free to share your feedback, ideas, and suggestions for improvement in the comments.And with that, here's to a wonderful Christmas 2026 for everyone. Cheers!Important Notice:This mod uses a large number of shaders. If your device struggles to run the mod smoothly, please disable shaders under Options \u003e Appearance \u003e Advanced.",
           "author": "Enoki_1997",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2d52049acb5.jpg",
-          "likes": 98,
-          "downloads": 9992,
-          "views": 4667,
+          "likes": 102,
+          "downloads": 10673,
+          "views": 4948,
           "publishedAt": 1798134016,
           "updatedAt": 1798182999,
           "url": "https://gamebanana.com/mods/762782",
@@ -228,7 +206,7 @@
           "image": "https://images.gamebanana.com/img/ss/mods/6b2d59ec28526.jpg",
           "likes": 89,
           "downloads": 5004,
-          "views": 24313,
+          "views": 24339,
           "publishedAt": 1755844445,
           "updatedAt": 1798135225,
           "url": "https://gamebanana.com/mods/615291",
@@ -240,6 +218,28 @@
           "category": {
             "id": 3827,
             "name": "Executable Mod Folders"
+          }
+        },
+        {
+          "id": 571604,
+          "title": "FNF:REDONE",
+          "description": "This was just created for fun lol and I thought the name was cool and most of the songs are from the base game of funkin but some characters, images and songs came from other mods so give some credit to them but, almost all scripts or features were edited by me were made by me and i'm the only one making it.",
+          "author": "Key97",
+          "image": "https://images.gamebanana.com/img/ss/mods/68dc67ab65e1a.jpg",
+          "likes": 75,
+          "downloads": 22711,
+          "views": 41878,
+          "publishedAt": 1737928649,
+          "updatedAt": 1797805648,
+          "url": "https://gamebanana.com/mods/571604",
+          "engine": {
+            "id": "psych",
+            "name": "Psych Engine",
+            "icon": "psych.png"
+          },
+          "category": {
+            "id": 28367,
+            "name": "Psych Engine Mod Folders"
           }
         }
       ]
@@ -255,8 +255,8 @@
           "author": "Rozebud",
           "image": "https://images.gamebanana.com/img/ss/mods/600534d77b2fd.jpg",
           "likes": 761,
-          "downloads": 465284,
-          "views": 1119595,
+          "downloads": 465449,
+          "views": 1119644,
           "publishedAt": 1610954483,
           "updatedAt": 1797374847,
           "url": "https://gamebanana.com/mods/44201",
@@ -276,9 +276,9 @@
           "description": "Yet another one of Dad's schemes to get BF out of the picture. This time, he's gotten the evil Dr. Jack Einhoff to develop the ultimate rapping machine... EVIL B01-K1LL3R, a robot designed to surpass Boyfriend's rapping ability. If Dad cant beat him, maybe he'll lose to himself...This mod adds a new week with 3 songs + a bonus song in Freeplay.This is a mod pack for FPS Plus and requires at least version 9.1.0 to run.To play the mod extract the zip file into the FPS Plus mods folder. If the folder doesn't exist you can create it yourself or run FPS Plus once to create it.",
           "author": "Rozebud",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1e248105a4f.jpg",
-          "likes": 182,
-          "downloads": 53486,
-          "views": 18669,
+          "likes": 183,
+          "downloads": 54168,
+          "views": 18784,
           "publishedAt": 1797139028,
           "updatedAt": 1797375181,
           "url": "https://gamebanana.com/mods/756186",
@@ -299,8 +299,8 @@
           "author": "BeefStarchJello",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1e822654d05.jpg",
           "likes": 145,
-          "downloads": 11858,
-          "views": 9443,
+          "downloads": 11944,
+          "views": 9505,
           "publishedAt": 1797173401,
           "updatedAt": 1797388819,
           "url": "https://gamebanana.com/mods/756401",
@@ -315,36 +315,14 @@
           }
         },
         {
-          "id": 571604,
-          "title": "FNF:REDONE",
-          "description": "This was just created for fun lol and I thought the name was cool and most of the songs are from the base game of funkin but some characters, images and songs came from other mods so give some credit to them but, almost all scripts or features were edited by me were made by me and i'm the only one making it.",
-          "author": "Key97",
-          "image": "https://images.gamebanana.com/img/ss/mods/68dc67ab65e1a.jpg",
-          "likes": 75,
-          "downloads": 22674,
-          "views": 41877,
-          "publishedAt": 1737928649,
-          "updatedAt": 1797805648,
-          "url": "https://gamebanana.com/mods/571604",
-          "engine": {
-            "id": "psych",
-            "name": "Psych Engine",
-            "icon": "psych.png"
-          },
-          "category": {
-            "id": 28367,
-            "name": "Psych Engine Mod Folders"
-          }
-        },
-        {
           "id": 612490,
           "title": "Vinyl Girl Extended Play",
           "description": "THIS MOD IS A MOD PACK FOR FPS PLUS, IT IS REQUIRED TO PLAY THE MOD!I think we've got a hit on our hands!Vinyl Girl is back in the form of a playable character mod pack! Featuring 9 songs (3 original and 6 remixes) and multiple different outfits for Vinyl Girl. We've been working on this mod for the past few months so I hope you all enjoy it. :]Features3 new original songs.6 base game song remixes.Multiple different skins to choose from.Gallery with character art and bios.",
           "author": "Rozebud",
           "image": "https://images.gamebanana.com/img/ss/mods/68963a8219dea.jpg",
           "likes": 75,
-          "downloads": 2793,
-          "views": 12303,
+          "downloads": 2812,
+          "views": 12307,
           "publishedAt": 1755467100,
           "updatedAt": 1797567401,
           "url": "https://gamebanana.com/mods/612490",
@@ -356,6 +334,28 @@
           "category": {
             "id": 43850,
             "name": "FPS Plus Mod Folders"
+          }
+        },
+        {
+          "id": 637622,
+          "title": "The R3take Collection - Anniversary Update!",
+          "description": "The R3take Collection is an Among Us FNF mod that follows a wide cast of characters across the galaxy through music.Features:Six well crafted playable songs!A shop (and shopkeeper)BirdRequires Codename Engine to play: https://codename-engine.com/",
+          "author": "ivyanimations",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b133f7695ab1.jpg",
+          "likes": 60,
+          "downloads": 3827,
+          "views": 11353,
+          "publishedAt": 1764900007,
+          "updatedAt": 1796425729,
+          "url": "https://gamebanana.com/mods/637622",
+          "engine": {
+            "id": "codename",
+            "name": "Codename Engine",
+            "icon": "codename.png"
+          },
+          "category": {
+            "id": 34764,
+            "name": "Codename Engine Mod Folders"
           }
         }
       ]
@@ -371,33 +371,11 @@
           "author": "baconanimates2",
           "image": "https://images.gamebanana.com/img/ss/mods/6af6714d00672.jpg",
           "likes": 134,
-          "downloads": 14059,
-          "views": 11761,
+          "downloads": 14074,
+          "views": 11781,
           "publishedAt": 1794537199,
           "updatedAt": 1795144895,
           "url": "https://gamebanana.com/mods/739836",
-          "engine": {
-            "id": "codename",
-            "name": "Codename Engine",
-            "icon": "codename.png"
-          },
-          "category": {
-            "id": 34764,
-            "name": "Codename Engine Mod Folders"
-          }
-        },
-        {
-          "id": 637622,
-          "title": "The R3take Collection - Anniversary Update!",
-          "description": "The R3take Collection is an Among Us FNF mod that follows a wide cast of characters across the galaxy through music.Features:Six well crafted playable songs!A shop (and shopkeeper)BirdRequires Codename Engine to play: https://codename-engine.com/",
-          "author": "ivyanimations",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b133f7695ab1.jpg",
-          "likes": 60,
-          "downloads": 3822,
-          "views": 11350,
-          "publishedAt": 1764900007,
-          "updatedAt": 1796425729,
-          "url": "https://gamebanana.com/mods/637622",
           "engine": {
             "id": "codename",
             "name": "Codename Engine",
@@ -415,8 +393,8 @@
           "author": "Blochy",
           "image": "https://images.gamebanana.com/img/ss/mods/6af2a07498b6b.jpg",
           "likes": 53,
-          "downloads": 7944,
-          "views": 7262,
+          "downloads": 7973,
+          "views": 7265,
           "publishedAt": 1795788620,
           "updatedAt": 1795841570,
           "url": "https://gamebanana.com/mods/738669",
@@ -437,8 +415,8 @@
           "author": "Farsy",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1eea8d4dded.jpg",
           "likes": 46,
-          "downloads": 2053,
-          "views": 3208,
+          "downloads": 2061,
+          "views": 3222,
           "publishedAt": 1797172180,
           "updatedAt": 1797291906,
           "url": "https://gamebanana.com/mods/755801",
@@ -459,8 +437,8 @@
           "author": "laik7u7",
           "image": "https://images.gamebanana.com/img/ss/mods/6a547841816b7.jpg",
           "likes": 39,
-          "downloads": 23772,
-          "views": 31285,
+          "downloads": 23797,
+          "views": 31317,
           "publishedAt": 1783906665,
           "updatedAt": 1798124695,
           "url": "https://gamebanana.com/mods/693828",
@@ -472,6 +450,28 @@
           "category": {
             "id": 3827,
             "name": "Executable Mod Folders"
+          }
+        },
+        {
+          "id": 555971,
+          "title": "Foolhardy (2023) FPS Plus",
+          "description": "This is a port of Foolhardy (2023) from Halloween Mod 2 that was made as a reference mod for the new FPS Plus modding system. It also includes a separate mod that adds rating information to the HUD. To use the mod you need to have FPS Plus installed. All you need to do is unpack the zip file and put the folders into the FPS Plus mod folder.",
+          "author": "Rozebud",
+          "image": "https://images.gamebanana.com/img/ss/mods/6737cbebf00ef.jpg",
+          "likes": 38,
+          "downloads": 3344,
+          "views": 13150,
+          "publishedAt": 1731710235,
+          "updatedAt": 1797567448,
+          "url": "https://gamebanana.com/mods/555971",
+          "engine": {
+            "id": "fpsplus",
+            "name": "FPS Plus",
+            "icon": "fpsplus.png"
+          },
+          "category": {
+            "id": 43850,
+            "name": "FPS Plus Mod Folders"
           }
         }
       ]
@@ -487,8 +487,8 @@
           "author": "PickleNuts",
           "image": "https://images.gamebanana.com/img/ss/mods/69cc5b438fd79.jpg",
           "likes": 282,
-          "downloads": 127088,
-          "views": 52782,
+          "downloads": 127158,
+          "views": 52812,
           "publishedAt": 1779474976,
           "updatedAt": 1784228187,
           "url": "https://gamebanana.com/mods/665295",
@@ -509,8 +509,8 @@
           "author": "Antonyny",
           "image": "https://images.gamebanana.com/img/ss/mods/69ce0f9e22597.jpg",
           "likes": 106,
-          "downloads": 11644,
-          "views": 16055,
+          "downloads": 11659,
+          "views": 16058,
           "publishedAt": 1754528161,
           "updatedAt": 1790127593,
           "url": "https://gamebanana.com/mods/611878",
@@ -525,36 +525,14 @@
           }
         },
         {
-          "id": 555971,
-          "title": "Foolhardy (2023) FPS Plus",
-          "description": "This is a port of Foolhardy (2023) from Halloween Mod 2 that was made as a reference mod for the new FPS Plus modding system. It also includes a separate mod that adds rating information to the HUD. To use the mod you need to have FPS Plus installed. All you need to do is unpack the zip file and put the folders into the FPS Plus mod folder.",
-          "author": "Rozebud",
-          "image": "https://images.gamebanana.com/img/ss/mods/6737cbebf00ef.jpg",
-          "likes": 38,
-          "downloads": 3323,
-          "views": 13149,
-          "publishedAt": 1731710235,
-          "updatedAt": 1797567448,
-          "url": "https://gamebanana.com/mods/555971",
-          "engine": {
-            "id": "fpsplus",
-            "name": "FPS Plus",
-            "icon": "fpsplus.png"
-          },
-          "category": {
-            "id": 43850,
-            "name": "FPS Plus Mod Folders"
-          }
-        },
-        {
           "id": 584948,
           "title": "FRIDAY NIGHT COLORIN'",
           "description": "腕自慢のアナタに、そうでないアナタにも贈る、ちょっとリッチなFNF MOD。A bit rich mod for both super player and casual player.ひょんなことから迷い込んだ不思議な世界で、In a mysterious world you’ve stumbled into by chance,時にお邪魔を、時にお助けをしてくれるさまざまなギミック・特殊ノーツたちとともにsing your way through countless songs alongside a variety of gimmicks and special notes—多くの楽曲を歌いつくせ！！some of which get in your way, while others come to your aid!!イロとりどりの出会いの先に、After a series of colorful encounters,彼らは元の世界へ帰ることができるのか！？will they be able to return to their original world!?このモッドは一部日本語に対応しています。設定メニュー＞LANGUAGEから言語を変更できます",
           "author": "Pencil_Color",
           "image": "https://images.gamebanana.com/img/ss/mods/6a804c9636980.jpg",
           "likes": 33,
-          "downloads": 6947,
-          "views": 10127,
+          "downloads": 6987,
+          "views": 10147,
           "publishedAt": 1743344360,
           "updatedAt": 1798130291,
           "url": "https://gamebanana.com/mods/584948",
@@ -575,8 +553,8 @@
           "author": "FearmongerWade",
           "image": "https://images.gamebanana.com/img/ss/mods/6aedfbbfc77b6.jpg",
           "likes": 33,
-          "downloads": 1918,
-          "views": 3235,
+          "downloads": 1938,
+          "views": 3240,
           "publishedAt": 1793982342,
           "updatedAt": 1796684241,
           "url": "https://gamebanana.com/mods/737045",
@@ -588,6 +566,28 @@
           "category": {
             "id": 34764,
             "name": "Codename Engine Mod Folders"
+          }
+        },
+        {
+          "id": 755910,
+          "title": "Friday Night Funkin': P-bot's Expansion",
+          "description": "For the Funkin' Fanon Mod Jam.P-Bot, now damaged and left to rot for half a decade, returns! Pico and Nene are looking for replacements for A-bots rusted and broken parts immediately following weekend one. This leads them to the dump by the Newgrounds Tower, where P-Bot is found as scrap.This mod features a brand new week(end) with three full songs and an erect variant! which can be found in the freeplay menu.",
+          "author": "SparklyYea",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b1e2f9de2047.jpg",
+          "likes": 31,
+          "downloads": 1508,
+          "views": 2065,
+          "publishedAt": 1797173414,
+          "updatedAt": 1797199198,
+          "url": "https://gamebanana.com/mods/755910",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
           }
         }
       ]
@@ -604,7 +604,7 @@
           "image": "https://images.gamebanana.com/img/ss/mods/6a00dc8e67dc7.jpg",
           "likes": 43,
           "downloads": 204,
-          "views": 9405,
+          "views": 9406,
           "publishedAt": 1758927330,
           "updatedAt": 1778443101,
           "url": "https://gamebanana.com/mods/622952",
@@ -619,36 +619,14 @@
           }
         },
         {
-          "id": 755910,
-          "title": "Friday Night Funkin': P-bot's Expansion",
-          "description": "For the Funkin' Fanon Mod Jam.P-Bot, now damaged and left to rot for half a decade, returns! Pico and Nene are looking for replacements for A-bots rusted and broken parts immediately following weekend one. This leads them to the dump by the Newgrounds Tower, where P-Bot is found as scrap.This mod features a brand new week(end) with three full songs and an erect variant! which can be found in the freeplay menu.",
-          "author": "SparklyYea",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b1e2f9de2047.jpg",
-          "likes": 31,
-          "downloads": 1497,
-          "views": 2053,
-          "publishedAt": 1797173414,
-          "updatedAt": 1797199198,
-          "url": "https://gamebanana.com/mods/755910",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
-          }
-        },
-        {
           "id": 616313,
           "title": "Vs. Nonsense v1 + 1.5 P-Slice Engine Port",
           "description": "Hello, I'm GlitchNoob and I present: Please check out the ORIGINAL MODS by NonsenseNHVs. Nonsense v1.0 (2021)Vs. Nonsense v1.5PLEASE USE P-SLICE ENGINE FOR THE MOD(Otherwise some things might not work)(Make sure to use the 1.0.4 Build)(Available for mobile devices) Includes: Vs Nonsense v1 (2021) fully ported to P-Slice Vs Nonsense v1.5 fully ported to P-Slice AchievementsTogglable features via mod optionsSeparate Scripts Used: Separate Opponent Scroll Speed Accuracy Based Cutscenes Accuracy Based Animations Event Accuracy Based Idle Animations Accuracy Based Text Kade Engine HUD V-Slice HUD KNOWN ISSUES Using base Psych Engine causes the Kade Engine / V-Slice HUD to not work correctlyUsing base Psych Engine also causes the erect stage to just not work(Just use P-Slice you're meant to do this alright) Using my other mod: Nooby's Cool Options breaks the shaders in this mod COMPATIBILITYThis is compatible with my winning icons script (classic nonsense and bf)If you insist on playing with base psych engine, go into the erect stage lua and delete markAsPicoCapable() then save.Psych Engine 1.0.4For 0.6.3, play this If You Liked This Check out my Other mods Check out scripts I made Remember to delete the current version of the mod you have and replace it with the new one whenever updating",
           "author": "GlitchNoob",
           "image": "https://images.gamebanana.com/img/ss/mods/6ae257b793f7c.jpg",
           "likes": 30,
-          "downloads": 61209,
-          "views": 30107,
+          "downloads": 61223,
+          "views": 30112,
           "publishedAt": 1756223623,
           "updatedAt": 1795861186,
           "url": "https://gamebanana.com/mods/616313",
@@ -669,8 +647,8 @@
           "author": "PIZZANA15",
           "image": "https://images.gamebanana.com/img/ss/mods/6acb983b939b0.jpg",
           "likes": 28,
-          "downloads": 22143,
-          "views": 14324,
+          "downloads": 22180,
+          "views": 14329,
           "publishedAt": 1776206463,
           "updatedAt": 1797982241,
           "url": "https://gamebanana.com/mods/669585",
@@ -691,8 +669,8 @@
           "author": "CollinC1317",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2d2e34e5dfd.jpg",
           "likes": 28,
-          "downloads": 1988,
-          "views": 5739,
+          "downloads": 2003,
+          "views": 5757,
           "publishedAt": 1787167340,
           "updatedAt": 1798124002,
           "url": "https://gamebanana.com/mods/706686",
@@ -704,6 +682,28 @@
           "category": {
             "id": 28367,
             "name": "Psych Engine Mod Folders"
+          }
+        },
+        {
+          "id": 762679,
+          "title": "[LATE YAIKOWEEN] FNF: YAIKO + MOBILE PORT",
+          "description": "A mod created around Halloween, albeit nearly two months late—that’s built entirely on inside jokes, yet crafted with love❤️",
+          "author": "ShirdoOG",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b2d270084eff.jpg",
+          "likes": 28,
+          "downloads": 242,
+          "views": 498,
+          "publishedAt": 1798121394,
+          "updatedAt": 1798132607,
+          "url": "https://gamebanana.com/mods/762679",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
           }
         }
       ]
@@ -719,8 +719,8 @@
           "author": "Banbuds",
           "image": "https://images.gamebanana.com/img/ss/mods/60b7d8741ac99.jpg",
           "likes": 3206,
-          "downloads": 4700285,
-          "views": 9530784,
+          "downloads": 4700622,
+          "views": 9530866,
           "publishedAt": 1615930285,
           "updatedAt": 1622678310,
           "url": "https://gamebanana.com/mods/44334",
@@ -741,8 +741,8 @@
           "author": "atsuover",
           "image": "https://images.gamebanana.com/img/ss/mods/608f014c1c991.jpg",
           "likes": 2648,
-          "downloads": 2048302,
-          "views": 4453971,
+          "downloads": 2048445,
+          "views": 4454034,
           "publishedAt": 1620061183,
           "updatedAt": 1748771994,
           "url": "https://gamebanana.com/mods/166531",
@@ -763,8 +763,8 @@
           "author": "Clowfoe",
           "image": "https://images.gamebanana.com/img/ss/mods/69ecfeb268eec.jpg",
           "likes": 2381,
-          "downloads": 1979584,
-          "views": 3374911,
+          "downloads": 1979980,
+          "views": 3374957,
           "publishedAt": 1619342831,
           "updatedAt": 1794196848,
           "url": "https://gamebanana.com/mods/55652",
@@ -785,8 +785,8 @@
           "author": "Nate Anim8",
           "image": "https://images.gamebanana.com/img/ss/mods/602ad2dd9c20e.jpg",
           "likes": 2211,
-          "downloads": 3824391,
-          "views": 8887987,
+          "downloads": 3824925,
+          "views": 8888033,
           "publishedAt": 1612158409,
           "updatedAt": 1623015492,
           "url": "https://gamebanana.com/mods/44214",
@@ -807,8 +807,8 @@
           "author": "DusterBuster",
           "image": "https://images.gamebanana.com/img/ss/mods/640df83edbfb5.jpg",
           "likes": 2106,
-          "downloads": 853351,
-          "views": 2945564,
+          "downloads": 853433,
+          "views": 2945615,
           "publishedAt": 1612684315,
           "updatedAt": 1703549459,
           "url": "https://gamebanana.com/mods/47364",
