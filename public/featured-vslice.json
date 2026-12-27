@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-27T16:09:31.088Z",
-  "revision": "bafd879814697ccb",
+  "generatedAt": "2026-12-27T20:39:57.882Z",
+  "revision": "b74684984fd67430",
   "gameId": 8694,
   "categoryRoots": [
     29202
@@ -12,17 +12,17 @@
       "label": "Best of Today",
       "mods": [
         {
-          "id": 636129,
-          "title": "Hatsune miku - Project funkin' V-Slice",
-          "description": "A complete native V-Slice port of Hatsune Miku: Project Funkin' (plus Rabbit Hole) for Friday Night Funkin' Base Game, rebuilt from the ground up for PC and Mobile (Android \u0026amp; iOS).Requires FNF v0.9 Feature Preview #5 (PC \u0026amp; Mobile ASTC) or FNF v0.8.6 / v0.8.8 (Mobile ASTC — under Alternate File Sources).Included Songs (3 Total — Story Mode \u0026amp; Freeplay):- Future Sound (by Saruky) — Full concert stage \u0026amp; animated mid-song events- Fantasy Girl 01 (by Vtroy) — Full intro \u0026amp; ending video cutscenes (with skip support), mid-song stage \u0026amp; character switches (Rolling Girl, Triple Baka with Neru \u0026amp; Teto, The World Is Mine), and screen/blend shaders- Rabbit Hole (by lightning06) — Custom stage, Bloom shader, custom BF \u0026amp; Miku sprites + Game Over, dedicated camera controller, and Ghost Note trailsFeatures:- Unified build (no more separate \"Sin Menu\" download!): toggle the custom menu anytime under Options -\u0026gt; Hatsune Miku- Optional Hatsune Miku Custom Menu (OFF by default): custom Title Screen, Main Menu, Credits, and themed Options UI- Dedicated Options -\u0026gt; Hatsune Miku settings: Custom Menu, Miku Shaders, Rabbit Hole Bloom, and Hide Pause Button (Mobile)- Custom Hatsune Miku note style, custom score HUD, Story Mode weeks, Freeplay albums \u0026amp; character renders- Mobile ASTC texture optimization and full asset preloading to prevent crashes and missing backgrounds on Android \u0026amp; iOS",
-          "author": "Scooby2372",
-          "image": "https://images.gamebanana.com/img/ss/mods/6927e41c9fddd.jpg",
-          "likes": 85,
-          "downloads": 166210,
-          "views": 62367,
-          "publishedAt": 1764222800,
-          "updatedAt": 1798316271,
-          "url": "https://gamebanana.com/mods/636129",
+          "id": 764221,
+          "title": "Better Tabs (V-Slice)",
+          "description": "I think we might have used the tabs in the base game like once, because they are not useful. Why would I care to organise my songs by alphabetical order?Well, this mod fixes this. You can choose between All, Favorite, Week, Extras \u0026 MixesAll: Self explanatoryFavorite: Your favorite songs go in thereWeek: Only songs displayed on Story Mode will appear hereExtras: Only songs not displayed on Story Mode will appear here(If you want to make a song disappear from Story Mode, go to data/levels and change the json to add \"visible\": false, under \"name\": \"week name\",)Mix: Only the mixes show up, for example Pico or BF mixesIf a modded song adds a difficulty that only it has, it will show up with the other songs on Easy, Normal and Hard, but switch to that difficulty when you're on it.(This only happens when the difficulty has 1 song, but you can change that in the script with var MAX_SONGS)THIS MOD IS ONLY FOR THE NEWER VERSION OF FNF (0.8.6). IT WILL NOT HAVE A PREVIEW VERSION. IF THE WEEK 8 UPDATE DOESN'T FIX THE TABS ISSUE, IT WILL BE UPDATED TO 0.9.0.",
+          "author": "Marty_nc",
+          "image": "https://images.gamebanana.com/img/ss/mods/800-90_6b3064503e7d1.jpg",
+          "likes": 6,
+          "downloads": 122,
+          "views": 277,
+          "publishedAt": 1798334177,
+          "updatedAt": 1798334177,
+          "url": "https://gamebanana.com/mods/764221",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -39,9 +39,9 @@
           "description": "Tired of the game's default designs? Well, this mod is for you! Reimagine all aspects of the game's main characters! Using styles like \"Baddies Reloaded\" or \"Animania\"",
           "author": "Fan De FNF (V Slice Porter)",
           "image": "https://images.gamebanana.com/img/ss/mods/6b304cbc31ea2.jpg",
-          "likes": 66,
-          "downloads": 27181,
-          "views": 21205,
+          "likes": 67,
+          "downloads": 27364,
+          "views": 21314,
           "publishedAt": 1786218482,
           "updatedAt": 1798332132,
           "url": "https://gamebanana.com/mods/701850",
@@ -56,36 +56,14 @@
           }
         },
         {
-          "id": 709738,
-          "title": "Iron Mario's Playable GF (RESKIN MOD)",
-          "description": "Have you ever wanted Girlfriend to be a playable character? Well, now you can play as her!Introducing Iron Mario's Playable GF! A reskin mod where GF now takes BF's spot.This mod includes:A set of spritesA custom chromatic scaleBase game/V-Slice, Psych Engine, and mobile support(And more!)IMPORTANT NOTE If you want to use Iron Mario's Playable GF for covers/BETADCIUs, please make sure to credit me and send the mod's site link. Do NOT re-upload this mod to any other site, make un-official ports, or add it to a mod you're working on, even if you ask for permission. The FLAs are for viewing only. Do NOT edit the sprites nor re-upload the FLAs anywhere else.",
-          "author": "IronMario15",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a8e02f083805.jpg",
-          "likes": 66,
-          "downloads": 4863,
-          "views": 9703,
-          "publishedAt": 1787695200,
-          "updatedAt": 1798308598,
-          "url": "https://gamebanana.com/mods/709738",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
           "id": 762991,
           "title": "Modern BF and GF Skins",
-          "description": "Hey guys, hope you're doing alright as of reading this!Today we've got a nice lil' modpack which implements some cool Boyfriend and Girlfriend Reskins by my good friend Ashley! You may also know her as \"fnfin3d\" or \"emi3_\" too.Whatever the case, I helped her a little bit with these and since the Flash File was public, she gave me the blessing to release a Modpack Version of this!Personally really like these skins, they fit into the game's newer artstyle pretty well.THIS MOD WORKS FOR V-SLICE PREVIEW #5! THERE'S ALSO AN ALTERNATE DOWNLOAD FOR V-SLICE 0.8.6!IF THE MOD STOPS WORKING ON ANY LATER RELEASES WE'LL BE SURE TO UPDATE THE MODPACK AGAIN!Anyways CURRENTLY this Reskin Pack has \"most\" of the main stuff but is currently missing:- Unused Animations (BF Attacks, GF Ducking, etc.)- Week 3 Hair Blowing for Girlfriend- Week 5 Miss Animations for Boyfriend- Week 7 Girlfriend- Boyfriend Holding Girlfriend in StressSo if you exclude those and the UI related assets, everything else is accounted for. Might update this in future to include more stuff. No promises though.Hope some people get enjoyment out of this. Have a good one!Be sure to show ashley some support too and give them their flowers! \u0026lt;3",
+          "description": "Hey guys, hope you're doing alright as of reading this!Today we've got a nice lil' modpack which implements some cool Boyfriend and Girlfriend Reskins by my good friend Ashley! You may also know her as \"fnfin3d\" or \"emi3_\" too.Whatever the case, I helped her a little bit with these and since the Flash File was public, she gave me the blessing to release a Modpack Version of this!Personally really like these skins, they fit into the game's newer artstyle pretty well.THIS MOD WORKS FOR V-SLICE PREVIEW #5! THERE'S ALSO AN ALTERNATE DOWNLOAD FOR V-SLICE 0.8.6!IF THE MOD STOPS WORKING ON ANY LATER RELEASES WE'LL BE SURE TO UPDATE THE MODPACK AGAIN!Anyways CURRENTLY this Reskin Pack has \"most\" of the main stuff but is currently missing:- Unused Animations (BF Attacks, GF Ducking, etc.)- Week 3 Hair Blowing for Girlfriend- Week 5 Miss Animations for Boyfriend- Week 7 Girlfriend- Boyfriend Holding Girlfriend in StressSo if you exclude those and the UI related assets, everything else is accounted for. Might update this in future to include more stuff. No promises though.Hope some people get enjoyment out of this. Have a good one!Be sure to show ashley some support too and give them their flowers!",
           "author": "SPG64",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2dbdc26f90c.jpg",
-          "likes": 63,
-          "downloads": 4829,
-          "views": 3237,
+          "likes": 67,
+          "downloads": 5142,
+          "views": 3428,
           "publishedAt": 1798160244,
           "updatedAt": 1798332711,
           "url": "https://gamebanana.com/mods/762991",
@@ -100,17 +78,39 @@
           }
         },
         {
-          "id": 697844,
-          "title": "Vs Fnaf 2 V-Slice Port",
-          "description": "VS. FNAF 2 — Unofficial V-Slice Port V1.2.0Original Mod Authors: Pouria_SFMs \u0026 The Funky Modders---# OVERVIEWThis publication serves as an unofficial, fan-made port of the VS. FNAF 2 mod, ported to FNF V-Slice v0.8.6 and Preview #5 The primary goal of this project is to bring the original gameplay mechanics, aesthetic, and assets into a modern, optimized framework.---# LEGAL DISCLAIMER \u0026 COPYRIGHT NOTICEAsset Ownership: I do NOT claim ownership of any original assets, music, character designs, or art used in this project. All rights belong strictly to Pouria_SFMs and The Funky Modders.Intent: This project is non-commercial and strictly educational/community-driven.Takedown Policy: If any original team member requests the removal of this page or file, the upload will be taken down immediately without dispute.---# INCLUDED CONTENTThis initial beta build includes the core assets ready for testing:* Story Mode: Week T (Toy Animatronics), Week W (Withered Animatronics) and Finale Week complete.* Freeplay: Tracks — \"Freddy-FartBear\",\"Welcome\", \"Shadows\", \"Enigma\", \"Flashing-Lights\", \"Gamer-Fazbear\", \"Nightshift\", \"Challeng-Fredd\" and \"helium\".* Nightmare Song: Hop To It Remix* Custom User Interface:TitleState (Custom Title Screen)MainMenuState (Custom Main Menu)PauseSubState (Custom Pause Menu)---# CRITICAL INCOMPATIBILITY WARNINGDO NOT keep or load this mod alongside the \"VS. FNAF 1 Port\" within the same FNF installation.Reason: Both ports share identical internal character identifiers (JSON IDs). Because the engine loads global mod assets on boot, keeping both mods active simultaneously will cause sprite offset corruption and misaligned camera behaviors.Solution: Remove or disable the VS. FNAF 1 directory from your mods folder prior to launching VS. FNAF 2.---# BUG REPORTING* Platform Testing: Verified for Windows and Android. Performance on other platforms (macOS / Linux / Web) is currently unverified.If you encounter any bugs not listed above, please submit a detailed report in the comments section.---# CREDITS \u0026 ACKNOWLEDGMENTSOriginal Mod Development (The Funky Modders):* Pouria_SFMs — Lead Animator, Coder \u0026 Project Owner* penove — Music Composer* Thunderrino92 — Music Composer* c00t doggo — Charting* Beph — Icon ArtistPorting \u0026 Engine Integration:* Flamygamer235 — V-Slice Haxe Scripting, Asset Porting \u0026 Mobile Optimization",
-          "author": "Flamygamer235",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b30124a7ed62.jpg",
-          "likes": 32,
-          "downloads": 25061,
-          "views": 17360,
-          "publishedAt": 1785111436,
-          "updatedAt": 1798315283,
-          "url": "https://gamebanana.com/mods/697844",
+          "id": 669044,
+          "title": "Vs Doraemon (Demo) CANCELLED",
+          "description": "Welcome to Doraemon's world! Doraemon will be thrilled to see you!In this mode, you'll find yourself in a beautiful setting that will uplift your spirits as you engage in an epic rap battle with Doraemon!You can play this mode on both your phone and computer! It's so much fun to have Doraemon with you. [PLAYABLE MIXES SOON!]Easter Egg!Pause on the mid-song and see what you got in there!",
+          "author": "Xonetai",
+          "image": "https://images.gamebanana.com/img/ss/mods/69dbf8c0ce314.jpg",
+          "likes": 21,
+          "downloads": 1739,
+          "views": 4799,
+          "publishedAt": 1776024011,
+          "updatedAt": 1798368534,
+          "url": "https://gamebanana.com/mods/669044",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 612120,
+          "title": "GAMESDARKS12'S BATTLEMIXES [Fan-Chart]",
+          "description": "BATTLEMIX ENGAGED!!!Both Battlemixes made by GamesDarks12 are finally hereCan you beat these Sick Remixes and be the Battlemix Master?[Formerly Charted in a Psych Engine 1.0.4 and Ported to V-slice]",
+          "author": "Gaby star Studios",
+          "image": "https://images.gamebanana.com/img/ss/mods/6ac1ccbda0627.jpg",
+          "likes": 17,
+          "downloads": 5249,
+          "views": 14467,
+          "publishedAt": 1754543731,
+          "updatedAt": 1798345338,
+          "url": "https://gamebanana.com/mods/612120",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -133,9 +133,9 @@
           "description": "THE GOOEY PLUSH IS HERE!BUY THE PLUSH HERE:\u0026nbsp;https://www.makeship.com/petitions/gooey-plush\u0026nbsp;Compressed into a tiny plushie form, you can now purchase a little Gooey of your own! Have them sit on your shelf, make them splat against the wall, or whatever you want to do! Just make sure you keep your money away from her, this little fox *might* rob you.Thank you guys so much for 2 years of Gooey Mix!GOOBER ALERT! Play through over 40 songs in this fresh new mod with brand new characters such as Gooey, the failed experiment, with his half sister, Flora! Refight past opponents with funky new remixes and experience a new original side story as Gooey!\u0026nbsp;This mod has:1 new week in story mode1 new playable characterOver 40 playable songs4 new results screensNew cutscenesNew stickersMorpho ModeCross Mod CollaborationsAnd More!PITSTOP 2The Pitstop 2 Update is out NOW! Fight against... yourself? (Is that a Silly Billy reference?) With 11 new tracks, The chud man himself, new art and cutscenes, and a lot more, this is surely going to be one sticky situation! Be on the lookout for the next update coming soon, featuring some classic characters you might recognize!COLLABSFOR ANY MOD COLLABS, YOU MUST HAVE THE FOLLOWING MODS INSTALLED, ALONG WITH GOOEY MIX! MOD:\u0026nbsp;STATUS: OFFICIAL COLLAB: SUPPORTED MOD LINK: Functional Yes 2.1.1 QT: REWIRED FunctionalYes N/A Built In Coming Soon Yes N/A Vs. WHITTY: X-PANSION Coming Soon Yes N/A HAZIER RIVER Coming Soon Yes N/A Heartbreak Havoc [Vs. Sky: REDUX] Coming Soon Yes N/A Built In THE MOD IS MADE FOR V-SLICE 0.8.6/0.8.7! IT WILL NOT WORK WITH OTHER VERSIONS OR ENGINES!",
           "author": "LeGooey",
           "image": "https://images.gamebanana.com/img/ss/mods/6a4fea62c6d1e.jpg",
-          "likes": 450,
-          "downloads": 223992,
-          "views": 159967,
+          "likes": 451,
+          "downloads": 224049,
+          "views": 159994,
           "publishedAt": 1734969593,
           "updatedAt": 1798056077,
           "url": "https://gamebanana.com/mods/564105",
@@ -155,9 +155,9 @@
           "description": "V.S. Whitty X-PANSION is a community-made expansion and remaster of the original V.S. Whitty, directed by Sodium2Salty and endorsed by MickMalware (formally NateAnim8) as a homage to 5+ years of V.S. Whitty's history. The demo includes the original Bonus Week optimized for the latest version of Friday Night Funkin', new ERECT remixes, and the Bonus WeekEND, a new level in Story mode featuring Pico-Mixes of the original Whitty songs. Despite support from developers of the original V.S. Whitty Mod, X-PANSION is not directly associated with it. However, the goal is to maintain ongoing support for V.S. Whitty as more Friday Night Funkin' updates are released. Thank you for playing the demo.Socials:Youtube: https://www.youtube.com/@VSWhittyXpansionTwitter/X: https://x.com/WhittyBonusTeamTikTok: https://www.tiktok.com/@v.s..whitty.xpans?_r=1\u0026_t=ZP-9C2MS6GShKfSoundtrack:https://soundcloud.com/whitty-sound-teamTHIS MOD IS MADE FOR 0.8.6-8! IT WILL NOT WORK ON PREVIEW BUILDSA patch update is in the works to fix scenes and add support for the latest Preview #5 / upcoming Week 8.TO RUN THE SIIVA DEMO YOU MUST ALSO HAVE X-PANSION INSTALLED!",
           "author": "sodium2salty",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2039cc2508c.jpg",
-          "likes": 387,
-          "downloads": 194274,
-          "views": 41222,
+          "likes": 388,
+          "downloads": 196681,
+          "views": 41518,
           "publishedAt": 1797390606,
           "updatedAt": 1798095444,
           "url": "https://gamebanana.com/mods/756858",
@@ -178,8 +178,8 @@
           "author": "vincethestick",
           "image": "https://images.gamebanana.com/img/ss/mods/6671a44b08a8e.jpg",
           "likes": 156,
-          "downloads": 102364,
-          "views": 102474,
+          "downloads": 102406,
+          "views": 102498,
           "publishedAt": 1715209034,
           "updatedAt": 1798183454,
           "url": "https://gamebanana.com/mods/512420",
@@ -200,8 +200,8 @@
           "author": "zoomfastasabullet",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2f249990593.jpg",
           "likes": 127,
-          "downloads": 219634,
-          "views": 97003,
+          "downloads": 219818,
+          "views": 97057,
           "publishedAt": 1753454705,
           "updatedAt": 1798252806,
           "url": "https://gamebanana.com/mods/609272",
@@ -222,8 +222,8 @@
           "author": "Mikassette",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2c864f7af6e.jpg",
           "likes": 100,
-          "downloads": 57985,
-          "views": 49612,
+          "downloads": 58022,
+          "views": 49644,
           "publishedAt": 1772483249,
           "updatedAt": 1798080314,
           "url": "https://gamebanana.com/mods/657203",
@@ -249,12 +249,34 @@
           "description": "Enjoy this mod that attempts to recapture the charm and character old FNF mods had back in the day! Face off against Marc Cea (pronounced Mark Sea...) In a 3 song week! there's also bonus goodies so please stay tuned!!TO ACCESS COLLAB CONTENT PLEASE DOWNLOAD THE MODS THEY ARE FROM (FUNKIN' REMNANTS, VS. ALLEGRO RE-QUANTISED, VS. VAMP)USE V-SLICE VERSION 8.6!!!!",
           "author": "Marc Cea",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2e6709f0258.jpg",
-          "likes": 96,
-          "downloads": 4949,
-          "views": 13964,
+          "likes": 97,
+          "downloads": 4956,
+          "views": 13996,
           "publishedAt": 1757577470,
           "updatedAt": 1798221174,
           "url": "https://gamebanana.com/mods/619386",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 636129,
+          "title": "Hatsune miku - Project funkin' V-Slice",
+          "description": "A complete native V-Slice port of Hatsune Miku: Project Funkin' (plus Rabbit Hole) for Friday Night Funkin' Base Game, rebuilt from the ground up for PC and Mobile (Android \u0026amp; iOS).Requires FNF v0.9 Feature Preview #5 (PC \u0026amp; Mobile ASTC) or FNF v0.8.6 / v0.8.8 (Mobile ASTC — under Alternate File Sources).Included Songs (3 Total — Story Mode \u0026amp; Freeplay):- Future Sound (by Saruky) — Full concert stage \u0026amp; animated mid-song events- Fantasy Girl 01 (by Vtroy) — Full intro \u0026amp; ending video cutscenes (with skip support), mid-song stage \u0026amp; character switches (Rolling Girl, Triple Baka with Neru \u0026amp; Teto, The World Is Mine), and screen/blend shaders- Rabbit Hole (by lightning06) — Custom stage, Bloom shader, custom BF \u0026amp; Miku sprites + Game Over, dedicated camera controller, and Ghost Note trailsFeatures:- Unified build (no more separate \"Sin Menu\" download!): toggle the custom menu anytime under Options -\u0026gt; Hatsune Miku- Optional Hatsune Miku Custom Menu (OFF by default): custom Title Screen, Main Menu, Credits, and themed Options UI- Dedicated Options -\u0026gt; Hatsune Miku settings: Custom Menu, Miku Shaders, Rabbit Hole Bloom, and Hide Pause Button (Mobile)- Custom Hatsune Miku note style, custom score HUD, Story Mode weeks, Freeplay albums \u0026amp; character renders- Mobile ASTC texture optimization and full asset preloading to prevent crashes and missing backgrounds on Android \u0026amp; iOS",
+          "author": "Scooby2372",
+          "image": "https://images.gamebanana.com/img/ss/mods/6927e41c9fddd.jpg",
+          "likes": 85,
+          "downloads": 166689,
+          "views": 62458,
+          "publishedAt": 1764222800,
+          "updatedAt": 1798316271,
+          "url": "https://gamebanana.com/mods/636129",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -272,11 +294,33 @@
           "author": "JayJoice",
           "image": "https://images.gamebanana.com/img/ss/mods/68ee0c821ef4e.jpg",
           "likes": 75,
-          "downloads": 230800,
-          "views": 79818,
+          "downloads": 230907,
+          "views": 79859,
           "publishedAt": 1760431317,
           "updatedAt": 1798279070,
           "url": "https://gamebanana.com/mods/626911",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 709738,
+          "title": "Iron Mario's Playable GF (RESKIN MOD)",
+          "description": "Have you ever wanted Girlfriend to be a playable character? Well, now you can play as her!Introducing Iron Mario's Playable GF! A reskin mod where GF now takes BF's spot.This mod includes:A set of spritesA custom chromatic scaleBase game/V-Slice, Psych Engine, and mobile support(And more!)IMPORTANT NOTE If you want to use Iron Mario's Playable GF for covers/BETADCIUs, please make sure to credit me and send the mod's site link. Do NOT re-upload this mod to any other site, make un-official ports, or add it to a mod you're working on, even if you ask for permission. The FLAs are for viewing only. Do NOT edit the sprites nor re-upload the FLAs anywhere else.",
+          "author": "IronMario15",
+          "image": "https://images.gamebanana.com/img/ss/mods/6a8e02f083805.jpg",
+          "likes": 66,
+          "downloads": 4876,
+          "views": 9733,
+          "publishedAt": 1787695200,
+          "updatedAt": 1798308598,
+          "url": "https://gamebanana.com/mods/709738",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -294,55 +338,11 @@
           "author": "stryk!",
           "image": "https://images.gamebanana.com/img/ss/mods/6a95ad5136ad1.jpg",
           "likes": 48,
-          "downloads": 2051,
-          "views": 6392,
+          "downloads": 2063,
+          "views": 6405,
           "publishedAt": 1780062525,
           "updatedAt": 1798112819,
           "url": "https://gamebanana.com/mods/681398",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 662131,
-          "title": "WHITTY X-PANSION|ᕈᖾɩꙆꙆყᖇᥱ-ᖴɾᥱ⳽ᖾᥱᑯ (SEMI OFFICIAL)",
-          "description": "ᕈᖾɩꙆꙆყᖇᥱ-ᖴɾᥱ⳽ᖾᥱᑯᙅɾᥱω Presents... A Darnell Mix ProductionDarnell Is A Brand new lovable character in this mod and re-updated from Philly Fiest.Check out bfs new week and picos freeplay (for pico you need to have this and fred mixes installed)Backstory: Darnell wanted to find a girlfriend. he went to the back alley to smoke and then found this girl Anatasia. he saw anatasia and saw that she smokes too and he decided he found his girl and he went to ask Anatasia for her number and said yes. so they started dating and Anatasia wanted to sing but her throat was not good at singing because of smoking so she asked Darnell if he could sing and he approves because he does not smoke that much. So he went to go challenge all the guys who was singing against bf. (even his old friend pico) and won so much money that 4 new strangers wanted to sing against darnell tooRequirements: Hazier River V-Slice: For Nerves Darnell Mix.Vs Whitty V-Slice Port By Dipazio: For Overhead Darnell Mix.The Other 2: They Are Built In This ModLast One Thats Built In And Special For A Special Somebody And This Is A Very Late B-day Gift: Go Against The Funny Furry Streamer Barley The Burr. (Coming out shortly after the first release)",
-          "author": "LeoLozano11",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b2f2754e27e1.jpg",
-          "likes": 45,
-          "downloads": 8675,
-          "views": 16910,
-          "publishedAt": 1774065110,
-          "updatedAt": 1798255670,
-          "url": "https://gamebanana.com/mods/662131",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 763544,
-          "title": "FNF: Christmas Special - VS. Santa",
-          "description": "Santa's here to spread the Christmas cheer!Boyfriend and Girlfriend take a quick visit to the North Pole for the holidays.Sing with Santa in this special 1shot mod built specially for the Christmas Season!1Shot Week avaliable for Boyfriend's Story Mode!Mod is built whitin AND for the newest preview build (Preview #5) and V-Slice 0.8.6-8, which you can download in the FNF Dev Blog and Itch.io respectively. Any version specific errors are beyond my control. Sorry!This mod was also made in only 5 Days! If anything strikes you as odd, it's likely due to a crunch of time.phantom arcade you naughty naughty boy",
-          "author": "DaOrangeBoi",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b2ee48bc5de8.jpg",
-          "likes": 40,
-          "downloads": 1410,
-          "views": 1984,
-          "publishedAt": 1798236889,
-          "updatedAt": 1798270437,
-          "url": "https://gamebanana.com/mods/763544",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -366,11 +366,77 @@
           "author": "st4rcannon",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6ae5c56741590.jpg",
           "likes": 254,
-          "downloads": 61632,
-          "views": 27257,
+          "downloads": 61882,
+          "views": 27338,
           "publishedAt": 1793431756,
           "updatedAt": 1797732400,
           "url": "https://gamebanana.com/mods/734431",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 662131,
+          "title": "WHITTY X-PANSION|ᕈᖾɩꙆꙆყᖇᥱ-ᖴɾᥱ⳽ᖾᥱᑯ (SEMI OFFICIAL)",
+          "description": "ᕈᖾɩꙆꙆყᖇᥱ-ᖴɾᥱ⳽ᖾᥱᑯᙅɾᥱω Presents... A Darnell Mix ProductionDarnell Is A Brand new lovable character in this mod and re-updated from Philly Fiest.Check out bfs new week and picos freeplay (for pico you need to have this and fred mixes installed)Backstory: Darnell wanted to find a girlfriend. he went to the back alley to smoke and then found this girl Anatasia. he saw anatasia and saw that she smokes too and he decided he found his girl and he went to ask Anatasia for her number and said yes. so they started dating and Anatasia wanted to sing but her throat was not good at singing because of smoking so she asked Darnell if he could sing and he approves because he does not smoke that much. So he went to go challenge all the guys who was singing against bf. (even his old friend pico) and won so much money that 4 new strangers wanted to sing against darnell tooRequirements: Hazier River V-Slice: For Nerves Darnell Mix.Vs Whitty V-Slice Port By Dipazio: For Overhead Darnell Mix.The Other 2: They Are Built In This ModLast One Thats Built In And Special For A Special Somebody And This Is A Very Late B-day Gift: Go Against The Funny Furry Streamer Barley The Burr. (Coming out shortly after the first release)",
+          "author": "LeoLozano11",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b2f2754e27e1.jpg",
+          "likes": 45,
+          "downloads": 8705,
+          "views": 16953,
+          "publishedAt": 1774065110,
+          "updatedAt": 1798255670,
+          "url": "https://gamebanana.com/mods/662131",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 763544,
+          "title": "FNF: Christmas Special - VS. Santa",
+          "description": "Santa's here to spread the Christmas cheer!Boyfriend and Girlfriend take a quick visit to the North Pole for the holidays.Sing with Santa in this special 1shot mod built specially for the Christmas Season!1Shot Week avaliable for Boyfriend's Story Mode!Mod is built whitin AND for the newest preview build (Preview #5) and V-Slice 0.8.6-8, which you can download in the FNF Dev Blog and Itch.io respectively. Any version specific errors are beyond my control. Sorry!This mod was also made in only 5 Days! If anything strikes you as odd, it's likely due to a crunch of time.phantom arcade you naughty naughty boy",
+          "author": "DaOrangeBoi",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b2ee48bc5de8.jpg",
+          "likes": 40,
+          "downloads": 1457,
+          "views": 2053,
+          "publishedAt": 1798236889,
+          "updatedAt": 1798270437,
+          "url": "https://gamebanana.com/mods/763544",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 641651,
+          "title": "BOYFRIEND REMASTER SKIN [V-SLICE/MOBILE PORT]",
+          "description": "REGULAR BF AND CHRISTMAS BF SPRITES ARE NOT MADE BY MEOriginal Mod: https://gamebanana.com/mods/566093I made the dark variant, the icons, and the mod menu sprites.All scripts were taken from the base game and modified by me.",
+          "author": "diskdrive_",
+          "image": "https://images.gamebanana.com/img/ss/mods/69d872dd19ba8.jpg",
+          "likes": 36,
+          "downloads": 46666,
+          "views": 40463,
+          "publishedAt": 1766617241,
+          "updatedAt": 1798220315,
+          "url": "https://gamebanana.com/mods/641651",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -388,77 +454,11 @@
           "author": "JunttiPoika",
           "image": "https://images.gamebanana.com/img/ss/mods/68aeb76e9cdc6.jpg",
           "likes": 36,
-          "downloads": 22685,
-          "views": 26315,
+          "downloads": 22700,
+          "views": 26351,
           "publishedAt": 1756281328,
           "updatedAt": 1798246670,
           "url": "https://gamebanana.com/mods/616445",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 641651,
-          "title": "BOYFRIEND REMASTER SKIN [V-SLICE/MOBILE PORT]",
-          "description": "REGULAR BF AND CHRISTMAS BF SPRITES ARE NOT MADE BY MEOriginal Mod: https://gamebanana.com/mods/566093I made the dark variant, the icons, and the mod menu sprites.All scripts were taken from the base game and modified by me.",
-          "author": "diskdrive_",
-          "image": "https://images.gamebanana.com/img/ss/mods/69d872dd19ba8.jpg",
-          "likes": 35,
-          "downloads": 46585,
-          "views": 40419,
-          "publishedAt": 1766617241,
-          "updatedAt": 1798220315,
-          "url": "https://gamebanana.com/mods/641651",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 614314,
-          "title": "[THE BALD BUNDLE™] NANNY UPDATE",
-          "description": "DISCLAIMERTHIS MOD CONTAINS FLASHING LIGHTS AND COLORS WHICH MAY BE HARMFUL TO THOSE PRONE TO EPILEPSYPLAY AT YOUR OWN RISKSHOW ME WHATCHU GOT NOW BABYBaldrekNG Proudly Presents: [THE BALD BUNDLE™]A collection of original character levels made by yours truly, with a little help from many collaborators across the V-Slice modding communityDuring a nighttime date at the local abandoned laundromatt, breaking apart washing machines to loot them of all their quarters, Boyfriend and Girlfriend find themselves face-to-face with Nanny, the Dearest family's housekeeper-- whose been sent on an assignment to kill BF!! Because what else would she be doing there lolFreshly recovered from his bout with Nanny, Boyfriend accompanies Girlfriend on an all-expenses paid vacation to Pennsylvania... but little did he know, the couple would find themselves in the clutches of the Vampire Queen Morgan and her human boyfriend Vlad! Thankfully, turns out that they're good friends with GF, so Boyfriend should be safe. Just so long as Morgan doesn't get too thirsty...This mod has been in development for a whole year now, and will likely be worked on for quite a few more, so I hope you all enjoy everything this silly little modpack has to offer. Cheers!!",
-          "author": "Baldrek",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a8361d9e53f0.jpg",
-          "likes": 33,
-          "downloads": 5538,
-          "views": 12446,
-          "publishedAt": 1755406609,
-          "updatedAt": 1798268199,
-          "url": "https://gamebanana.com/mods/614314",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 697539,
-          "title": "Barrenside Streets",
-          "description": "Boyfriend and Girlfriend find themselves walking home late at night and pass through the seemingly quiet town of Barrenside. Along the way, they are suddenly greeted by the town's resident budding superhero, Threshold!This is a mod based on an old webcomic I made some odd number of years ago, which in retrospect is pretty rough but I think I've gotten a bit better since then, so I forgive me.Anyway, inside this modpack you will find:- A 4-song Story Mode with comic introductions between each song- 2 bonus Freeplay songs (aka an excuse to use characters I couldn't fit in the main story)Something to Mention:-The desktop and mobile modpacks includes a shader I thought was neat which is enabled by default, but in case you don't like it or it causes issues you can go into Options\u003ePreferences and uncheck the box labeled 'NTSC'.I will try to address any issues that crop up, but unfortunately I am busy eating the Big Mama pizza.",
-          "author": "vincethestick",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a658e64ae160.jpg",
-          "likes": 25,
-          "downloads": 6841,
-          "views": 8301,
-          "publishedAt": 1785041182,
-          "updatedAt": 1798184799,
-          "url": "https://gamebanana.com/mods/697539",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -481,9 +481,9 @@
           "description": "Tricky Mod is back and swinging hard!! Enjoy this visually recreated from the ground up take on Vs. Tricky. The mod includes full recreations of all 4 phases including some goodies for those who poke around the freeplay!INFO: This mod is made years later and going for entirely different things! please go in with a fresh mindset for the best enjoyment.THIS IS A BASE GAME (V-SLICE MOD) FOLDER WORKING ON VERSION 0.8.6!! PLEASE MAKE SURE YOU HAVE THE CORRECT VERSION OF THE GAME.\u0026nbsp;the original mod page will be left up and accessible for anyone who wishes to play the original mod: hereLast thing to mention, the CLOWN cut scene after Madness is a placeholder and will be replaced when the proper cuts scene gets finished. Animation takes time!!",
           "author": "Marc Cea",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6a9c598136c9d.jpg",
-          "likes": 418,
-          "downloads": 280923,
-          "views": 61307,
+          "likes": 419,
+          "downloads": 281315,
+          "views": 61388,
           "publishedAt": 1790064071,
           "updatedAt": 1790066010,
           "url": "https://gamebanana.com/mods/714051",
@@ -504,8 +504,8 @@
           "author": "-SwayTheDev-",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6a9da4bfdee9f.jpg",
           "likes": 241,
-          "downloads": 44675,
-          "views": 28564,
+          "downloads": 44742,
+          "views": 28598,
           "publishedAt": 1788129483,
           "updatedAt": 1793650516,
           "url": "https://gamebanana.com/mods/711896",
@@ -520,61 +520,61 @@
           }
         },
         {
-          "id": 762630,
-          "title": "The Gingy Christmas Mod!!",
-          "description": "'Twas the night before Christmas,\u0026nbsp;all going to plan...so Boyfriend and Girlfriend,\u0026nbsp;made a gingerbread man!What could go wrong?The Gingy Christmas Mod is TPM's second mini-mod, made in about 12 hours to celebrate the holiday season!Enjoy one crazy song against Gingy! an evil gingerbread man brought to life by Daddy Dearest.Do you have enough festive spirit to outsing this overactive cookie?\u0026nbsp;This mod was built for release Funkin' 0.8.6 but has been tested and verified working for Development Preview #4",
-          "author": "TPM Studios",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b2d02eb6a872.jpg",
+          "id": 614314,
+          "title": "[THE BALD BUNDLE™] NANNY UPDATE",
+          "description": "DISCLAIMERTHIS MOD CONTAINS FLASHING LIGHTS AND COLORS WHICH MAY BE HARMFUL TO THOSE PRONE TO EPILEPSYPLAY AT YOUR OWN RISKSHOW ME WHATCHU GOT NOW BABYBaldrekNG Proudly Presents: [THE BALD BUNDLE™]A collection of original character levels made by yours truly, with a little help from many collaborators across the V-Slice modding communityDuring a nighttime date at the local abandoned laundromatt, breaking apart washing machines to loot them of all their quarters, Boyfriend and Girlfriend find themselves face-to-face with Nanny, the Dearest family's housekeeper-- whose been sent on an assignment to kill BF!! Because what else would she be doing there lolFreshly recovered from his bout with Nanny, Boyfriend accompanies Girlfriend on an all-expenses paid vacation to Pennsylvania... but little did he know, the couple would find themselves in the clutches of the Vampire Queen Morgan and her human boyfriend Vlad! Thankfully, turns out that they're good friends with GF, so Boyfriend should be safe. Just so long as Morgan doesn't get too thirsty...This mod has been in development for a whole year now, and will likely be worked on for quite a few more, so I hope you all enjoy everything this silly little modpack has to offer. Cheers!!",
+          "author": "Baldrek",
+          "image": "https://images.gamebanana.com/img/ss/mods/6a8361d9e53f0.jpg",
+          "likes": 33,
+          "downloads": 5539,
+          "views": 12460,
+          "publishedAt": 1755406609,
+          "updatedAt": 1798268199,
+          "url": "https://gamebanana.com/mods/614314",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 697844,
+          "title": "Vs Fnaf 2 V-Slice Port",
+          "description": "VS. FNAF 2 — Unofficial V-Slice Port V1.2.0Original Mod Authors: Pouria_SFMs \u0026 The Funky Modders---# OVERVIEWThis publication serves as an unofficial, fan-made port of the VS. FNAF 2 mod, ported to FNF V-Slice v0.8.6 and Preview #5 The primary goal of this project is to bring the original gameplay mechanics, aesthetic, and assets into a modern, optimized framework.---# LEGAL DISCLAIMER \u0026 COPYRIGHT NOTICEAsset Ownership: I do NOT claim ownership of any original assets, music, character designs, or art used in this project. All rights belong strictly to Pouria_SFMs and The Funky Modders.Intent: This project is non-commercial and strictly educational/community-driven.Takedown Policy: If any original team member requests the removal of this page or file, the upload will be taken down immediately without dispute.---# INCLUDED CONTENTThis initial beta build includes the core assets ready for testing:* Story Mode: Week T (Toy Animatronics), Week W (Withered Animatronics) and Finale Week complete.* Freeplay: Tracks — \"Freddy-FartBear\",\"Welcome\", \"Shadows\", \"Enigma\", \"Flashing-Lights\", \"Gamer-Fazbear\", \"Nightshift\", \"Challeng-Fredd\" and \"helium\".* Nightmare Song: Hop To It Remix* Custom User Interface:TitleState (Custom Title Screen)MainMenuState (Custom Main Menu)PauseSubState (Custom Pause Menu)---# CRITICAL INCOMPATIBILITY WARNINGDO NOT keep or load this mod alongside the \"VS. FNAF 1 Port\" within the same FNF installation.Reason: Both ports share identical internal character identifiers (JSON IDs). Because the engine loads global mod assets on boot, keeping both mods active simultaneously will cause sprite offset corruption and misaligned camera behaviors.Solution: Remove or disable the VS. FNAF 1 directory from your mods folder prior to launching VS. FNAF 2.---# BUG REPORTING* Platform Testing: Verified for Windows and Android. Performance on other platforms (macOS / Linux / Web) is currently unverified.If you encounter any bugs not listed above, please submit a detailed report in the comments section.---# CREDITS \u0026 ACKNOWLEDGMENTSOriginal Mod Development (The Funky Modders):* Pouria_SFMs — Lead Animator, Coder \u0026 Project Owner* penove — Music Composer* Thunderrino92 — Music Composer* c00t doggo — Charting* Beph — Icon ArtistPorting \u0026 Engine Integration:* Flamygamer235 — V-Slice Haxe Scripting, Asset Porting \u0026 Mobile Optimization",
+          "author": "Flamygamer235",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b30124a7ed62.jpg",
+          "likes": 32,
+          "downloads": 25147,
+          "views": 17390,
+          "publishedAt": 1785111436,
+          "updatedAt": 1798315283,
+          "url": "https://gamebanana.com/mods/697844",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 697539,
+          "title": "Barrenside Streets",
+          "description": "Boyfriend and Girlfriend find themselves walking home late at night and pass through the seemingly quiet town of Barrenside. Along the way, they are suddenly greeted by the town's resident budding superhero, Threshold!This is a mod based on an old webcomic I made some odd number of years ago, which in retrospect is pretty rough but I think I've gotten a bit better since then, so I forgive me.Anyway, inside this modpack you will find:- A 4-song Story Mode with comic introductions between each song- 2 bonus Freeplay songs (aka an excuse to use characters I couldn't fit in the main story)Something to Mention:-The desktop and mobile modpacks includes a shader I thought was neat which is enabled by default, but in case you don't like it or it causes issues you can go into Options\u003ePreferences and uncheck the box labeled 'NTSC'.I will try to address any issues that crop up, but unfortunately I am busy eating the Big Mama pizza.",
+          "author": "vincethestick",
+          "image": "https://images.gamebanana.com/img/ss/mods/6a658e64ae160.jpg",
           "likes": 25,
-          "downloads": 818,
-          "views": 1094,
-          "publishedAt": 1798113301,
-          "updatedAt": 1798114710,
-          "url": "https://gamebanana.com/mods/762630",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 734302,
-          "title": "Adaptive Graphics! V-slice",
-          "description": "Adaptive Graphics is a graphics customization mod that allows players to adjust their visual experience according to their preferences and device capabilities.Features:Low GraphicsMedium GraphicsHigh GraphicsUltra GraphicsCustom graphics configurationFlexible visual settingsWhether you prefer better performance or enhanced visuals, Adaptive Graphics gives you the freedom to customize your experience.Your Device, Your Graphics, Your Choice.Official AREC Studio AccountsYouTube: https://www.youtube.com/@AREC.Studio⁠TikTok: https://www.tiktok.com/@arec.studio⁠Developed by AREC Studio and Los Leveniu.",
-          "author": "AREC Studio",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b194365d103b.jpg",
-          "likes": 24,
-          "downloads": 4471,
-          "views": 6458,
-          "publishedAt": 1793409592,
-          "updatedAt": 1798167941,
-          "url": "https://gamebanana.com/mods/734302",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 719380,
-          "title": "FNF D-Sides V-Slice Port DEMO!",
-          "description": "Ladies and gentleman, I present to you... A V-SLICE PORT OF FNF D-SIDES!!!!This mod features: 1. Almost all songs and weeks (36/43)!!!2. The menu and Freeplay stuff!!! (for an actual menu, go to the dependency)3. Free Robux!!!Warning Does not actually contain free robux (duh)",
-          "author": "chenzz09",
-          "image": "https://images.gamebanana.com/img/ss/mods/6ab0dffe25845.jpg",
-          "likes": 23,
-          "downloads": 17613,
-          "views": 15998,
-          "publishedAt": 1789976905,
-          "updatedAt": 1798096376,
-          "url": "https://gamebanana.com/mods/719380",
+          "downloads": 6866,
+          "views": 8320,
+          "publishedAt": 1785041182,
+          "updatedAt": 1798184799,
+          "url": "https://gamebanana.com/mods/697539",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -598,8 +598,8 @@
           "author": "DingusCola",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_697e98f2a2968.jpg",
           "likes": 608,
-          "downloads": 250715,
-          "views": 99845,
+          "downloads": 250987,
+          "views": 99898,
           "publishedAt": 1769918333,
           "updatedAt": 1772032782,
           "url": "https://gamebanana.com/mods/650004",
@@ -620,8 +620,8 @@
           "author": "SPG64",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6990ace8782ff.jpg",
           "likes": 442,
-          "downloads": 170942,
-          "views": 93704,
+          "downloads": 171119,
+          "views": 93756,
           "publishedAt": 1771103120,
           "updatedAt": 1795750744,
           "url": "https://gamebanana.com/mods/653229",
@@ -636,61 +636,61 @@
           }
         },
         {
-          "id": 741244,
-          "title": "Kirby Star Allies Transition/Loading Screen VSlice",
-          "description": "Bring the cool looking Kirby Star Allies loading screen to your game with this scripted recreation, this transition will play whenever u enter a song through the freeplay with this mod enabled.You must have FNF Preview 5 build to be able to use this. You can find it in the Preview 5 Blog.",
-          "author": "Remagets",
-          "image": "https://images.gamebanana.com/img/ss/mods/6afa1ecee083f.jpg",
+          "id": 762630,
+          "title": "The Gingy Christmas Mod!!",
+          "description": "'Twas the night before Christmas,\u0026nbsp;all going to plan...so Boyfriend and Girlfriend,\u0026nbsp;made a gingerbread man!What could go wrong?The Gingy Christmas Mod is TPM's second mini-mod, made in about 12 hours to celebrate the holiday season!Enjoy one crazy song against Gingy! an evil gingerbread man brought to life by Daddy Dearest.Do you have enough festive spirit to outsing this overactive cookie?\u0026nbsp;This mod was built for release Funkin' 0.8.6 but has been tested and verified working for Development Preview #4",
+          "author": "TPM Studios",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b2d02eb6a872.jpg",
+          "likes": 25,
+          "downloads": 827,
+          "views": 1102,
+          "publishedAt": 1798113301,
+          "updatedAt": 1798114710,
+          "url": "https://gamebanana.com/mods/762630",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 734302,
+          "title": "Adaptive Graphics! V-slice",
+          "description": "Adaptive Graphics is a graphics customization mod that allows players to adjust their visual experience according to their preferences and device capabilities.Features:Low GraphicsMedium GraphicsHigh GraphicsUltra GraphicsCustom graphics configurationFlexible visual settingsWhether you prefer better performance or enhanced visuals, Adaptive Graphics gives you the freedom to customize your experience.Your Device, Your Graphics, Your Choice.Official AREC Studio AccountsYouTube: https://www.youtube.com/@AREC.Studio⁠TikTok: https://www.tiktok.com/@arec.studio⁠Developed by AREC Studio and Los Leveniu.",
+          "author": "AREC Studio",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b194365d103b.jpg",
+          "likes": 24,
+          "downloads": 4483,
+          "views": 6478,
+          "publishedAt": 1793409592,
+          "updatedAt": 1798167941,
+          "url": "https://gamebanana.com/mods/734302",
+          "engine": {
+            "id": "vslice",
+            "name": "Base Game",
+            "icon": "vslice.png"
+          },
+          "category": {
+            "id": 29202,
+            "name": "Base Game Mod Folders"
+          }
+        },
+        {
+          "id": 719380,
+          "title": "FNF D-Sides V-Slice Port DEMO!",
+          "description": "Ladies and gentleman, I present to you... A V-SLICE PORT OF FNF D-SIDES!!!!This mod features: 1. Almost all songs and weeks (36/43)!!!2. The menu and Freeplay stuff!!! (for an actual menu, go to the dependency)3. Free Robux!!!Warning Does not actually contain free robux (duh)",
+          "author": "chenzz09",
+          "image": "https://images.gamebanana.com/img/ss/mods/6ab0dffe25845.jpg",
           "likes": 23,
-          "downloads": 553,
-          "views": 1283,
-          "publishedAt": 1794776944,
-          "updatedAt": 1798207481,
-          "url": "https://gamebanana.com/mods/741244",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 669044,
-          "title": "Vs Doraemon (Demo) CANCELLED",
-          "description": "Welcome to Doraemon's world! Doraemon will be thrilled to see you!In this mode, you'll find yourself in a beautiful setting that will uplift your spirits as you engage in an epic rap battle with Doraemon!You can play this mode on both your phone and computer! It's so much fun to have Doraemon with you. [PLAYABLE MIXES SOON!]Easter Egg!Pause on the mid-song and see what you got in there!",
-          "author": "Xonetai",
-          "image": "https://images.gamebanana.com/img/ss/mods/69dbf8c0ce314.jpg",
-          "likes": 21,
-          "downloads": 1736,
-          "views": 4779,
-          "publishedAt": 1776024011,
-          "updatedAt": 1798368534,
-          "url": "https://gamebanana.com/mods/669044",
-          "engine": {
-            "id": "vslice",
-            "name": "Base Game",
-            "icon": "vslice.png"
-          },
-          "category": {
-            "id": 29202,
-            "name": "Base Game Mod Folders"
-          }
-        },
-        {
-          "id": 647031,
-          "title": "MADNESS Incident: 0201A: V-Slice Port",
-          "description": "All credits go to original mod creators.Works on android. iOS compatibility is unknown.",
-          "author": "JunttiPoika",
-          "image": "https://images.gamebanana.com/img/ss/mods/697e7f5c618f7.jpg",
-          "likes": 18,
-          "downloads": 17728,
-          "views": 21226,
-          "publishedAt": 1768759878,
-          "updatedAt": 1798246359,
-          "url": "https://gamebanana.com/mods/647031",
+          "downloads": 17614,
+          "views": 16029,
+          "publishedAt": 1789976905,
+          "updatedAt": 1798096376,
+          "url": "https://gamebanana.com/mods/719380",
           "engine": {
             "id": "vslice",
             "name": "Base Game",
@@ -714,8 +714,8 @@
           "author": "YingYang48",
           "image": "https://images.gamebanana.com/img/ss/mods/6ac78879a9175.jpg",
           "likes": 1515,
-          "downloads": 1535646,
-          "views": 3384411,
+          "downloads": 1535855,
+          "views": 3384459,
           "publishedAt": 1613001538,
           "updatedAt": 1794766807,
           "url": "https://gamebanana.com/mods/44225",
@@ -736,8 +736,8 @@
           "author": "JoaDash",
           "image": "https://images.gamebanana.com/img/ss/mods/67775d6828587.jpg",
           "likes": 1119,
-          "downloads": 2032802,
-          "views": 321973,
+          "downloads": 2034100,
+          "views": 322053,
           "publishedAt": 1738810121,
           "updatedAt": 1791706100,
           "url": "https://gamebanana.com/mods/566597",
@@ -758,8 +758,8 @@
           "author": "Denoohay",
           "image": "https://images.gamebanana.com/img/ss/mods/6a7e827a0e607.jpg",
           "likes": 776,
-          "downloads": 1354774,
-          "views": 276176,
+          "downloads": 1355302,
+          "views": 276222,
           "publishedAt": 1730328189,
           "updatedAt": 1786678298,
           "url": "https://gamebanana.com/mods/551727",
@@ -779,9 +779,9 @@
           "description": "You've heard the story before, Sky teleports Boyfriend into her void, GF comes along too I suppose.This is a FAN remake.\u0026nbsp;No we did NOT make this for clout, we just were having fun.Special thanks to Dawn, Alex, \u0026amp; bbpanzu for giving us permission to make this mod!Proof we are allowed to release the mod: QT REWIRED\u0026nbsp;MUST BE INSTALLED FOR BLISSFUL (SKY MIX) TO WORKALLEGRO REQUANTISED MUST BE INSTALLED FOR MODERATO (SKY MIX) TO WORK",
           "author": "st4rcannon",
           "image": "https://images.gamebanana.com/img/ss/mods/6955e8ea4021e.jpg",
-          "likes": 641,
-          "downloads": 1815018,
-          "views": 252098,
+          "likes": 642,
+          "downloads": 1816059,
+          "views": 252172,
           "publishedAt": 1750701603,
           "updatedAt": 1774746521,
           "url": "https://gamebanana.com/mods/602414",
@@ -802,8 +802,8 @@
           "author": "Dra9on5",
           "image": "https://images.gamebanana.com/img/ss/mods/69128623d3f36.jpg",
           "likes": 603,
-          "downloads": 599130,
-          "views": 142239,
+          "downloads": 599531,
+          "views": 142283,
           "publishedAt": 1763770731,
           "updatedAt": 1785891137,
           "url": "https://gamebanana.com/mods/632935",
