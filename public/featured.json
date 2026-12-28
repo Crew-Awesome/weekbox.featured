@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-27T20:39:50.292Z",
-  "revision": "2d8dad768ed91231",
+  "generatedAt": "2026-12-28T00:17:37.774Z",
+  "revision": "a6879bbee0be9964",
   "gameId": 8694,
   "categoryRoots": [
     28367,
@@ -22,11 +22,11 @@
           "description": "Oh no! Seems like… Luigi’s at it this time? Mario, you’ve gotta save the day!After the events of Super Mario World, Mario and Luigi decide to lay low for a bit. However, while all of this is unfolding, Bowser has conjured up a new plan to take over the Mushroom Kingdom, which could even jeopardize Mario and Luigi’s brotherhood!While Mario wasn’t looking, Bowser snatched Luigi, and took him to his castle, using dark magic to turn Luigi against Mario. However, while Luigi was being hypnotized, he accidentally fell into a pit of lava, scorching his entire body, and disfiguring him in the process. When the hypnosis had concluded, Luigi had developed a burning hatred for Mario, under the guise that Mario had stolen the spotlight for himself, and had left him in danger as a result.However, when Bowser tried to take matters into his own hands, Luigi had ulterior motives, and took control of the Koopa army, stealing the throne from Bowser! Bowser ran off in search of Mario, putting grudges aside to stop this madness, and save both kingdoms. When Mario found out about the situation, he was angered by all of the horrible actions Bowser had done to his own brother, still unsure of whether to trust Bowser. However, Mario wanted to save his brother, so he set grudges aside, and agreed to help, starting a long journey to save Luigi, and bring everything back to order!This mod is a simple one-shot based on the Super Mario World creepypasta, “I HATE YOU” by Slimebeast. This one-shot is also inspired by a cover of “TPM” from the mod, “BIKINI HORRORS”, which ironically enough, also takes inspiration off of the “I HATE YOU” creepypasta.This mod is for Psych Engine v1.0.4, and is intended as a modpack.Will Mario be able to save his dear brother? Find out in this one-shot mod!",
           "author": "Broken Record Kid",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6b31489e03cf7.jpg",
-          "likes": 4,
-          "downloads": 29,
-          "views": 35,
+          "likes": 9,
+          "downloads": 142,
+          "views": 152,
           "publishedAt": 1798392522,
-          "updatedAt": 1798392881,
+          "updatedAt": 1798405279,
           "url": "https://gamebanana.com/mods/764609",
           "engine": {
             "id": "psych",
@@ -39,25 +39,25 @@
           }
         },
         {
-          "id": 696957,
-          "title": "HYPNO'S LULLABY REBOOT [Demo]",
-          "description": "Boyfriend is missing late at night, and you, Girlfriend, are out looking for him. Mind laiden with panic, head swimming with thought\"Oh where could he be? perhaps our favourite spot?\"And as sun met horizon, the night fast encroaching...A sound from the distance, and slowly approaching.A call from the fog, a beckoning voice...Why don't you come closer, you don't have a choice.\"To hell with it\" you speak aloud, and advance.You put one foot forward, and enter my dance...So into the darkness, and into the black.Not knowing, or caring, if you'll ever come back.- - Available for Mac, Windows, and Linux!A demo for the official reboot of the Poképasta mod Hypno's Lullaby V2, FNF Lullaby was passed down to newer leadership, featuring legacy developers still in play. Its been a long time coming to ensure the game is brought back alive, birthed in a new light. I can't help but be proud of each and every single member that contributed and came along with us through the full journey. Enter the grand shop that is the Cabinet of Novelties, and aid the ever illustrious Collector in his journey to, well, collect magical artifacts. Your paycheck? Endless entertainment in the form of bootleg cartridges imbued with suffering essence. Become a Collectoree! For more information, visit cabinetofnovelties.com.For those who are struggling with the fangame's mechanics; the Collector offers his services localized in the shop's Console settings under Misc, titled \"Baby Mode.\"This fangame was made using Rubicon Engine, a Godot FNF Engine.- - For immediate advanced settings:Windows/LinuxCTRL + ALT + SMacCMD + Option + S",
-          "author": "BeefStarchJello",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a6a737351419.jpg",
-          "likes": 542,
-          "downloads": 250705,
-          "views": 81304,
-          "publishedAt": 1785363501,
-          "updatedAt": 1798322224,
-          "url": "https://gamebanana.com/mods/696957",
+          "id": 764703,
+          "title": "VS NENE",
+          "description": "Week 9 Got Leaked! And The New Opponent Is Nene!I'm just kidding, this was just a fan made thingNene being very unhappy after pico not killing BF and taking the money, she decided to take matters into her own hands, and lured BF into a alley while he was by himself so she could kill him and take the money herself.Face Off Against Nene! We wanted to do something maybe like weekend 1 in a way, it was gunna be way simpler but we kinda got carried away and did slightly more, but still a very simple mod we had fun making and giving one of our favorite FNF characters some love :3Started Development back in September! Nene Hits The Stage!",
+          "author": "RPG Visual/YouTube",
+          "image": "https://images.gamebanana.com/img/ss/mods/800-90_6b31713f284a3.jpg",
+          "likes": 9,
+          "downloads": 161,
+          "views": 141,
+          "publishedAt": 1798406405,
+          "updatedAt": 1798406405,
+          "url": "https://gamebanana.com/mods/764703",
           "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
+            "id": "codename",
+            "name": "Codename Engine",
+            "icon": "codename.png"
           },
           "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
+            "id": 34764,
+            "name": "Codename Engine Mod Folders"
           }
         },
         {
@@ -67,8 +67,8 @@
           "author": "YKoF_CALm",
           "image": "https://images.gamebanana.com/img/ss/mods/64f3cf9f4b71c.jpg",
           "likes": 43,
-          "downloads": 3450,
-          "views": 38790,
+          "downloads": 3463,
+          "views": 38804,
           "publishedAt": 1676731247,
           "updatedAt": 1798337741,
           "url": "https://gamebanana.com/mods/428255",
@@ -89,8 +89,8 @@
           "author": "Bluey3214",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2f44813b142.jpg",
           "likes": 34,
-          "downloads": 2629,
-          "views": 5536,
+          "downloads": 2680,
+          "views": 5567,
           "publishedAt": 1795214996,
           "updatedAt": 1798342893,
           "url": "https://gamebanana.com/mods/743397",
@@ -105,17 +105,17 @@
           }
         },
         {
-          "id": 728502,
-          "title": "[THE OLDEST CHRISTMAS] Blue Night Misery V1",
-          "description": "~Welcome to this mod, where creepypastas and parodies of the world's most famous rivals will be your opponents~\u0026nbsp;Story: \"You're a huge fan of the Warner Bros. franchise: Tom and Jerry. It was your favorite cartoon for a long time; you spent much of your childhood watching the wacky adventures of the cat and mouse. You owned most of the vhs tapes, dvds, and other formats that contained material from the series. One day, November 2 of 2020, you stumbled across a VHS tape you didn't remember buying. Apparently, it was a compilation with a lot of Tom and Jerry material, including official episodes, parodies, and more. Curious, you went up to your attic, turned on an old TV with a VHS input, and inserted the tape, ready to discover what it contained\".\u0026nbsp;Synopsis: When you come across a VHS tape, you end up stumbling upon a wealth of previously unseen content from the Tom \u0026amp; Jerry franchise including altered episodes, never-before-seen footage, and more but you have no idea that a dark secret lies hidden within that material, one that is soon to be revealed.\u0026nbsp;BNM: NIGHT'S REQUIEM CONTENT:\u0026nbsp;• 1 Week\u0026nbsp;• 11 Songs\u0026nbsp;• Custom HUD\u0026nbsp;• And more!\u0026nbsp;UPCOMING:\u0026nbsp;• Tom Wins Song\u0026nbsp;• Doppelganger Song\u0026nbsp;• Believer Song\u0026nbsp;• And more!\u0026nbsp;Enjoy the mod!!!",
-          "author": "DaCrazyB3n",
-          "image": "https://images.gamebanana.com/img/ss/mods/6ad29f0da84ed.jpg",
-          "likes": 25,
-          "downloads": 2271,
-          "views": 4081,
-          "publishedAt": 1792188414,
-          "updatedAt": 1798327125,
-          "url": "https://gamebanana.com/mods/728502",
+          "id": 748446,
+          "title": "FNF: SILLY BETA",
+          "description": "ATENÇÃO: NOVATOS STUDIOS E FUNKIN' CREW NÃO VÃO SER RESPONSABILIZADOS SE VOCÊ TER PROBLEMA DE EPILEPSIA OU VOCÊ SE IMPRESSIONA FÁCIL NESSA BAGAÇA (TRADUZINDO ESSE MOD NÃO É PRA CRIANÇA E NÃO É PRA QUALQUER UM)I found this in my file gallery—I have no idea what it is, but it was called “Silly Beta.” When I opened the game, it turned out to be a Friday Night Funkin' mod. I was shocked—it was the best thing I've ever seen—but I didn't find much in this mod. There's more content in this game that I'll release eventuallySilly Beta tem em torno de um objetivo, saber o quanto você é capaz. Reviva momentos de personagens conhecidos que você nunca viu, Viva novos desafios e Conheça rostos novos nessa experiência única como (quase) nenhum outro.Esse Mod é o Reboot do Mod com mesmo nome agora privado, a versão nova tem como agora trazer novas ideias e novas mecânicas que estão pra chegar em breveOFFICIAL SITE: https://sillybeta.straw.pageVocê também pode encontrar nosso site oficial a partir do link a cima da imagem",
+          "author": "Hog 456",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b20277399a66.jpg",
+          "likes": 18,
+          "downloads": 1868,
+          "views": 3448,
+          "publishedAt": 1797787188,
+          "updatedAt": 1798394531,
+          "url": "https://gamebanana.com/mods/748446",
           "engine": {
             "id": "executable",
             "name": "Executable",
@@ -133,6 +133,28 @@
       "label": "Best of This Week",
       "mods": [
         {
+          "id": 696957,
+          "title": "HYPNO'S LULLABY REBOOT [Demo]",
+          "description": "Boyfriend is missing late at night, and you, Girlfriend, are out looking for him. Mind laiden with panic, head swimming with thought\"Oh where could he be? perhaps our favourite spot?\"And as sun met horizon, the night fast encroaching...A sound from the distance, and slowly approaching.A call from the fog, a beckoning voice...Why don't you come closer, you don't have a choice.\"To hell with it\" you speak aloud, and advance.You put one foot forward, and enter my dance...So into the darkness, and into the black.Not knowing, or caring, if you'll ever come back.- - Available for Mac, Windows, and Linux!A demo for the official reboot of the Poképasta mod Hypno's Lullaby V2, FNF Lullaby was passed down to newer leadership, featuring legacy developers still in play. Its been a long time coming to ensure the game is brought back alive, birthed in a new light. I can't help but be proud of each and every single member that contributed and came along with us through the full journey. Enter the grand shop that is the Cabinet of Novelties, and aid the ever illustrious Collector in his journey to, well, collect magical artifacts. Your paycheck? Endless entertainment in the form of bootleg cartridges imbued with suffering essence. Become a Collectoree! For more information, visit cabinetofnovelties.com.For those who are struggling with the fangame's mechanics; the Collector offers his services localized in the shop's Console settings under Misc, titled \"Baby Mode.\"This fangame was made using Rubicon Engine, a Godot FNF Engine.- - For immediate advanced settings:Windows/LinuxCTRL + ALT + SMacCMD + Option + S",
+          "author": "BeefStarchJello",
+          "image": "https://images.gamebanana.com/img/ss/mods/6a6a737351419.jpg",
+          "likes": 542,
+          "downloads": 251175,
+          "views": 81461,
+          "publishedAt": 1785363501,
+          "updatedAt": 1798322224,
+          "url": "https://gamebanana.com/mods/696957",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
           "id": 320006,
           "title": "Friday Night Troubleshootin'",
           "description": "An update that's sure to steal your heart! For the THIRD time in a single week, Boyfriend downloads another virus in the form of a suspicious love letter. This time around, he's sent to the Upper Funktrix, where AI resides. Upon waking up, Boyfriend receives a warm welcome from this new character… But something’s not right, why the hell are they back in High School?! Familiar faces, new obstacles, and a dangerous threat all converge in Friday Night Troubleshootin's biggest update yet! --- NEW STUFF WE ADDED --- v2.5 Content (Encounter: Cosmo, The BIOS),New Week + Story,8+ New Playable Songs,Reworked Visuals and UI,BUG FIXES!!!!!,Accessibility Options (Photosensitivity Mode, Arrow Lane, Subtitles, etc.),And plenty of secrets to uncover!",
@@ -140,7 +162,7 @@
           "image": "https://images.gamebanana.com/img/ss/mods/6b2b1a57c89e1.jpg",
           "likes": 301,
           "downloads": 34526,
-          "views": 184660,
+          "views": 184673,
           "publishedAt": 1630955754,
           "updatedAt": 1797988815,
           "url": "https://gamebanana.com/mods/320006",
@@ -160,9 +182,9 @@
           "description": "“Hey there, little darling~ Let's have a drink together~”BF wanders into a mysterious tavern, where a demon girl awaits.Tonight, a fierce battle with souls on the line is about to unfold.So, raise your glass.The night in Hell has only just begun.Merry Christmas!On this holy night, I've prepared a special Christmas present for you all!Introducing the demo version of Goddess Reflux Funkin', a fan-made FNF mod based on Drunken Goddess Reflux (JP: Pukey Goddess Shot Trick)!Although this is a small mod featuring only one song, designed to give you a taste of its atmosphere, I hope it brings you an enjoyable and memorable experience. Even more exciting content is planned for the full release, so stay tuned!To help make this mod even better and create something that will stay in your memories, please feel free to share your feedback, ideas, and suggestions for improvement in the comments.And with that, here's to a wonderful Christmas 2026 for everyone. Cheers!Important Notice:This mod uses a large number of shaders. If your device struggles to run the mod smoothly, please disable shaders under Options \u003e Appearance \u003e Advanced.",
           "author": "Enoki_1997",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2d52049acb5.jpg",
-          "likes": 131,
-          "downloads": 13949,
-          "views": 6931,
+          "likes": 133,
+          "downloads": 14338,
+          "views": 7099,
           "publishedAt": 1798134016,
           "updatedAt": 1798182999,
           "url": "https://gamebanana.com/mods/762782",
@@ -183,8 +205,8 @@
           "author": "owoskitty",
           "image": "https://images.gamebanana.com/img/ss/mods/6b28f393ab23c.jpg",
           "likes": 120,
-          "downloads": 9023,
-          "views": 6213,
+          "downloads": 9112,
+          "views": 6281,
           "publishedAt": 1797865771,
           "updatedAt": 1798086865,
           "url": "https://gamebanana.com/mods/760808",
@@ -205,33 +227,11 @@
           "author": "The Big Boss 050",
           "image": "https://images.gamebanana.com/img/ss/mods/6a31ceca091c8.jpg",
           "likes": 118,
-          "downloads": 29400,
-          "views": 35870,
+          "downloads": 29445,
+          "views": 35885,
           "publishedAt": 1742496031,
           "updatedAt": 1798294609,
           "url": "https://gamebanana.com/mods/582726",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
-          }
-        },
-        {
-          "id": 615291,
-          "title": "[WINTER HORRORLAND] The Average OC Mod 2.5",
-          "description": "Less than a month since 2.0, Fah Mix arrives! Fah Mix will be a near yearly campaign of additions--with (likely)\u0026nbsp;a song every two weeks! So buckle down, because a lot of drawing paper is gonna be used.The Average OC Mod is designed to be a parody of common tropes, gimmicks, and cliché's within the FNF modding community.This mod includes:\u0026gt;Six full (?) original songs, featuring vastly different ideas and characters.\u0026gt;A Full catalogue of a basegame character mix, expanded with a new artstyle, mechanics, and music\u0026gt;A loosely driven, solely shown in pause menu story spanning every song.\u0026gt;Custom menus, featuring brand new music work and hand-drawn visuals.\u0026gt;100+ Achievements and unlockables\u0026gt; A whole shop, featuring 500+ lines of dialogue and many, many things to buy.\u0026gt; Fully playable purchasable minigames\u0026gt; 2D Subworld, featuring minigames and 100s of lines of dialogue\u0026gt;OCs, duh.https://gamebanana.com/tools/25367 The (Public) Vocal FLPs and Chromatics",
-          "author": "cravethyrave",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b2d59ec28526.jpg",
-          "likes": 89,
-          "downloads": 5008,
-          "views": 24443,
-          "publishedAt": 1755844445,
-          "updatedAt": 1798135225,
-          "url": "https://gamebanana.com/mods/615291",
           "engine": {
             "id": "executable",
             "name": "Executable",
@@ -254,9 +254,9 @@
           "description": "This mod aims to improve Friday Night Funkin' in various ways, most notably by increasing the frame rate that the game runs at. Here is a list of changes:Uncapped framerate.Note offsets.More accuracy info.Better Input System.New title screen assets.Many quality of life improvements.Dope-ass video intro.This mod also adds a new system for modding. For resources about FPS Plus modding, check out the Wiki and the examples mods.Get the source code here.",
           "author": "Rozebud",
           "image": "https://images.gamebanana.com/img/ss/mods/600534d77b2fd.jpg",
-          "likes": 761,
-          "downloads": 466327,
-          "views": 1119922,
+          "likes": 762,
+          "downloads": 466486,
+          "views": 1119970,
           "publishedAt": 1610954483,
           "updatedAt": 1797374847,
           "url": "https://gamebanana.com/mods/44201",
@@ -277,8 +277,8 @@
           "author": "Rozebud",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1e248105a4f.jpg",
           "likes": 183,
-          "downloads": 57210,
-          "views": 19395,
+          "downloads": 57712,
+          "views": 19490,
           "publishedAt": 1797139028,
           "updatedAt": 1797375181,
           "url": "https://gamebanana.com/mods/756186",
@@ -299,11 +299,33 @@
           "author": "BeefStarchJello",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1e822654d05.jpg",
           "likes": 148,
-          "downloads": 12319,
-          "views": 9860,
+          "downloads": 12365,
+          "views": 9924,
           "publishedAt": 1797173401,
           "updatedAt": 1797388819,
           "url": "https://gamebanana.com/mods/756401",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
+          "id": 615291,
+          "title": "[WINTER HORRORLAND] The Average OC Mod 2.5",
+          "description": "Less than a month since 2.0, Fah Mix arrives! Fah Mix will be a near yearly campaign of additions--with (likely)\u0026nbsp;a song every two weeks! So buckle down, because a lot of drawing paper is gonna be used.The Average OC Mod is designed to be a parody of common tropes, gimmicks, and cliché's within the FNF modding community.This mod includes:\u0026gt;Six full (?) original songs, featuring vastly different ideas and characters.\u0026gt;A Full catalogue of a basegame character mix, expanded with a new artstyle, mechanics, and music\u0026gt;A loosely driven, solely shown in pause menu story spanning every song.\u0026gt;Custom menus, featuring brand new music work and hand-drawn visuals.\u0026gt;100+ Achievements and unlockables\u0026gt; A whole shop, featuring 500+ lines of dialogue and many, many things to buy.\u0026gt; Fully playable purchasable minigames\u0026gt; 2D Subworld, featuring minigames and 100s of lines of dialogue\u0026gt;OCs, duh.https://gamebanana.com/tools/25367 The (Public) Vocal FLPs and Chromatics",
+          "author": "cravethyrave",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b2d59ec28526.jpg",
+          "likes": 89,
+          "downloads": 5009,
+          "views": 24458,
+          "publishedAt": 1755844445,
+          "updatedAt": 1798135225,
+          "url": "https://gamebanana.com/mods/615291",
           "engine": {
             "id": "executable",
             "name": "Executable",
@@ -321,8 +343,8 @@
           "author": "Key97",
           "image": "https://images.gamebanana.com/img/ss/mods/68dc67ab65e1a.jpg",
           "likes": 75,
-          "downloads": 22959,
-          "views": 41891,
+          "downloads": 22977,
+          "views": 41895,
           "publishedAt": 1737928649,
           "updatedAt": 1797805648,
           "url": "https://gamebanana.com/mods/571604",
@@ -334,28 +356,6 @@
           "category": {
             "id": 28367,
             "name": "Psych Engine Mod Folders"
-          }
-        },
-        {
-          "id": 612490,
-          "title": "Vinyl Girl Extended Play",
-          "description": "THIS MOD IS A MOD PACK FOR FPS PLUS, IT IS REQUIRED TO PLAY THE MOD!I think we've got a hit on our hands!Vinyl Girl is back in the form of a playable character mod pack! Featuring 9 songs (3 original and 6 remixes) and multiple different outfits for Vinyl Girl. We've been working on this mod for the past few months so I hope you all enjoy it. :]Features3 new original songs.6 base game song remixes.Multiple different skins to choose from.Gallery with character art and bios.",
-          "author": "Rozebud",
-          "image": "https://images.gamebanana.com/img/ss/mods/68963a8219dea.jpg",
-          "likes": 75,
-          "downloads": 2879,
-          "views": 12326,
-          "publishedAt": 1755467100,
-          "updatedAt": 1797567401,
-          "url": "https://gamebanana.com/mods/612490",
-          "engine": {
-            "id": "fpsplus",
-            "name": "FPS Plus",
-            "icon": "fpsplus.png"
-          },
-          "category": {
-            "id": 43850,
-            "name": "FPS Plus Mod Folders"
           }
         }
       ]
@@ -371,8 +371,8 @@
           "author": "baconanimates2",
           "image": "https://images.gamebanana.com/img/ss/mods/6af6714d00672.jpg",
           "likes": 134,
-          "downloads": 14173,
-          "views": 11867,
+          "downloads": 14179,
+          "views": 11882,
           "publishedAt": 1794537199,
           "updatedAt": 1795144895,
           "url": "https://gamebanana.com/mods/739836",
@@ -387,14 +387,36 @@
           }
         },
         {
+          "id": 612490,
+          "title": "Vinyl Girl Extended Play",
+          "description": "THIS MOD IS A MOD PACK FOR FPS PLUS, IT IS REQUIRED TO PLAY THE MOD!I think we've got a hit on our hands!Vinyl Girl is back in the form of a playable character mod pack! Featuring 9 songs (3 original and 6 remixes) and multiple different outfits for Vinyl Girl. We've been working on this mod for the past few months so I hope you all enjoy it. :]Features3 new original songs.6 base game song remixes.Multiple different skins to choose from.Gallery with character art and bios.",
+          "author": "Rozebud",
+          "image": "https://images.gamebanana.com/img/ss/mods/68963a8219dea.jpg",
+          "likes": 75,
+          "downloads": 2888,
+          "views": 12329,
+          "publishedAt": 1755467100,
+          "updatedAt": 1797567401,
+          "url": "https://gamebanana.com/mods/612490",
+          "engine": {
+            "id": "fpsplus",
+            "name": "FPS Plus",
+            "icon": "fpsplus.png"
+          },
+          "category": {
+            "id": 43850,
+            "name": "FPS Plus Mod Folders"
+          }
+        },
+        {
           "id": 637622,
           "title": "The R3take Collection - Anniversary Update!",
           "description": "The R3take Collection is an Among Us FNF mod that follows a wide cast of characters across the galaxy through music.Features:Six well crafted playable songs!A shop (and shopkeeper)BirdRequires Codename Engine to play: https://codename-engine.com/",
           "author": "ivyanimations",
           "image": "https://images.gamebanana.com/img/ss/mods/6b133f7695ab1.jpg",
           "likes": 60,
-          "downloads": 3852,
-          "views": 11374,
+          "downloads": 3858,
+          "views": 11378,
           "publishedAt": 1764900007,
           "updatedAt": 1796425729,
           "url": "https://gamebanana.com/mods/637622",
@@ -416,7 +438,7 @@
           "image": "https://images.gamebanana.com/img/ss/mods/68d081e12471b.jpg",
           "likes": 55,
           "downloads": 1244,
-          "views": 15316,
+          "views": 15317,
           "publishedAt": 1653092973,
           "updatedAt": 1798226129,
           "url": "https://gamebanana.com/mods/378548",
@@ -437,8 +459,8 @@
           "author": "Blochy",
           "image": "https://images.gamebanana.com/img/ss/mods/6af2a07498b6b.jpg",
           "likes": 53,
-          "downloads": 8081,
-          "views": 7310,
+          "downloads": 8105,
+          "views": 7315,
           "publishedAt": 1795788620,
           "updatedAt": 1795841570,
           "url": "https://gamebanana.com/mods/738669",
@@ -450,28 +472,6 @@
           "category": {
             "id": 34764,
             "name": "Codename Engine Mod Folders"
-          }
-        },
-        {
-          "id": 666603,
-          "title": "Doki Doki Takover :: Bad Ending Plus",
-          "description": "Doki Doki Takeover: Bad Ending PlusThe full experience is finally here!Doki Doki Takeover: Bad Ending Plus is now officially complete. The full project has been finished and is fully playable.Although the main development has reached completion, the mod will continue to receive regular updates, improvements, bug fixes, and potentially additional content over time.Supported EnginesThis mod is currently supported on the following engines:- Psych Engine 0.7.3- Psych Engine 0.6.3 (Recommended for the best gameplay experience)- Psych Engine 0.7hFuture CompatibilitySupport for additional engines may be introduced in the V3.0 Update.Content Warning⚠️ Please read before playing. ⚠️This mod contains:- Flashing lights- Blood displayed in the HUD- Blood effects on screen- Disturbing or frightening sprites and visualsThese visual effects may cause discomfort for some players.If you experience dizziness, headaches, eye strain, or any other form of discomfort, please stop playing immediately.Your safety comes first. As DamienoplayzYT once said, \"Roblox be like with updates\" — so please play with caution.Content FilterA version designed for players who are sensitive to these visual effects is currently in production and undergoing beta testing.To access the Content Filter:1. While playing a song, press the 1 key on your keyboard.2. Select Content Filter from the menu.3. Press E to activate or deactivate the filter.Please note that this feature is currently in beta, final version probably come in v3.0.0Supported DevicesThe mod is currently playable on:- PC / Desktop- Laptops / Notebooks- Mobile devicesAdditional NotesAlthough the main project is complete, future updates may still include:- Bug fixes- Optimization improvements- Visual polish- Reworked content- Additional compatibility support- Small additions or bonus content- More surprises in future updatesThank you for playing and supporting Doki Doki Takeover: Bad Ending Plus.The full experience is finally here, but this may not be the end of the journey. Because a bad ending never truly ends.Created with love by Evan.Bad Ending Plus anniversary :: April 16",
-          "author": "Kwon Evan",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a9866ba335c1.jpg",
-          "likes": 52,
-          "downloads": 39973,
-          "views": 36309,
-          "publishedAt": 1775338865,
-          "updatedAt": 1798251340,
-          "url": "https://gamebanana.com/mods/666603",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
           }
         }
       ]
@@ -487,8 +487,8 @@
           "author": "PickleNuts",
           "image": "https://images.gamebanana.com/img/ss/mods/69cc5b438fd79.jpg",
           "likes": 282,
-          "downloads": 127644,
-          "views": 53035,
+          "downloads": 127720,
+          "views": 53057,
           "publishedAt": 1779474976,
           "updatedAt": 1784228187,
           "url": "https://gamebanana.com/mods/665295",
@@ -509,8 +509,8 @@
           "author": "Antonyny",
           "image": "https://images.gamebanana.com/img/ss/mods/69ce0f9e22597.jpg",
           "likes": 106,
-          "downloads": 11767,
-          "views": 16078,
+          "downloads": 11788,
+          "views": 16080,
           "publishedAt": 1754528161,
           "updatedAt": 1790127593,
           "url": "https://gamebanana.com/mods/611878",
@@ -525,14 +525,36 @@
           }
         },
         {
+          "id": 666603,
+          "title": "Doki Doki Takover :: Bad Ending Plus",
+          "description": "Doki Doki Takeover: Bad Ending PlusThe full experience is finally here!Doki Doki Takeover: Bad Ending Plus is now officially complete. The full project has been finished and is fully playable.Although the main development has reached completion, the mod will continue to receive regular updates, improvements, bug fixes, and potentially additional content over time.Supported EnginesThis mod is currently supported on the following engines:- Psych Engine 0.7.3- Psych Engine 0.6.3 (Recommended for the best gameplay experience)- Psych Engine 0.7hFuture CompatibilitySupport for additional engines may be introduced in the V3.0 Update.Content Warning⚠️ Please read before playing. ⚠️This mod contains:- Flashing lights- Blood displayed in the HUD- Blood effects on screen- Disturbing or frightening sprites and visualsThese visual effects may cause discomfort for some players.If you experience dizziness, headaches, eye strain, or any other form of discomfort, please stop playing immediately.Your safety comes first. As DamienoplayzYT once said, \"Roblox be like with updates\" — so please play with caution.Content FilterA version designed for players who are sensitive to these visual effects is currently in production and undergoing beta testing.To access the Content Filter:1. While playing a song, press the 1 key on your keyboard.2. Select Content Filter from the menu.3. Press E to activate or deactivate the filter.Please note that this feature is currently in beta, final version probably come in v3.0.0Supported DevicesThe mod is currently playable on:- PC / Desktop- Laptops / Notebooks- Mobile devicesAdditional NotesAlthough the main project is complete, future updates may still include:- Bug fixes- Optimization improvements- Visual polish- Reworked content- Additional compatibility support- Small additions or bonus content- More surprises in future updatesThank you for playing and supporting Doki Doki Takeover: Bad Ending Plus.The full experience is finally here, but this may not be the end of the journey. Because a bad ending never truly ends.Created with love by Evan.Bad Ending Plus anniversary :: April 16",
+          "author": "Kwon Evan",
+          "image": "https://images.gamebanana.com/img/ss/mods/6a9866ba335c1.jpg",
+          "likes": 52,
+          "downloads": 39987,
+          "views": 36342,
+          "publishedAt": 1775338865,
+          "updatedAt": 1798251340,
+          "url": "https://gamebanana.com/mods/666603",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
           "id": 755801,
           "title": "FNF: Doctor's Appointment",
           "description": "Dr. GIMP the idea vs Dr. GIMP, the manGF and BF are on a date, when suddendly doctor gimp approaches and tells gf that she could become IMPORTANT!!!! AND PART OF HISTORY!!! if she helps him run some \"\"experiments\"\"GF: 'v' (thinking. mmmm)\u0026nbsp;gimp: i can give you a lolipop or something after the tests are done.\u0026nbsp;GF: 'o' (yey!)\u0026nbsp;so, GF follows the weird looking stranger to his clinic! bf was Licking light posts and didnt notice so he was kinda confused when gf dissapeared\u0026nbsp;the real reason doctor gimp wanted GF? SCIENCE!!! more specifically demons n such, wanting to gather data from one and see what Fancy things can be done with it. does he know gf is the daughter of a very famous and powerful family that could obliterate him if he turns gf into a pile of organs? yea! in fact i think he would like that. he likes pain. gimp n such.so after like 2 hours bf manages to follow gf's iconic scent to the hospital, and the rest? heh, well. the rest is history.written by delta btw no one else had anything to do with this text++++++++++++++++++++++++++++++++++++++++3 Songs | Malpractice, Morphine \u0026amp; Ars MoriendiAvailable in Hard, Normal \u0026amp; Easy Difficulties++++++++++++++++++++++++++++++++++++++++Warning: P-Slice has a bug when you Alt-Tab! Restart the song if this happens to you.For Penkaru's Fanon Mod Jam!",
           "author": "Farsy",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1eea8d4dded.jpg",
           "likes": 46,
-          "downloads": 2116,
-          "views": 3290,
+          "downloads": 2123,
+          "views": 3299,
           "publishedAt": 1797172180,
           "updatedAt": 1797291906,
           "url": "https://gamebanana.com/mods/755801",
@@ -553,8 +575,8 @@
           "author": "laik7u7",
           "image": "https://images.gamebanana.com/img/ss/mods/6a547841816b7.jpg",
           "likes": 39,
-          "downloads": 23914,
-          "views": 31529,
+          "downloads": 23936,
+          "views": 31561,
           "publishedAt": 1783906665,
           "updatedAt": 1798124695,
           "url": "https://gamebanana.com/mods/693828",
@@ -566,28 +588,6 @@
           "category": {
             "id": 3827,
             "name": "Executable Mod Folders"
-          }
-        },
-        {
-          "id": 555971,
-          "title": "Foolhardy (2023) FPS Plus",
-          "description": "This is a port of Foolhardy (2023) from Halloween Mod 2 that was made as a reference mod for the new FPS Plus modding system. It also includes a separate mod that adds rating information to the HUD. To use the mod you need to have FPS Plus installed. All you need to do is unpack the zip file and put the folders into the FPS Plus mod folder.",
-          "author": "Rozebud",
-          "image": "https://images.gamebanana.com/img/ss/mods/6737cbebf00ef.jpg",
-          "likes": 38,
-          "downloads": 3445,
-          "views": 13166,
-          "publishedAt": 1731710235,
-          "updatedAt": 1797567448,
-          "url": "https://gamebanana.com/mods/555971",
-          "engine": {
-            "id": "fpsplus",
-            "name": "FPS Plus",
-            "icon": "fpsplus.png"
-          },
-          "category": {
-            "id": 43850,
-            "name": "FPS Plus Mod Folders"
           }
         }
       ]
@@ -604,7 +604,7 @@
           "image": "https://images.gamebanana.com/img/ss/mods/6a00dc8e67dc7.jpg",
           "likes": 43,
           "downloads": 204,
-          "views": 9417,
+          "views": 9418,
           "publishedAt": 1758927330,
           "updatedAt": 1778443101,
           "url": "https://gamebanana.com/mods/622952",
@@ -619,14 +619,36 @@
           }
         },
         {
+          "id": 555971,
+          "title": "Foolhardy (2023) FPS Plus",
+          "description": "This is a port of Foolhardy (2023) from Halloween Mod 2 that was made as a reference mod for the new FPS Plus modding system. It also includes a separate mod that adds rating information to the HUD. To use the mod you need to have FPS Plus installed. All you need to do is unpack the zip file and put the folders into the FPS Plus mod folder.",
+          "author": "Rozebud",
+          "image": "https://images.gamebanana.com/img/ss/mods/6737cbebf00ef.jpg",
+          "likes": 38,
+          "downloads": 3462,
+          "views": 13171,
+          "publishedAt": 1731710235,
+          "updatedAt": 1797567448,
+          "url": "https://gamebanana.com/mods/555971",
+          "engine": {
+            "id": "fpsplus",
+            "name": "FPS Plus",
+            "icon": "fpsplus.png"
+          },
+          "category": {
+            "id": 43850,
+            "name": "FPS Plus Mod Folders"
+          }
+        },
+        {
           "id": 737045,
           "title": "Swan Song",
           "description": "The Winner of Codename Engine's Bait \u0026amp; Switch Mod Jam\"I hope this letter finds you well.\"An Original FNF mod inspired by World of Horror, works of Junji Ito and various different visual novels.With music inspired by Arcaea, Porter Robinson, Tracy Hyde and Akira Yamaoka.This mod also has color palette customization.Use Codename Engine 1.0.1. This mod will probably break on earlier or later versions.CONTENT WARNINGFlashing LightsGraphic ImageryLoud NoisesDepression \u0026amp; AnxietyDeathSuicideViewer's discretion is advised, You have been warned.",
           "author": "FearmongerWade",
           "image": "https://images.gamebanana.com/img/ss/mods/6aedfbbfc77b6.jpg",
           "likes": 34,
-          "downloads": 1978,
-          "views": 3293,
+          "downloads": 1988,
+          "views": 3310,
           "publishedAt": 1793982342,
           "updatedAt": 1796684241,
           "url": "https://gamebanana.com/mods/737045",
@@ -647,8 +669,8 @@
           "author": "Pencil_Color",
           "image": "https://images.gamebanana.com/img/ss/mods/6a804c9636980.jpg",
           "likes": 33,
-          "downloads": 7351,
-          "views": 10180,
+          "downloads": 7391,
+          "views": 10183,
           "publishedAt": 1743344360,
           "updatedAt": 1798130291,
           "url": "https://gamebanana.com/mods/584948",
@@ -669,8 +691,8 @@
           "author": "SparklyYea",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1e2f9de2047.jpg",
           "likes": 31,
-          "downloads": 1556,
-          "views": 2099,
+          "downloads": 1562,
+          "views": 2104,
           "publishedAt": 1797173414,
           "updatedAt": 1797199198,
           "url": "https://gamebanana.com/mods/755910",
@@ -682,28 +704,6 @@
           "category": {
             "id": 3827,
             "name": "Executable Mod Folders"
-          }
-        },
-        {
-          "id": 616313,
-          "title": "Vs. Nonsense v1 + 1.5 P-Slice Engine Port",
-          "description": "Hello, I'm GlitchNoob and I present: Please check out the ORIGINAL MODS by NonsenseNHVs. Nonsense v1.0 (2021)Vs. Nonsense v1.5PLEASE USE P-SLICE ENGINE FOR THE MOD(Otherwise some things might not work)(Make sure to use the 1.0.4 Build)(Available for mobile devices) Includes: Vs Nonsense v1 (2021) fully ported to P-Slice Vs Nonsense v1.5 fully ported to P-Slice AchievementsTogglable features via mod optionsSeparate Scripts Used: Separate Opponent Scroll Speed Accuracy Based Cutscenes Accuracy Based Animations Event Accuracy Based Idle Animations Accuracy Based Text Kade Engine HUD V-Slice HUD KNOWN ISSUES Using base Psych Engine causes the Kade Engine / V-Slice HUD to not work correctlyUsing base Psych Engine also causes the erect stage to just not work(Just use P-Slice you're meant to do this alright) Using my other mod: Nooby's Cool Options breaks the shaders in this mod COMPATIBILITYThis is compatible with my winning icons script (classic nonsense and bf)If you insist on playing with base psych engine, go into the erect stage lua and delete markAsPicoCapable() then save.Psych Engine 1.0.4For 0.6.3, play this If You Liked This Check out my Other mods Check out scripts I made Remember to delete the current version of the mod you have and replace it with the new one whenever updating",
-          "author": "GlitchNoob",
-          "image": "https://images.gamebanana.com/img/ss/mods/6ae257b793f7c.jpg",
-          "likes": 30,
-          "downloads": 61276,
-          "views": 30150,
-          "publishedAt": 1756223623,
-          "updatedAt": 1795861186,
-          "url": "https://gamebanana.com/mods/616313",
-          "engine": {
-            "id": "pslice",
-            "name": "P-Slice",
-            "icon": "pslice.png"
-          },
-          "category": {
-            "id": 43798,
-            "name": "P-Slice Mod Folders"
           }
         }
       ]
@@ -719,8 +719,8 @@
           "author": "Banbuds",
           "image": "https://images.gamebanana.com/img/ss/mods/60b7d8741ac99.jpg",
           "likes": 3206,
-          "downloads": 4702004,
-          "views": 9531213,
+          "downloads": 4702209,
+          "views": 9531260,
           "publishedAt": 1615930285,
           "updatedAt": 1622678310,
           "url": "https://gamebanana.com/mods/44334",
@@ -741,8 +741,8 @@
           "author": "atsuover",
           "image": "https://images.gamebanana.com/img/ss/mods/608f014c1c991.jpg",
           "likes": 2649,
-          "downloads": 2049181,
-          "views": 4454327,
+          "downloads": 2049313,
+          "views": 4454367,
           "publishedAt": 1620061183,
           "updatedAt": 1748771994,
           "url": "https://gamebanana.com/mods/166531",
@@ -763,8 +763,8 @@
           "author": "Clowfoe",
           "image": "https://images.gamebanana.com/img/ss/mods/69ecfeb268eec.jpg",
           "likes": 2383,
-          "downloads": 1982743,
-          "views": 3375274,
+          "downloads": 1983114,
+          "views": 3375328,
           "publishedAt": 1619342831,
           "updatedAt": 1794196848,
           "url": "https://gamebanana.com/mods/55652",
@@ -785,8 +785,8 @@
           "author": "Nate Anim8",
           "image": "https://images.gamebanana.com/img/ss/mods/602ad2dd9c20e.jpg",
           "likes": 2213,
-          "downloads": 3827911,
-          "views": 8888341,
+          "downloads": 3828305,
+          "views": 8888382,
           "publishedAt": 1612158409,
           "updatedAt": 1623015492,
           "url": "https://gamebanana.com/mods/44214",
@@ -807,8 +807,8 @@
           "author": "DusterBuster",
           "image": "https://images.gamebanana.com/img/ss/mods/640df83edbfb5.jpg",
           "likes": 2107,
-          "downloads": 853747,
-          "views": 2945966,
+          "downloads": 853802,
+          "views": 2946015,
           "publishedAt": 1612684315,
           "updatedAt": 1703549459,
           "url": "https://gamebanana.com/mods/47364",
