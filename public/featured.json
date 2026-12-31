@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2026-12-30T23:37:47.401Z",
-  "revision": "0a957cf9cf39ddf9",
+  "generatedAt": "2026-12-31T03:53:47.943Z",
+  "revision": "6283f6c9181c1176",
   "gameId": 8694,
   "categoryRoots": [
     28367,
@@ -23,11 +23,33 @@
           "author": "DatDavi",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2b1a57c89e1.jpg",
           "likes": 301,
-          "downloads": 34554,
-          "views": 184923,
+          "downloads": 34610,
+          "views": 185074,
           "publishedAt": 1630955754,
           "updatedAt": 1798670995,
           "url": "https://gamebanana.com/mods/320006",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
+          "id": 615291,
+          "title": "[REBOUNDS] The Average OC Mod 2.5",
+          "description": "Less than a month since 2.0, Fah Mix arrives! Fah Mix will be a near yearly campaign of additions--with (likely) a song every two weeks! So buckle down, because a lot of drawing paper is gonna be used.The Average OC Mod is designed to be a parody of common tropes, gimmicks, and cliché's within the FNF modding community.This mod includes:\u003eSix full (?) original songs, featuring vastly different ideas and characters.\u003e Four Erect styled remixes\u003eA Full catalogue of a basegame character mix, expanded with a new artstyle, mechanics, and music\u003eA loosely driven, solely shown in pause menu story spanning every song.\u003eCustom menus, featuring brand new music work and hand-drawn visuals.\u003e100+ Achievements and unlockables\u003e A whole shop, featuring 500+ lines of dialogue and many, many things to buy.\u003e Fully playable purchasable minigames\u003e 2D Subworld, featuring minigames and 100s of lines of dialogue\u003eOCs, duh.https://gamebanana.com/tools/25367 The (Public) Vocal FLPs and Chromatics",
+          "author": "cravethyrave",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b31b2f0bf155.jpg",
+          "likes": 90,
+          "downloads": 5058,
+          "views": 24937,
+          "publishedAt": 1755844445,
+          "updatedAt": 1798675171,
+          "url": "https://gamebanana.com/mods/615291",
           "engine": {
             "id": "executable",
             "name": "Executable",
@@ -45,8 +67,8 @@
           "author": "Key97",
           "image": "https://images.gamebanana.com/img/ss/mods/68dc67ab65e1a.jpg",
           "likes": 76,
-          "downloads": 23893,
-          "views": 42110,
+          "downloads": 24020,
+          "views": 42116,
           "publishedAt": 1737928649,
           "updatedAt": 1798627258,
           "url": "https://gamebanana.com/mods/571604",
@@ -67,8 +89,8 @@
           "author": "Kwon Evan",
           "image": "https://images.gamebanana.com/img/ss/mods/6a9866ba335c1.jpg",
           "likes": 53,
-          "downloads": 41767,
-          "views": 37317,
+          "downloads": 41919,
+          "views": 37391,
           "publishedAt": 1775338865,
           "updatedAt": 1798665713,
           "url": "https://gamebanana.com/mods/666603",
@@ -83,17 +105,17 @@
           }
         },
         {
-          "id": 501378,
-          "title": "Funk Pak Demo: New Years Update!",
-          "description": "USE PSYCH ENGINE 0.7.3!FUNK PAK DEMOWEEK 1 + WEEK 2ROCKETTE and CHERNO-------------------BF decided to spend his day away from GF at the beach, when he runs into an energetic fan! Face Rockette and Cherno in the updated Funk Pak Demo!This mod is a work in progress! Three weeks are planned in total!",
-          "author": "The Pale One",
-          "image": "https://images.gamebanana.com/img/ss/mods/6607716f2d3ce.jpg",
-          "likes": 38,
-          "downloads": 1404,
-          "views": 8779,
-          "publishedAt": 1710636498,
-          "updatedAt": 1798666727,
-          "url": "https://gamebanana.com/mods/501378",
+          "id": 766991,
+          "title": "FRIDAY NIGHT FUNKIN: IS THAT YOU WEEK 8?",
+          "description": "It is December 30th and we all know what that means, Friday Night Funkin' Week 8 is here.Dave? What do you mean it's delayed? who uses twitter anyway? sorry, I mean X. I'm a bitch, I'm sorry.",
+          "author": "nightmarefart67",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b3580d4b61ec.jpg",
+          "likes": 39,
+          "downloads": 1472,
+          "views": 1422,
+          "publishedAt": 1798670701,
+          "updatedAt": 1798671302,
+          "url": "https://gamebanana.com/mods/766991",
           "engine": {
             "id": "executable",
             "name": "Executable",
@@ -102,28 +124,6 @@
           "category": {
             "id": 3827,
             "name": "Executable Mod Folders"
-          }
-        },
-        {
-          "id": 669585,
-          "title": "VS IMPOSTOR: LEGACY CODENAME PORT",
-          "description": "A port of VS IMPOSTOR: LEGACY 1.1.2 by Nightmare Vision / MOTORFROG to Codename Engine. It plays like The Original: the same songs, menus, HUD, Cosmicube and Awards. It runs as a mod folder in CNE, so no separate executable is needed.DLC's ACTUALLY WORKThe Security DLC (5 songs), Fanart of the Week V3 Winners (4 songs) and the Gallery DLC (2 songs) are built in as addons. Their weeks, Cosmicubes and unlocks work out of the box. Impostors Funk! (3 songs) is an optional download: extract it into the mod's addons folder.FULL CONTROLLER SUPPORTPlay every menu, the pause menu and every song with a controller. Xbox, PlayStation and Switch Pro controllers are supported. On-screen button hints switch to your controller's buttons, and Switch controllers use Nintendo's A/B layout automatically. Note and menu buttons can be rebound in Options \u003e Controls.ACCURATE IN-GAME UIThe HUD, menus, freeplay cards, story map, options, Cosmicube and Awards are matched to Legacy's source.OPPONENT MODEPlay as the opponent, or as a specific opponent in songs with more than one. Each one has its own score and rank in freeplay, and you can clear a highscore with Delete or R3.NOTESConfronting Yourself needs the UPDOG CNE PORT by @MrpoloOfficial.You can take files from this mod, but full credit is required.",
-          "author": "PIZZANA15",
-          "image": "https://images.gamebanana.com/img/ss/mods/6acb983b939b0.jpg",
-          "likes": 28,
-          "downloads": 22533,
-          "views": 14632,
-          "publishedAt": 1776206463,
-          "updatedAt": 1798665509,
-          "url": "https://gamebanana.com/mods/669585",
-          "engine": {
-            "id": "codename",
-            "name": "Codename Engine",
-            "icon": "codename.png"
-          },
-          "category": {
-            "id": 34764,
-            "name": "Codename Engine Mod Folders"
           }
         }
       ]
@@ -139,8 +139,8 @@
           "author": "BeefStarchJello",
           "image": "https://images.gamebanana.com/img/ss/mods/6a6a737351419.jpg",
           "likes": 543,
-          "downloads": 254971,
-          "views": 82720,
+          "downloads": 255131,
+          "views": 82793,
           "publishedAt": 1785363501,
           "updatedAt": 1798322224,
           "url": "https://gamebanana.com/mods/696957",
@@ -161,8 +161,8 @@
           "author": "Enoki_1997",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2d52049acb5.jpg",
           "likes": 150,
-          "downloads": 20289,
-          "views": 9151,
+          "downloads": 20547,
+          "views": 9248,
           "publishedAt": 1798134016,
           "updatedAt": 1798182999,
           "url": "https://gamebanana.com/mods/762782",
@@ -182,9 +182,9 @@
           "description": "After 6 long months, It's finally here... MEW4MEW!! The mod consist of 5 songs! The 5th is an opponent you would never expect.. probably!!Play as Pink or Maddie in Mew4Mew on 3 awesome mixes! - Standard- Legacy- MeanerYou can play as Kris while you sing off against Pink and Maddie in our remix of Cutie Mew Mew Magic!We would like to thank you guys for waiting on this mod.. even though it took 6 months or so! We really worked hard on it! I think it's one of our best works yet! If you do plan to record a gameplay, You should send them over, I would really like to know what you guys think! (You should click on the Pink poster on the title screen.. and also click Pink on the menu screen, She might say something!)",
           "author": "owoskitty",
           "image": "https://images.gamebanana.com/img/ss/mods/6b28f393ab23c.jpg",
-          "likes": 122,
-          "downloads": 10244,
-          "views": 7174,
+          "likes": 124,
+          "downloads": 10305,
+          "views": 7221,
           "publishedAt": 1797865771,
           "updatedAt": 1798086865,
           "url": "https://gamebanana.com/mods/760808",
@@ -205,8 +205,8 @@
           "author": "The Big Boss 050",
           "image": "https://images.gamebanana.com/img/ss/mods/6a31ceca091c8.jpg",
           "likes": 118,
-          "downloads": 30257,
-          "views": 36063,
+          "downloads": 30300,
+          "views": 36070,
           "publishedAt": 1742496031,
           "updatedAt": 1798294609,
           "url": "https://gamebanana.com/mods/582726",
@@ -218,122 +218,6 @@
           "category": {
             "id": 3827,
             "name": "Executable Mod Folders"
-          }
-        },
-        {
-          "id": 615291,
-          "title": "[REBOUNDS] The Average OC Mod 2.5",
-          "description": "Less than a month since 2.0, Fah Mix arrives! Fah Mix will be a near yearly campaign of additions--with (likely) a song every two weeks! So buckle down, because a lot of drawing paper is gonna be used.The Average OC Mod is designed to be a parody of common tropes, gimmicks, and cliché's within the FNF modding community.This mod includes:\u003eSix full (?) original songs, featuring vastly different ideas and characters.\u003e Four Erect styled remixes\u003eA Full catalogue of a basegame character mix, expanded with a new artstyle, mechanics, and music\u003eA loosely driven, solely shown in pause menu story spanning every song.\u003eCustom menus, featuring brand new music work and hand-drawn visuals.\u003e100+ Achievements and unlockables\u003e A whole shop, featuring 500+ lines of dialogue and many, many things to buy.\u003e Fully playable purchasable minigames\u003e 2D Subworld, featuring minigames and 100s of lines of dialogue\u003eOCs, duh.https://gamebanana.com/tools/25367 The (Public) Vocal FLPs and Chromatics",
-          "author": "cravethyrave",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b31b2f0bf155.jpg",
-          "likes": 90,
-          "downloads": 5053,
-          "views": 24896,
-          "publishedAt": 1755844445,
-          "updatedAt": 1798499020,
-          "url": "https://gamebanana.com/mods/615291",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
-          }
-        }
-      ]
-    },
-    {
-      "id": "month",
-      "label": "Best of This Month",
-      "mods": [
-        {
-          "id": 44201,
-          "title": "FPS Plus",
-          "description": "This mod aims to improve Friday Night Funkin' in various ways, most notably by increasing the frame rate that the game runs at. Here is a list of changes:Uncapped framerate.Note offsets.More accuracy info.Better Input System.New title screen assets.Many quality of life improvements.Dope-ass video intro.This mod also adds a new system for modding. For resources about FPS Plus modding, check out the Wiki and the examples mods.Get the source code here.",
-          "author": "Rozebud",
-          "image": "https://images.gamebanana.com/img/ss/mods/600534d77b2fd.jpg",
-          "likes": 763,
-          "downloads": 468565,
-          "views": 1120747,
-          "publishedAt": 1610954483,
-          "updatedAt": 1797374847,
-          "url": "https://gamebanana.com/mods/44201",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
-          }
-        },
-        {
-          "id": 756186,
-          "title": "EVIL B01-K1LL3R",
-          "description": "Yet another one of Dad's schemes to get BF out of the picture. This time, he's gotten the evil Dr. Jack Einhoff to develop the ultimate rapping machine... EVIL B01-K1LL3R, a robot designed to surpass Boyfriend's rapping ability. If Dad cant beat him, maybe he'll lose to himself...This mod adds a new week with 3 songs + a bonus song in Freeplay.This is a mod pack for FPS Plus and requires at least version 9.1.0 to run.To play the mod extract the zip file into the FPS Plus mods folder. If the folder doesn't exist you can create it yourself or run FPS Plus once to create it.",
-          "author": "Rozebud",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b1e248105a4f.jpg",
-          "likes": 190,
-          "downloads": 64146,
-          "views": 20887,
-          "publishedAt": 1797139028,
-          "updatedAt": 1797375181,
-          "url": "https://gamebanana.com/mods/756186",
-          "engine": {
-            "id": "fpsplus",
-            "name": "FPS Plus",
-            "icon": "fpsplus.png"
-          },
-          "category": {
-            "id": 43850,
-            "name": "FPS Plus Mod Folders"
-          }
-        },
-        {
-          "id": 612490,
-          "title": "Vinyl Girl Extended Play",
-          "description": "THIS MOD IS A MOD PACK FOR FPS PLUS, IT IS REQUIRED TO PLAY THE MOD!I think we've got a hit on our hands!Vinyl Girl is back in the form of a playable character mod pack! Featuring 9 songs (3 original and 6 remixes) and multiple different outfits for Vinyl Girl. We've been working on this mod for the past few months so I hope you all enjoy it. :]Features3 new original songs.6 base game song remixes.Multiple different skins to choose from.Gallery with character art and bios.",
-          "author": "Rozebud",
-          "image": "https://images.gamebanana.com/img/ss/mods/68963a8219dea.jpg",
-          "likes": 75,
-          "downloads": 3039,
-          "views": 12409,
-          "publishedAt": 1755467100,
-          "updatedAt": 1797567401,
-          "url": "https://gamebanana.com/mods/612490",
-          "engine": {
-            "id": "fpsplus",
-            "name": "FPS Plus",
-            "icon": "fpsplus.png"
-          },
-          "category": {
-            "id": 43850,
-            "name": "FPS Plus Mod Folders"
-          }
-        },
-        {
-          "id": 637622,
-          "title": "The R3take Collection - Anniversary Update!",
-          "description": "The R3take Collection is an Among Us FNF mod that follows a wide cast of characters across the galaxy through music.Features:Six well crafted playable songs!A shop (and shopkeeper)BirdRequires Codename Engine to play: https://codename-engine.com/",
-          "author": "ivyanimations",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b133f7695ab1.jpg",
-          "likes": 60,
-          "downloads": 3932,
-          "views": 11436,
-          "publishedAt": 1764900007,
-          "updatedAt": 1796425729,
-          "url": "https://gamebanana.com/mods/637622",
-          "engine": {
-            "id": "codename",
-            "name": "Codename Engine",
-            "icon": "codename.png"
-          },
-          "category": {
-            "id": 34764,
-            "name": "Codename Engine Mod Folders"
           }
         },
         {
@@ -361,6 +245,122 @@
       ]
     },
     {
+      "id": "month",
+      "label": "Best of This Month",
+      "mods": [
+        {
+          "id": 44201,
+          "title": "FPS Plus",
+          "description": "This mod aims to improve Friday Night Funkin' in various ways, most notably by increasing the frame rate that the game runs at. Here is a list of changes:Uncapped framerate.Note offsets.More accuracy info.Better Input System.New title screen assets.Many quality of life improvements.Dope-ass video intro.This mod also adds a new system for modding. For resources about FPS Plus modding, check out the Wiki and the examples mods.Get the source code here.",
+          "author": "Rozebud",
+          "image": "https://images.gamebanana.com/img/ss/mods/600534d77b2fd.jpg",
+          "likes": 763,
+          "downloads": 468727,
+          "views": 1120800,
+          "publishedAt": 1610954483,
+          "updatedAt": 1797374847,
+          "url": "https://gamebanana.com/mods/44201",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
+          "id": 756186,
+          "title": "EVIL B01-K1LL3R",
+          "description": "Yet another one of Dad's schemes to get BF out of the picture. This time, he's gotten the evil Dr. Jack Einhoff to develop the ultimate rapping machine... EVIL B01-K1LL3R, a robot designed to surpass Boyfriend's rapping ability. If Dad cant beat him, maybe he'll lose to himself...This mod adds a new week with 3 songs + a bonus song in Freeplay.This is a mod pack for FPS Plus and requires at least version 9.1.0 to run.To play the mod extract the zip file into the FPS Plus mods folder. If the folder doesn't exist you can create it yourself or run FPS Plus once to create it.",
+          "author": "Rozebud",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b1e248105a4f.jpg",
+          "likes": 190,
+          "downloads": 64801,
+          "views": 21021,
+          "publishedAt": 1797139028,
+          "updatedAt": 1797375181,
+          "url": "https://gamebanana.com/mods/756186",
+          "engine": {
+            "id": "fpsplus",
+            "name": "FPS Plus",
+            "icon": "fpsplus.png"
+          },
+          "category": {
+            "id": 43850,
+            "name": "FPS Plus Mod Folders"
+          }
+        },
+        {
+          "id": 612490,
+          "title": "Vinyl Girl Extended Play",
+          "description": "THIS MOD IS A MOD PACK FOR FPS PLUS, IT IS REQUIRED TO PLAY THE MOD!I think we've got a hit on our hands!Vinyl Girl is back in the form of a playable character mod pack! Featuring 9 songs (3 original and 6 remixes) and multiple different outfits for Vinyl Girl. We've been working on this mod for the past few months so I hope you all enjoy it. :]Features3 new original songs.6 base game song remixes.Multiple different skins to choose from.Gallery with character art and bios.",
+          "author": "Rozebud",
+          "image": "https://images.gamebanana.com/img/ss/mods/68963a8219dea.jpg",
+          "likes": 75,
+          "downloads": 3052,
+          "views": 12416,
+          "publishedAt": 1755467100,
+          "updatedAt": 1797567401,
+          "url": "https://gamebanana.com/mods/612490",
+          "engine": {
+            "id": "fpsplus",
+            "name": "FPS Plus",
+            "icon": "fpsplus.png"
+          },
+          "category": {
+            "id": 43850,
+            "name": "FPS Plus Mod Folders"
+          }
+        },
+        {
+          "id": 637622,
+          "title": "The R3take Collection - Anniversary Update!",
+          "description": "The R3take Collection is an Among Us FNF mod that follows a wide cast of characters across the galaxy through music.Features:Six well crafted playable songs!A shop (and shopkeeper)BirdRequires Codename Engine to play: https://codename-engine.com/",
+          "author": "ivyanimations",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b133f7695ab1.jpg",
+          "likes": 60,
+          "downloads": 3935,
+          "views": 11439,
+          "publishedAt": 1764900007,
+          "updatedAt": 1796425729,
+          "url": "https://gamebanana.com/mods/637622",
+          "engine": {
+            "id": "codename",
+            "name": "Codename Engine",
+            "icon": "codename.png"
+          },
+          "category": {
+            "id": 34764,
+            "name": "Codename Engine Mod Folders"
+          }
+        },
+        {
+          "id": 428255,
+          "title": "Genshin Resource Pack",
+          "description": "Some assets for you guys to toy around with in your mods. Based on the game Genshin Impact.Includes the following characters:GanyuYanfeiKeqingKokomiXiaoZhongliHu TaoXianglingYoimiyaNilouNahidaRaiden ShogunAyakaLynetteLyneyAmberFurinaVentiMualaniAetherPaimonKiraraCitlaliJahodaColumbinaThis pack contains the base sprite(s), icon, character files and chromatic scale for every character.All characters have an opponent and a player sprite. Use the PLAYER sprite for the PLAYER (Boyfriend) character please.Some characters have alt sprites and multiple chromatics.If you want more advanced assets, then check out the alternative links below.If you do use the assets, please credit iov for the sprites and I for the chromatic scales.",
+          "author": "YKoF_CALm",
+          "image": "https://images.gamebanana.com/img/ss/mods/64f3cf9f4b71c.jpg",
+          "likes": 44,
+          "downloads": 3536,
+          "views": 38947,
+          "publishedAt": 1676731247,
+          "updatedAt": 1798337741,
+          "url": "https://gamebanana.com/mods/428255",
+          "engine": {
+            "id": "psych",
+            "name": "Psych Engine",
+            "icon": "psych.png"
+          },
+          "category": {
+            "id": 28367,
+            "name": "Psych Engine Mod Folders"
+          }
+        }
+      ]
+    },
+    {
       "id": "three-months",
       "label": "Best of 3 Months",
       "mods": [
@@ -371,8 +371,8 @@
           "author": "baconanimates2",
           "image": "https://images.gamebanana.com/img/ss/mods/800-90_6af6714d00672.jpg",
           "likes": 134,
-          "downloads": 14758,
-          "views": 12397,
+          "downloads": 14806,
+          "views": 12431,
           "publishedAt": 1794537199,
           "updatedAt": 1795144895,
           "url": "https://gamebanana.com/mods/739836",
@@ -393,8 +393,8 @@
           "author": "Blochy",
           "image": "https://images.gamebanana.com/img/ss/mods/6af2a07498b6b.jpg",
           "likes": 53,
-          "downloads": 8492,
-          "views": 7414,
+          "downloads": 8524,
+          "views": 7424,
           "publishedAt": 1795788620,
           "updatedAt": 1795841570,
           "url": "https://gamebanana.com/mods/738669",
@@ -409,36 +409,14 @@
           }
         },
         {
-          "id": 428255,
-          "title": "Genshin Resource Pack",
-          "description": "Some assets for you guys to toy around with in your mods. Based on the game Genshin Impact.Includes the following characters:GanyuYanfeiKeqingKokomiXiaoZhongliHu TaoXianglingYoimiyaNilouNahidaRaiden ShogunAyakaLynetteLyneyAmberFurinaVentiMualaniAetherPaimonKiraraCitlaliJahodaColumbinaThis pack contains the base sprite(s), icon, character files and chromatic scale for every character.All characters have an opponent and a player sprite. Use the PLAYER sprite for the PLAYER (Boyfriend) character please.Some characters have alt sprites and multiple chromatics.If you want more advanced assets, then check out the alternative links below.If you do use the assets, please credit iov for the sprites and I for the chromatic scales.",
-          "author": "YKoF_CALm",
-          "image": "https://images.gamebanana.com/img/ss/mods/64f3cf9f4b71c.jpg",
-          "likes": 44,
-          "downloads": 3532,
-          "views": 38936,
-          "publishedAt": 1676731247,
-          "updatedAt": 1798337741,
-          "url": "https://gamebanana.com/mods/428255",
-          "engine": {
-            "id": "psych",
-            "name": "Psych Engine",
-            "icon": "psych.png"
-          },
-          "category": {
-            "id": 28367,
-            "name": "Psych Engine Mod Folders"
-          }
-        },
-        {
           "id": 693828,
           "title": "[0.8.8] V SLICE MULTIPLAYER ONLINE[Beta]PC/Android",
           "description": "Update:Global Slice 1.2 Beta Preview11 is an experimental multiplayer online fork/mod of FNF V-SliceIt adds online match rooms, Arena Mode, spectator mode, Global Active Rooms, global chat, avatars/skins, and PC/Android supportOh I just came across this video, a totally normal multiplayer gameplay, you can take it as a showcase, watching it says more than a thousand words lolThis is still a beta. Some UI elements, offsets, Android behavior and online features may still changeHow to play online with a friend:1. Open The Multiplayer menu - PC: Press b in the main menu - Android / mouse : press multiplayer panel2. One player creates a room -Give it a recognizable name so your friend can find it3. The other player joins the room from the list4. Pick a song, difficulty and variation5. Both players press Ready to Start Spectator Mode:You can spectate a match and its progress; you are just a spectator, To play, you have to join through join. While playing, you might see an eye with a counter showing the spectatorsArena Mode:Arena Mode is enabled by default and is the recommended way to play onlineIt loads matches in a safer online environment Loading the original song directly can be unstable with some heavy or heavily modified mods, especially on AndroidOnly turn off Arena Mode if you know what you are doingMods:To play online with mods, both players need the same song/chart availableIf one player is missing the required mod or chart, the match may fail or the song may not load correctly, This preview keeps some legacy compatibility features from Global Slice 1.1 to help players use compatible mods for online matches (I’ll talk more about this in detail soon, but it’s playable with mods right now)But what if I want to play with a friend using a manual mod? : The game will look in your mods folder to see if the same song and variant exist as your opponent. To play manually placed mods, you should turn off the 'verify both charts' button since that one checks that both of you have exactly the same thing; otherwise, it might cause problems.Global Active Rooms:Global Active Rooms are not 1v1 matchesThey are always-open song rooms where you may see other players in near real-time if they are playing the same song/variation, For real 1v1 gameplay, use Match Rooms and Arena ModeJust to clarify, it's still a beta and any suggestions are welcome",
           "author": "laik7u7",
           "image": "https://images.gamebanana.com/img/ss/mods/6a547841816b7.jpg",
           "likes": 39,
-          "downloads": 24235,
-          "views": 32122,
+          "downloads": 24260,
+          "views": 32157,
           "publishedAt": 1783906665,
           "updatedAt": 1798124695,
           "url": "https://gamebanana.com/mods/693828",
@@ -459,8 +437,8 @@
           "author": "Rozebud",
           "image": "https://images.gamebanana.com/img/ss/mods/6737cbebf00ef.jpg",
           "likes": 38,
-          "downloads": 3731,
-          "views": 13234,
+          "downloads": 3762,
+          "views": 13235,
           "publishedAt": 1731710235,
           "updatedAt": 1797567448,
           "url": "https://gamebanana.com/mods/555971",
@@ -472,6 +450,28 @@
           "category": {
             "id": 43850,
             "name": "FPS Plus Mod Folders"
+          }
+        },
+        {
+          "id": 501378,
+          "title": "Funk Pak Demo: New Years Update!",
+          "description": "USE PSYCH ENGINE 0.7.3!FUNK PAK DEMOWEEK 1 + WEEK 2ROCKETTE and CHERNO-------------------BF decided to spend his day away from GF at the beach, when he runs into an energetic fan! Face Rockette and Cherno in the updated Funk Pak Demo!This mod is a work in progress! Three weeks are planned in total!",
+          "author": "The Pale One",
+          "image": "https://images.gamebanana.com/img/ss/mods/6607716f2d3ce.jpg",
+          "likes": 38,
+          "downloads": 1436,
+          "views": 8840,
+          "publishedAt": 1710636498,
+          "updatedAt": 1798666727,
+          "url": "https://gamebanana.com/mods/501378",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
           }
         }
       ]
@@ -487,8 +487,8 @@
           "author": "PickleNuts",
           "image": "https://images.gamebanana.com/img/ss/mods/69cc5b438fd79.jpg",
           "likes": 283,
-          "downloads": 129121,
-          "views": 53654,
+          "downloads": 129211,
+          "views": 53692,
           "publishedAt": 1779474976,
           "updatedAt": 1784228187,
           "url": "https://gamebanana.com/mods/665295",
@@ -509,8 +509,8 @@
           "author": "Antonyny",
           "image": "https://images.gamebanana.com/img/ss/mods/69ce0f9e22597.jpg",
           "likes": 106,
-          "downloads": 12082,
-          "views": 16115,
+          "downloads": 12101,
+          "views": 16120,
           "publishedAt": 1754528161,
           "updatedAt": 1790127593,
           "url": "https://gamebanana.com/mods/611878",
@@ -530,9 +530,9 @@
           "description": "Sing against some familiar faces in Funkin’ Shorts Party, a mod about the YouTube channel Horror Shorts Party! This 4-song demo features 4 iconic Horror Shorts Party videos, animated cutscenes, and TERRANCE NICHOLSON. Special thanks to Terrance for doing some voice work for the mod! We greatly appreciate it! and to the Horror Shorts Party Team for creating these amazing videos.",
           "author": "Bluey3214",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2f44813b142.jpg",
-          "likes": 36,
-          "downloads": 3159,
-          "views": 6017,
+          "likes": 37,
+          "downloads": 3183,
+          "views": 6043,
           "publishedAt": 1795214996,
           "updatedAt": 1798342893,
           "url": "https://gamebanana.com/mods/743397",
@@ -553,8 +553,8 @@
           "author": "FearmongerWade",
           "image": "https://images.gamebanana.com/img/ss/mods/6aedfbbfc77b6.jpg",
           "likes": 35,
-          "downloads": 2112,
-          "views": 3427,
+          "downloads": 2118,
+          "views": 3437,
           "publishedAt": 1793982342,
           "updatedAt": 1796684241,
           "url": "https://gamebanana.com/mods/737045",
@@ -569,17 +569,17 @@
           }
         },
         {
-          "id": 584948,
-          "title": "FRIDAY NIGHT COLORIN'",
-          "description": "腕自慢のアナタに、そうでないアナタにも贈る、ちょっとリッチなFNF MOD。A bit rich mod for both super player and casual player.ひょんなことから迷い込んだ不思議な世界で、In a mysterious world you’ve stumbled into by chance,時にお邪魔を、時にお助けをしてくれるさまざまなギミック・特殊ノーツたちとともにsing your way through countless songs alongside a variety of gimmicks and special notes—多くの楽曲を歌いつくせ！！some of which get in your way, while others come to your aid!!イロとりどりの出会いの先に、After a series of colorful encounters,彼らは元の世界へ帰ることができるのか！？will they be able to return to their original world!?このモッドは一部日本語に対応しています。設定メニュー＞LANGUAGEから言語を変更できます",
-          "author": "Pencil_Color",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a804c9636980.jpg",
-          "likes": 33,
-          "downloads": 8290,
-          "views": 10255,
-          "publishedAt": 1743344360,
-          "updatedAt": 1798130291,
-          "url": "https://gamebanana.com/mods/584948",
+          "id": 766823,
+          "title": "1BSK",
+          "description": "Welcome to Sambil !This is an OC mod (indirectly) inspired by a massive blackout that occurred in Venezuela in 2019, featuring a group of colorful looters who want to rap with you!! https://onebsk.neocities.org/",
+          "author": "shesucksatmusic",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b356783c1f0e.jpg",
+          "likes": 35,
+          "downloads": 349,
+          "views": 724,
+          "publishedAt": 1798658077,
+          "updatedAt": 1798683191,
+          "url": "https://gamebanana.com/mods/766823",
           "engine": {
             "id": "executable",
             "name": "Executable",
@@ -604,7 +604,7 @@
           "image": "https://images.gamebanana.com/img/ss/mods/6a00dc8e67dc7.jpg",
           "likes": 43,
           "downloads": 205,
-          "views": 9455,
+          "views": 9461,
           "publishedAt": 1758927330,
           "updatedAt": 1778443101,
           "url": "https://gamebanana.com/mods/622952",
@@ -619,14 +619,36 @@
           }
         },
         {
+          "id": 584948,
+          "title": "FRIDAY NIGHT COLORIN'",
+          "description": "腕自慢のアナタに、そうでないアナタにも贈る、ちょっとリッチなFNF MOD。A bit rich mod for both super player and casual player.ひょんなことから迷い込んだ不思議な世界で、In a mysterious world you’ve stumbled into by chance,時にお邪魔を、時にお助けをしてくれるさまざまなギミック・特殊ノーツたちとともにsing your way through countless songs alongside a variety of gimmicks and special notes—多くの楽曲を歌いつくせ！！some of which get in your way, while others come to your aid!!イロとりどりの出会いの先に、After a series of colorful encounters,彼らは元の世界へ帰ることができるのか！？will they be able to return to their original world!?このモッドは一部日本語に対応しています。設定メニュー＞LANGUAGEから言語を変更できます",
+          "author": "Pencil_Color",
+          "image": "https://images.gamebanana.com/img/ss/mods/6a804c9636980.jpg",
+          "likes": 33,
+          "downloads": 8345,
+          "views": 10257,
+          "publishedAt": 1743344360,
+          "updatedAt": 1798130291,
+          "url": "https://gamebanana.com/mods/584948",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
           "id": 616313,
           "title": "Vs. Nonsense v1 + 1.5 P-Slice Engine Port",
           "description": "Hello, I'm GlitchNoob and I present: Please check out the ORIGINAL MODS by NonsenseNHVs. Nonsense v1.0 (2021)Vs. Nonsense v1.5PLEASE USE P-SLICE ENGINE FOR THE MOD(Otherwise some things might not work)(Make sure to use the 1.0.4 Build)(Available for mobile devices) Includes: Vs Nonsense v1 (2021) fully ported to P-Slice Vs Nonsense v1.5 fully ported to P-Slice AchievementsTogglable features via mod optionsSeparate Scripts Used: Separate Opponent Scroll Speed Accuracy Based Cutscenes Accuracy Based Animations Event Accuracy Based Idle Animations Accuracy Based Text Kade Engine HUD V-Slice HUD KNOWN ISSUES Using base Psych Engine causes the Kade Engine / V-Slice HUD to not work correctlyUsing base Psych Engine also causes the erect stage to just not work(Just use P-Slice you're meant to do this alright) Using my other mod: Nooby's Cool Options breaks the shaders in this mod COMPATIBILITYThis is compatible with my winning icons script (classic nonsense and bf)If you insist on playing with base psych engine, go into the erect stage lua and delete markAsPicoCapable() then save.Psych Engine 1.0.4For 0.6.3, play this If You Liked This Check out my Other mods Check out scripts I made Remember to delete the current version of the mod you have and replace it with the new one whenever updating",
           "author": "GlitchNoob",
           "image": "https://images.gamebanana.com/img/ss/mods/6ae257b793f7c.jpg",
           "likes": 30,
-          "downloads": 61475,
-          "views": 30282,
+          "downloads": 61498,
+          "views": 30287,
           "publishedAt": 1756223623,
           "updatedAt": 1795861186,
           "url": "https://gamebanana.com/mods/616313",
@@ -647,8 +669,8 @@
           "author": "ShirdoOG",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2d270084eff.jpg",
           "likes": 30,
-          "downloads": 510,
-          "views": 686,
+          "downloads": 513,
+          "views": 688,
           "publishedAt": 1798121394,
           "updatedAt": 1798132607,
           "url": "https://gamebanana.com/mods/762679",
@@ -669,8 +691,8 @@
           "author": "CollinC1317",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2d2e34e5dfd.jpg",
           "likes": 29,
-          "downloads": 2143,
-          "views": 6186,
+          "downloads": 2159,
+          "views": 6211,
           "publishedAt": 1787167340,
           "updatedAt": 1798124002,
           "url": "https://gamebanana.com/mods/706686",
@@ -682,28 +704,6 @@
           "category": {
             "id": 28367,
             "name": "Psych Engine Mod Folders"
-          }
-        },
-        {
-          "id": 580139,
-          "title": "Just Another Sonic Horror Mod (V2!)",
-          "description": "Caution: It may not be safe to play this mod if you are photosensitive.This is just a mod for my personal Sonic horror characters.I plan on updating this mod to rework some of the visuals in a future update as I'm not the most satisfied with them unfortunately. Anyways, this mod is meant to basically be a showcase of uh... me ig. (Hence the name \"Just Another Sonic Horror mod. As a play on my username. Just Another Tails Profile.)If you like what you see here, consider following me on tumblr or Bluesky to see my art once in a blue moon. (I just wanna be seen someday man-)",
-          "author": "Just Another Tails Profile",
-          "image": "https://images.gamebanana.com/img/ss/mods/69b8882969361.jpg",
-          "likes": 27,
-          "downloads": 1574,
-          "views": 6980,
-          "publishedAt": 1741453779,
-          "updatedAt": 1798150011,
-          "url": "https://gamebanana.com/mods/580139",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
           }
         }
       ]
@@ -719,8 +719,8 @@
           "author": "Banbuds",
           "image": "https://images.gamebanana.com/img/ss/mods/60b7d8741ac99.jpg",
           "likes": 3206,
-          "downloads": 4706102,
-          "views": 9532226,
+          "downloads": 4706466,
+          "views": 9532313,
           "publishedAt": 1615930285,
           "updatedAt": 1622678310,
           "url": "https://gamebanana.com/mods/44334",
@@ -741,8 +741,8 @@
           "author": "atsuover",
           "image": "https://images.gamebanana.com/img/ss/mods/608f014c1c991.jpg",
           "likes": 2650,
-          "downloads": 2051387,
-          "views": 4455266,
+          "downloads": 2051545,
+          "views": 4455323,
           "publishedAt": 1620061183,
           "updatedAt": 1748771994,
           "url": "https://gamebanana.com/mods/166531",
@@ -763,8 +763,8 @@
           "author": "Clowfoe",
           "image": "https://images.gamebanana.com/img/ss/mods/69ecfeb268eec.jpg",
           "likes": 2383,
-          "downloads": 1990057,
-          "views": 3376254,
+          "downloads": 1990494,
+          "views": 3376304,
           "publishedAt": 1619342831,
           "updatedAt": 1794196848,
           "url": "https://gamebanana.com/mods/55652",
@@ -785,8 +785,8 @@
           "author": "Nate Anim8",
           "image": "https://images.gamebanana.com/img/ss/mods/602ad2dd9c20e.jpg",
           "likes": 2213,
-          "downloads": 3836029,
-          "views": 8889146,
+          "downloads": 3836699,
+          "views": 8889203,
           "publishedAt": 1612158409,
           "updatedAt": 1623015492,
           "url": "https://gamebanana.com/mods/44214",
@@ -807,8 +807,8 @@
           "author": "DusterBuster",
           "image": "https://images.gamebanana.com/img/ss/mods/640df83edbfb5.jpg",
           "likes": 2108,
-          "downloads": 854641,
-          "views": 2946757,
+          "downloads": 854710,
+          "views": 2946806,
           "publishedAt": 1612684315,
           "updatedAt": 1703549459,
           "url": "https://gamebanana.com/mods/47364",
