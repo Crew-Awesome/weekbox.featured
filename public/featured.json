@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
-  "generatedAt": "2027-01-01T17:23:05.848Z",
-  "revision": "22c7748fe26c3d9e",
+  "generatedAt": "2027-01-01T22:53:31.670Z",
+  "revision": "ce33c0d5f0801daa",
   "gameId": 8694,
   "categoryRoots": [
     28367,
@@ -17,61 +17,17 @@
       "label": "Best of Today",
       "mods": [
         {
-          "id": 767649,
-          "title": "WEEK 8 REAL / V.S WEEK 8",
-          "description": "THE DEAREST FAMILY IS BACK AGAIN TO DISRUPT YOUR DATE WITH YOUR GIRLFREIND, BUT NOW A NEW TRHEAT EMERGES FROM THE DEPTHS OF ACID. MOVE YOURSELF TO THE RYTHM OF THE SONG, AND FACE NOW, AGAINTS GIRLFREIND'S BIG BROTHER IN THE WEEK 8 REAL ONE-SHOT WILL YOU KEEP UP THE FUNK OR FAIL TRYING TO",
-          "author": "theghostanomaly",
-          "image": "https://images.gamebanana.com/img/ss/mods/800-90_6b36aac368d20.jpg",
-          "likes": 19,
-          "downloads": 767,
-          "views": 839,
-          "publishedAt": 1798745964,
-          "updatedAt": 1798746935,
-          "url": "https://gamebanana.com/mods/767649",
-          "engine": {
-            "id": "codename",
-            "name": "Codename Engine",
-            "icon": "codename.png"
-          },
-          "category": {
-            "id": 34764,
-            "name": "Codename Engine Mod Folders"
-          }
-        },
-        {
           "id": 766991,
           "title": "FRIDAY NIGHT FUNKIN: IS THAT YOU WEEK 8?",
           "description": "It is December 30th and we all know what that means, Friday Night Funkin' Week 8 is here.Dave? What do you mean it's delayed? who uses twitter anyway? sorry, I mean X. I'm a bitch, I'm sorry.",
           "author": "nightmarefart67",
           "image": "https://images.gamebanana.com/img/ss/mods/6b3580d4b61ec.jpg",
-          "likes": 78,
-          "downloads": 5271,
-          "views": 4308,
+          "likes": 80,
+          "downloads": 5659,
+          "views": 4536,
           "publishedAt": 1798670701,
           "updatedAt": 1798782974,
           "url": "https://gamebanana.com/mods/766991",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
-          }
-        },
-        {
-          "id": 666603,
-          "title": "Doki Doki Takover :: Bad Ending Plus",
-          "description": "Doki Doki Takeover: Bad Ending PlusThe full experience is finally here!Doki Doki Takeover: Bad Ending Plus is now officially complete. The full project has been finished and is fully playable.Although the main development has reached completion, the mod will continue to receive regular updates, improvements, bug fixes, and potentially additional content over time.Supported EnginesThis mod is currently supported on the following engines:- Psych Engine 0.7.3- Psych Engine 0.6.3 (Recommended for the best gameplay experience)- Psych Engine 0.7hFuture CompatibilitySupport for additional engines may be introduced in the V3.0 Update.Content Warning⚠️ Please read before playing. ⚠️This mod contains:- Flashing lights- Blood displayed in the HUD- Blood effects on screen- Disturbing or frightening sprites and visualsThese visual effects may cause discomfort for some players.If you experience dizziness, headaches, eye strain, or any other form of discomfort, please stop playing immediately.Your safety comes first. As DamienoplayzYT once said, \"Roblox be like with updates\" — so please play with caution.Content FilterA version designed for players who are sensitive to these visual effects is currently in production and undergoing beta testing.To access the Content Filter:1. While playing a song, press the 1 key on your keyboard.2. Select Content Filter from the menu.3. Press E to activate or deactivate the filter.Please note that this feature is currently in beta, final version probably come in v3.0.0Supported DevicesThe mod is currently playable on:- PC / Desktop- Laptops / Notebooks- Mobile devicesAdditional NotesAlthough the main project is complete, future updates may still include:- Bug fixes- Optimization improvements- Visual polish- Reworked content- Additional compatibility support- Small additions or bonus content- More surprises in future updatesThank you for playing and supporting Doki Doki Takeover: Bad Ending Plus.The full experience is finally here, but this may not be the end of the journey. Because a bad ending never truly ends.Created with love by Evan.Bad Ending Plus anniversary :: April 16",
-          "author": "Kwon Evan",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a9866ba335c1.jpg",
-          "likes": 53,
-          "downloads": 42838,
-          "views": 37949,
-          "publishedAt": 1775338865,
-          "updatedAt": 1798744451,
-          "url": "https://gamebanana.com/mods/666603",
           "engine": {
             "id": "executable",
             "name": "Executable",
@@ -89,8 +45,8 @@
           "author": "Blochy",
           "image": "https://images.gamebanana.com/img/ss/mods/6af2a07498b6b.jpg",
           "likes": 53,
-          "downloads": 8732,
-          "views": 7478,
+          "downloads": 8781,
+          "views": 7486,
           "publishedAt": 1795788620,
           "updatedAt": 1798769663,
           "url": "https://gamebanana.com/mods/738669",
@@ -111,11 +67,55 @@
           "author": "cute_soda99",
           "image": "https://images.gamebanana.com/img/ss/mods/68eb64c6565e8.jpg",
           "likes": 39,
-          "downloads": 802,
-          "views": 4936,
+          "downloads": 850,
+          "views": 4975,
           "publishedAt": 1749005747,
           "updatedAt": 1798758754,
           "url": "https://gamebanana.com/mods/598487",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
+          "id": 677828,
+          "title": "HAPPY NEW YEAR... OF RUIGI !",
+          "description": "Happy new year !!of Ruigi !This is just a small update which includes an engine switch to codename, small tweaks to v1 songs and three brand new songs made this month themed all around christmas... wow !!! I love Ruigi !!!Menu is gone cuz none of us wanted to port it ?",
+          "author": "Moonlight8",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b37f0c08c953.jpg",
+          "likes": 37,
+          "downloads": 1012,
+          "views": 4171,
+          "publishedAt": 1778980824,
+          "updatedAt": 1798828948,
+          "url": "https://gamebanana.com/mods/677828",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
+          "id": 756960,
+          "title": "Something 0002",
+          "description": "THANKS FOR 1000+ DOWNLOADS!\u0026nbsp;This is the easiest Terminal FNF mod ever made (CreepyPasta).\u0026nbsp;Engine: Psych engine 0.7.3Download: Something 0002 ARG",
+          "author": "Merah Moy",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b1feee740e6c.jpg",
+          "likes": 25,
+          "downloads": 176,
+          "views": 1115,
+          "publishedAt": 1797255152,
+          "updatedAt": 1798840951,
+          "url": "https://gamebanana.com/mods/756960",
           "engine": {
             "id": "executable",
             "name": "Executable",
@@ -139,8 +139,8 @@
           "author": "BeefStarchJello",
           "image": "https://images.gamebanana.com/img/ss/mods/6a6a737351419.jpg",
           "likes": 543,
-          "downloads": 256433,
-          "views": 83216,
+          "downloads": 256732,
+          "views": 83274,
           "publishedAt": 1785363501,
           "updatedAt": 1798322224,
           "url": "https://gamebanana.com/mods/696957",
@@ -161,8 +161,8 @@
           "author": "Nex_isDumb",
           "image": "https://images.gamebanana.com/img/ss/mods/684051d867e0c.jpg",
           "likes": 355,
-          "downloads": 191214,
-          "views": 132582,
+          "downloads": 191332,
+          "views": 132647,
           "publishedAt": 1749130386,
           "updatedAt": 1798693374,
           "url": "https://gamebanana.com/mods/598553",
@@ -183,8 +183,8 @@
           "author": "DatDavi",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2b1a57c89e1.jpg",
           "likes": 304,
-          "downloads": 34720,
-          "views": 185470,
+          "downloads": 34723,
+          "views": 185497,
           "publishedAt": 1630955754,
           "updatedAt": 1798670995,
           "url": "https://gamebanana.com/mods/320006",
@@ -205,8 +205,8 @@
           "author": "The Big Boss 050",
           "image": "https://images.gamebanana.com/img/ss/mods/6a31ceca091c8.jpg",
           "likes": 118,
-          "downloads": 30664,
-          "views": 36139,
+          "downloads": 30752,
+          "views": 36153,
           "publishedAt": 1742496031,
           "updatedAt": 1798294609,
           "url": "https://gamebanana.com/mods/582726",
@@ -227,8 +227,8 @@
           "author": "cravethyrave",
           "image": "https://images.gamebanana.com/img/ss/mods/6b31b2f0bf155.jpg",
           "likes": 90,
-          "downloads": 5084,
-          "views": 25192,
+          "downloads": 5086,
+          "views": 25214,
           "publishedAt": 1755844445,
           "updatedAt": 1798675171,
           "url": "https://gamebanana.com/mods/615291",
@@ -255,8 +255,8 @@
           "author": "Rozebud",
           "image": "https://images.gamebanana.com/img/ss/mods/6b1e248105a4f.jpg",
           "likes": 195,
-          "downloads": 67882,
-          "views": 21665,
+          "downloads": 68539,
+          "views": 21778,
           "publishedAt": 1797139028,
           "updatedAt": 1797375181,
           "url": "https://gamebanana.com/mods/756186",
@@ -277,8 +277,8 @@
           "author": "Enoki_1997",
           "image": "https://images.gamebanana.com/img/ss/mods/6b2d52049acb5.jpg",
           "likes": 153,
-          "downloads": 22350,
-          "views": 9886,
+          "downloads": 22612,
+          "views": 9956,
           "publishedAt": 1798134016,
           "updatedAt": 1798182999,
           "url": "https://gamebanana.com/mods/762782",
@@ -299,8 +299,8 @@
           "author": "owoskitty",
           "image": "https://images.gamebanana.com/img/ss/mods/6b28f393ab23c.jpg",
           "likes": 125,
-          "downloads": 10734,
-          "views": 7576,
+          "downloads": 10801,
+          "views": 7628,
           "publishedAt": 1797865771,
           "updatedAt": 1798086865,
           "url": "https://gamebanana.com/mods/760808",
@@ -321,8 +321,8 @@
           "author": "Key97",
           "image": "https://images.gamebanana.com/img/ss/mods/68dc67ab65e1a.jpg",
           "likes": 76,
-          "downloads": 24227,
-          "views": 42150,
+          "downloads": 24254,
+          "views": 42153,
           "publishedAt": 1737928649,
           "updatedAt": 1798627258,
           "url": "https://gamebanana.com/mods/571604",
@@ -343,8 +343,8 @@
           "author": "Rozebud",
           "image": "https://images.gamebanana.com/img/ss/mods/68963a8219dea.jpg",
           "likes": 75,
-          "downloads": 3133,
-          "views": 12456,
+          "downloads": 3148,
+          "views": 12464,
           "publishedAt": 1755467100,
           "updatedAt": 1797567401,
           "url": "https://gamebanana.com/mods/612490",
@@ -371,8 +371,8 @@
           "author": "ivyanimations",
           "image": "https://images.gamebanana.com/img/ss/mods/6b133f7695ab1.jpg",
           "likes": 60,
-          "downloads": 3976,
-          "views": 11463,
+          "downloads": 3980,
+          "views": 11464,
           "publishedAt": 1764900007,
           "updatedAt": 1796425729,
           "url": "https://gamebanana.com/mods/637622",
@@ -394,7 +394,7 @@
           "image": "https://images.gamebanana.com/img/ss/mods/68d081e12471b.jpg",
           "likes": 55,
           "downloads": 1250,
-          "views": 15413,
+          "views": 15415,
           "publishedAt": 1653092973,
           "updatedAt": 1798226129,
           "url": "https://gamebanana.com/mods/378548",
@@ -409,14 +409,36 @@
           }
         },
         {
+          "id": 666603,
+          "title": "Doki Doki Takover :: Bad Ending Plus",
+          "description": "Doki Doki Takeover: Bad Ending PlusThe full experience is finally here!Doki Doki Takeover: Bad Ending Plus is now officially complete. The full project has been finished and is fully playable.Although the main development has reached completion, the mod will continue to receive regular updates, improvements, bug fixes, and potentially additional content over time.Supported EnginesThis mod is currently supported on the following engines:- Psych Engine 0.7.3- Psych Engine 0.6.3 (Recommended for the best gameplay experience)- Psych Engine 0.7hFuture CompatibilitySupport for additional engines may be introduced in the V3.0 Update.Content Warning⚠️ Please read before playing. ⚠️This mod contains:- Flashing lights- Blood displayed in the HUD- Blood effects on screen- Disturbing or frightening sprites and visualsThese visual effects may cause discomfort for some players.If you experience dizziness, headaches, eye strain, or any other form of discomfort, please stop playing immediately.Your safety comes first. As DamienoplayzYT once said, \"Roblox be like with updates\" — so please play with caution.Content FilterA version designed for players who are sensitive to these visual effects is currently in production and undergoing beta testing.To access the Content Filter:1. While playing a song, press the 1 key on your keyboard.2. Select Content Filter from the menu.3. Press E to activate or deactivate the filter.Please note that this feature is currently in beta, final version probably come in v3.0.0Supported DevicesThe mod is currently playable on:- PC / Desktop- Laptops / Notebooks- Mobile devicesAdditional NotesAlthough the main project is complete, future updates may still include:- Bug fixes- Optimization improvements- Visual polish- Reworked content- Additional compatibility support- Small additions or bonus content- More surprises in future updatesThank you for playing and supporting Doki Doki Takeover: Bad Ending Plus.The full experience is finally here, but this may not be the end of the journey. Because a bad ending never truly ends.Created with love by Evan.Bad Ending Plus anniversary :: April 16",
+          "author": "Kwon Evan",
+          "image": "https://images.gamebanana.com/img/ss/mods/6a9866ba335c1.jpg",
+          "likes": 53,
+          "downloads": 42906,
+          "views": 38000,
+          "publishedAt": 1775338865,
+          "updatedAt": 1798744451,
+          "url": "https://gamebanana.com/mods/666603",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
           "id": 766823,
           "title": "1BSK",
           "description": "Welcome to Sambil !This is an OC mod (indirectly) inspired by a massive blackout that occurred in Venezuela in 2019, featuring a group of colorful looters who want to rap with you!! https://onebsk.neocities.org/",
           "author": "shesucksatmusic",
           "image": "https://images.gamebanana.com/img/ss/mods/6b356783c1f0e.jpg",
-          "likes": 48,
-          "downloads": 954,
-          "views": 1761,
+          "likes": 49,
+          "downloads": 1034,
+          "views": 1864,
           "publishedAt": 1798658077,
           "updatedAt": 1798683191,
           "url": "https://gamebanana.com/mods/766823",
@@ -437,8 +459,8 @@
           "author": "YKoF_CALm",
           "image": "https://images.gamebanana.com/img/ss/mods/64f3cf9f4b71c.jpg",
           "likes": 44,
-          "downloads": 3562,
-          "views": 38986,
+          "downloads": 3565,
+          "views": 38992,
           "publishedAt": 1676731247,
           "updatedAt": 1798337741,
           "url": "https://gamebanana.com/mods/428255",
@@ -450,28 +472,6 @@
           "category": {
             "id": 28367,
             "name": "Psych Engine Mod Folders"
-          }
-        },
-        {
-          "id": 693828,
-          "title": "[0.8.8] V SLICE MULTIPLAYER ONLINE[Beta]PC/Android",
-          "description": "Update:Global Slice 1.2 Beta Preview11 is an experimental multiplayer online fork/mod of FNF V-SliceIt adds online match rooms, Arena Mode, spectator mode, Global Active Rooms, global chat, avatars/skins, and PC/Android supportOh I just came across this video, a totally normal multiplayer gameplay, you can take it as a showcase, watching it says more than a thousand words lolThis is still a beta. Some UI elements, offsets, Android behavior and online features may still changeHow to play online with a friend:1. Open The Multiplayer menu - PC: Press b in the main menu - Android / mouse : press multiplayer panel2. One player creates a room -Give it a recognizable name so your friend can find it3. The other player joins the room from the list4. Pick a song, difficulty and variation5. Both players press Ready to Start Spectator Mode:You can spectate a match and its progress; you are just a spectator, To play, you have to join through join. While playing, you might see an eye with a counter showing the spectatorsArena Mode:Arena Mode is enabled by default and is the recommended way to play onlineIt loads matches in a safer online environment Loading the original song directly can be unstable with some heavy or heavily modified mods, especially on AndroidOnly turn off Arena Mode if you know what you are doingMods:To play online with mods, both players need the same song/chart availableIf one player is missing the required mod or chart, the match may fail or the song may not load correctly, This preview keeps some legacy compatibility features from Global Slice 1.1 to help players use compatible mods for online matches (I’ll talk more about this in detail soon, but it’s playable with mods right now)But what if I want to play with a friend using a manual mod? : The game will look in your mods folder to see if the same song and variant exist as your opponent. To play manually placed mods, you should turn off the 'verify both charts' button since that one checks that both of you have exactly the same thing; otherwise, it might cause problems.Global Active Rooms:Global Active Rooms are not 1v1 matchesThey are always-open song rooms where you may see other players in near real-time if they are playing the same song/variation, For real 1v1 gameplay, use Match Rooms and Arena ModeJust to clarify, it's still a beta and any suggestions are welcome",
-          "author": "laik7u7",
-          "image": "https://images.gamebanana.com/img/ss/mods/6a547841816b7.jpg",
-          "likes": 39,
-          "downloads": 24429,
-          "views": 32440,
-          "publishedAt": 1783906665,
-          "updatedAt": 1798124695,
-          "url": "https://gamebanana.com/mods/693828",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
           }
         }
       ]
@@ -487,8 +487,8 @@
           "author": "PickleNuts",
           "image": "https://images.gamebanana.com/img/ss/mods/69cc5b438fd79.jpg",
           "likes": 283,
-          "downloads": 129764,
-          "views": 53943,
+          "downloads": 129882,
+          "views": 53987,
           "publishedAt": 1779474976,
           "updatedAt": 1784228187,
           "url": "https://gamebanana.com/mods/665295",
@@ -509,8 +509,8 @@
           "author": "Antonyny",
           "image": "https://images.gamebanana.com/img/ss/mods/69ce0f9e22597.jpg",
           "likes": 106,
-          "downloads": 12244,
-          "views": 16141,
+          "downloads": 12267,
+          "views": 16146,
           "publishedAt": 1754528161,
           "updatedAt": 1790127593,
           "url": "https://gamebanana.com/mods/611878",
@@ -525,14 +525,36 @@
           }
         },
         {
+          "id": 693828,
+          "title": "[0.8.8] V SLICE MULTIPLAYER ONLINE[Beta]PC/Android",
+          "description": "Update:Global Slice 1.2 Beta Preview11 is an experimental multiplayer online fork/mod of FNF V-SliceIt adds online match rooms, Arena Mode, spectator mode, Global Active Rooms, global chat, avatars/skins, and PC/Android supportOh I just came across this video, a totally normal multiplayer gameplay, you can take it as a showcase, watching it says more than a thousand words lolThis is still a beta. Some UI elements, offsets, Android behavior and online features may still changeHow to play online with a friend:1. Open The Multiplayer menu - PC: Press b in the main menu - Android / mouse : press multiplayer panel2. One player creates a room -Give it a recognizable name so your friend can find it3. The other player joins the room from the list4. Pick a song, difficulty and variation5. Both players press Ready to Start Spectator Mode:You can spectate a match and its progress; you are just a spectator, To play, you have to join through join. While playing, you might see an eye with a counter showing the spectatorsArena Mode:Arena Mode is enabled by default and is the recommended way to play onlineIt loads matches in a safer online environment Loading the original song directly can be unstable with some heavy or heavily modified mods, especially on AndroidOnly turn off Arena Mode if you know what you are doingMods:To play online with mods, both players need the same song/chart availableIf one player is missing the required mod or chart, the match may fail or the song may not load correctly, This preview keeps some legacy compatibility features from Global Slice 1.1 to help players use compatible mods for online matches (I’ll talk more about this in detail soon, but it’s playable with mods right now)But what if I want to play with a friend using a manual mod? : The game will look in your mods folder to see if the same song and variant exist as your opponent. To play manually placed mods, you should turn off the 'verify both charts' button since that one checks that both of you have exactly the same thing; otherwise, it might cause problems.Global Active Rooms:Global Active Rooms are not 1v1 matchesThey are always-open song rooms where you may see other players in near real-time if they are playing the same song/variation, For real 1v1 gameplay, use Match Rooms and Arena ModeJust to clarify, it's still a beta and any suggestions are welcome",
+          "author": "laik7u7",
+          "image": "https://images.gamebanana.com/img/ss/mods/6a547841816b7.jpg",
+          "likes": 39,
+          "downloads": 24462,
+          "views": 32493,
+          "publishedAt": 1783906665,
+          "updatedAt": 1798124695,
+          "url": "https://gamebanana.com/mods/693828",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
           "id": 501378,
           "title": "Funk Pak Demo: New Years Update!",
           "description": "USE PSYCH ENGINE 0.7.3!FUNK PAK DEMOWEEK 1 + WEEK 2ROCKETTE and CHERNO-------------------BF decided to spend his day away from GF at the beach, when he runs into an energetic fan! Face Rockette and Cherno in the updated Funk Pak Demo!This mod is a work in progress! Three weeks are planned in total!",
           "author": "The Pale One",
           "image": "https://images.gamebanana.com/img/ss/mods/6607716f2d3ce.jpg",
           "likes": 39,
-          "downloads": 1561,
-          "views": 9131,
+          "downloads": 1567,
+          "views": 9139,
           "publishedAt": 1710636498,
           "updatedAt": 1798666727,
           "url": "https://gamebanana.com/mods/501378",
@@ -553,8 +575,8 @@
           "author": "Rozebud",
           "image": "https://images.gamebanana.com/img/ss/mods/6737cbebf00ef.jpg",
           "likes": 38,
-          "downloads": 3895,
-          "views": 13264,
+          "downloads": 3922,
+          "views": 13271,
           "publishedAt": 1731710235,
           "updatedAt": 1797567448,
           "url": "https://gamebanana.com/mods/555971",
@@ -566,28 +588,6 @@
           "category": {
             "id": 43850,
             "name": "FPS Plus Mod Folders"
-          }
-        },
-        {
-          "id": 743397,
-          "title": "Funkin Shorts Party",
-          "description": "Sing against some familiar faces in Funkin’ Shorts Party, a mod about the YouTube channel Horror Shorts Party! This 4-song demo features 4 iconic Horror Shorts Party videos, animated cutscenes, and TERRANCE NICHOLSON. Special thanks to Terrance for doing some voice work for the mod! We greatly appreciate it! and to the Horror Shorts Party Team for creating these amazing videos.",
-          "author": "Bluey3214",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b2f44813b142.jpg",
-          "likes": 37,
-          "downloads": 3330,
-          "views": 6207,
-          "publishedAt": 1795214996,
-          "updatedAt": 1798342893,
-          "url": "https://gamebanana.com/mods/743397",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
           }
         }
       ]
@@ -604,7 +604,7 @@
           "image": "https://images.gamebanana.com/img/ss/mods/6a00dc8e67dc7.jpg",
           "likes": 43,
           "downloads": 205,
-          "views": 9489,
+          "views": 9497,
           "publishedAt": 1758927330,
           "updatedAt": 1778443101,
           "url": "https://gamebanana.com/mods/622952",
@@ -619,14 +619,36 @@
           }
         },
         {
+          "id": 743397,
+          "title": "Funkin Shorts Party",
+          "description": "Sing against some familiar faces in Funkin’ Shorts Party, a mod about the YouTube channel Horror Shorts Party! This 4-song demo features 4 iconic Horror Shorts Party videos, animated cutscenes, and TERRANCE NICHOLSON. Special thanks to Terrance for doing some voice work for the mod! We greatly appreciate it! and to the Horror Shorts Party Team for creating these amazing videos.",
+          "author": "Bluey3214",
+          "image": "https://images.gamebanana.com/img/ss/mods/6b2f44813b142.jpg",
+          "likes": 37,
+          "downloads": 3391,
+          "views": 6236,
+          "publishedAt": 1795214996,
+          "updatedAt": 1798342893,
+          "url": "https://gamebanana.com/mods/743397",
+          "engine": {
+            "id": "executable",
+            "name": "Executable",
+            "icon": "exe.png"
+          },
+          "category": {
+            "id": 3827,
+            "name": "Executable Mod Folders"
+          }
+        },
+        {
           "id": 737045,
           "title": "Swan Song",
           "description": "The Winner of Codename Engine's Bait \u0026amp; Switch Mod Jam\"I hope this letter finds you well.\"An Original FNF mod inspired by World of Horror, works of Junji Ito and various different visual novels.With music inspired by Arcaea, Porter Robinson, Tracy Hyde and Akira Yamaoka.This mod also has color palette customization.Use Codename Engine 1.0.1. This mod will probably break on earlier or later versions.CONTENT WARNINGFlashing LightsGraphic ImageryLoud NoisesDepression \u0026amp; AnxietyDeathSuicideViewer's discretion is advised, You have been warned.",
           "author": "FearmongerWade",
           "image": "https://images.gamebanana.com/img/ss/mods/6aedfbbfc77b6.jpg",
           "likes": 35,
-          "downloads": 2181,
-          "views": 3489,
+          "downloads": 2194,
+          "views": 3506,
           "publishedAt": 1793982342,
           "updatedAt": 1796684241,
           "url": "https://gamebanana.com/mods/737045",
@@ -647,8 +669,8 @@
           "author": "Pencil_Color",
           "image": "https://images.gamebanana.com/img/ss/mods/6a804c9636980.jpg",
           "likes": 33,
-          "downloads": 8646,
-          "views": 10277,
+          "downloads": 8691,
+          "views": 10280,
           "publishedAt": 1743344360,
           "updatedAt": 1798130291,
           "url": "https://gamebanana.com/mods/584948",
@@ -669,8 +691,8 @@
           "author": "GlitchNoob",
           "image": "https://images.gamebanana.com/img/ss/mods/6ae257b793f7c.jpg",
           "likes": 30,
-          "downloads": 61632,
-          "views": 30355,
+          "downloads": 61661,
+          "views": 30363,
           "publishedAt": 1756223623,
           "updatedAt": 1795861186,
           "url": "https://gamebanana.com/mods/616313",
@@ -682,28 +704,6 @@
           "category": {
             "id": 43798,
             "name": "P-Slice Mod Folders"
-          }
-        },
-        {
-          "id": 762679,
-          "title": "[LATE YAIKOWEEN] FNF: YAIKO + MOBILE PORT",
-          "description": "A mod created around Halloween, albeit nearly two months late—that’s built entirely on inside jokes, yet crafted with love❤️",
-          "author": "ShirdoOG",
-          "image": "https://images.gamebanana.com/img/ss/mods/6b2d270084eff.jpg",
-          "likes": 30,
-          "downloads": 524,
-          "views": 731,
-          "publishedAt": 1798121394,
-          "updatedAt": 1798132607,
-          "url": "https://gamebanana.com/mods/762679",
-          "engine": {
-            "id": "executable",
-            "name": "Executable",
-            "icon": "exe.png"
-          },
-          "category": {
-            "id": 3827,
-            "name": "Executable Mod Folders"
           }
         }
       ]
@@ -719,8 +719,8 @@
           "author": "Banbuds",
           "image": "https://images.gamebanana.com/img/ss/mods/60b7d8741ac99.jpg",
           "likes": 3208,
-          "downloads": 4708698,
-          "views": 9532872,
+          "downloads": 4709116,
+          "views": 9532950,
           "publishedAt": 1615930285,
           "updatedAt": 1622678310,
           "url": "https://gamebanana.com/mods/44334",
@@ -741,8 +741,8 @@
           "author": "atsuover",
           "image": "https://images.gamebanana.com/img/ss/mods/608f014c1c991.jpg",
           "likes": 2652,
-          "downloads": 2052768,
-          "views": 4455812,
+          "downloads": 2053017,
+          "views": 4455878,
           "publishedAt": 1620061183,
           "updatedAt": 1748771994,
           "url": "https://gamebanana.com/mods/166531",
@@ -763,8 +763,8 @@
           "author": "Clowfoe",
           "image": "https://images.gamebanana.com/img/ss/mods/69ecfeb268eec.jpg",
           "likes": 2383,
-          "downloads": 1994361,
-          "views": 3376865,
+          "downloads": 1995051,
+          "views": 3376948,
           "publishedAt": 1619342831,
           "updatedAt": 1794196848,
           "url": "https://gamebanana.com/mods/55652",
@@ -785,8 +785,8 @@
           "author": "Nate Anim8",
           "image": "https://images.gamebanana.com/img/ss/mods/602ad2dd9c20e.jpg",
           "likes": 2213,
-          "downloads": 3839995,
-          "views": 8889581,
+          "downloads": 3840507,
+          "views": 8889644,
           "publishedAt": 1612158409,
           "updatedAt": 1623015492,
           "url": "https://gamebanana.com/mods/44214",
@@ -807,8 +807,8 @@
           "author": "DusterBuster",
           "image": "https://images.gamebanana.com/img/ss/mods/640df83edbfb5.jpg",
           "likes": 2108,
-          "downloads": 855189,
-          "views": 2947243,
+          "downloads": 855279,
+          "views": 2947303,
           "publishedAt": 1612684315,
           "updatedAt": 1703549459,
           "url": "https://gamebanana.com/mods/47364",
